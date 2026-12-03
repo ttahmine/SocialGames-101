@@ -2,15 +2,15 @@
 the study-specific part of the prompts. The shared rules and the record format are in scripts/render_prompts.py.
 Standard library only; never trains a model.
 
-Both studies ran online on Prolific, in English. The screen texts are copied from the authors' instruction materials
-(original_data/Instruction Materials.pdf, pages 11-14 and 17-22), with the PDF's line breaks inside a paragraph
-joined and pictures (slider scales, group symbols) left out.
+Both studies ran online on Prolific, in English, with pictures (slider scales, group symbols) left out of the text.
 
-Study 3 (exp1): US Democrats and Republicans. Decision tasks 1 and 2 (SVO sliders) used "the same instructions as the
-previous studies", which survive only as an English translation of a German study, so they are not in the text.
-Decision task 3 is an intergroup game (IPD-MD): 10 tokens split between keeping, Project A (own team) and Project B
-(own team, at the cost of the other team). The materials print "[REPUBLICANS]" style alternatives; each record
-fills in the participant's own party.
+Study 3 (exp1): US Democrats and Republicans. The screen texts are copied from the survey itself
+(original_data/survey_study3_sosci.xml, the SoSci Survey project file sent by Isabel Thielmann on 2026-12-03), which
+fills in the participant's party and picks the version of decision tasks 1 and 2: the individual SVO slider (points
+between oneself and an unknown other, or a member of one's own party) and the group SVO slider (points between a
+member of one's own party and a member of the other party), in either order. Decision task 3 is an intergroup game
+(IPD-MD): 10 points split between keeping, Project A (own team) and Project B (own team, at the cost of the other
+team). The survey says "points" where the authors' instruction PDF says "tokens"; the survey is followed.
 
 Study 5 (exp2): four blocks of six SVO slider items, the group SVO (between a member of the own group and a member of
 the other group) and the individual SVO (between oneself and a member of the own group), each for the group pairing
@@ -42,52 +42,97 @@ SVO_ITEMS = [
     [(100, 50), (98, 54), (96, 59), (94, 63), (93, 68), (91, 72), (89, 76), (87, 81), (85, 85)],
 ]
 
-# ---- Study 3 (Instruction Materials.pdf, pp. 11-14). {OWN}/{OTHER}: the participant's party and the other one.
+# ---- Study 3 (original_data/survey_study3_sosci.xml). {OWN}/{OTHER}: the participant's party and the other one.
 S3_WELCOME = """Welcome
-Thank you for showing interest in this study on political orientation and human decision making. The study is carried out by Robert Böhm (RWTH Aachen University, Germany) and Isabel Thielmann (University of Koblenz-Landau, Germany).
+Thank you for showing interest in this study on political orientation and human decision making. The study is carried out by Prof. Dr. Robert Böhm (RWTH Aachen University, Germany) and Dr. Isabel Thielmann (University of Koblenz-Landau, Germany).
 Before you start, please read the following instructions carefully!
-The study constitutes multiple parts in which you will make decisions regarding the distribution of money between yourself and other participants. Completion of the study will take about 10 to 15 minutes. Please complete the study in one go and avoid any disturbances or interruptions while you are working on the study. Note that your data will be kept confidential and handled entirely anonymous.
+Procedure
+The study constitutes multiple parts in which you will make decisions regarding the distribution of money between yourself and other participants.
+Completion of the study will take about 10 to 15 minutes. Please complete the study in one go and avoid any disturbances or interruptions while you are working on the study. Note that your data will be kept confidential and handled entirely anonymous.
 Participation is restricted to citizens of the United States of America.
-At the end of the study, we will randomly select 140 participants (i.e., every third person) who will receive a bonus payment of up to $3 in addition to the usual fee for this study. The bonus payment depends on your own decisions as well as the decisions of other participants in this study (see information during the study). The money will be transferred via your Prolific account.
-Attention: Please do not click “back” or “refresh” in your browser because this can result in data loss. Also we kindly ask you not to use a smartphone or tablet to complete the study. Thank you very much for your cooperation!"""
+Your Payoff
+At the end of the study, we will randomly select 140 participants (i.e., every third person) who will receive a bonus payment of up to $3.00 in addition to the usual fee for this study. The bonus payment depends on your own decisions as well as the decisions of other participants in this study (see information during the study). The money will be transferred via your Prolific account.
+Attention: Please do not click “back” or “refresh” in your browser because this can result in data loss. Also we kindly ask you not to use a smartphone or tablet to complete the study. Thank you very much for your cooperation!
+Please click “next” to begin with the study."""
 S3_GROUP = """Your Group
 Thank you very much for completing your personal information!
 Regarding your political orientation, you have indicated that you are a supporter of the {OWN}. For some of the following tasks, your political orientation will be relevant and serve as your group membership. In other words, in some of the following tasks you act as a member of the group {OWN}. Participants supporting the {OTHER} are in another group.
-You will receive more detailed information before each task starts."""
-S3_TASK = """Decision task 3
-Please read the following instructions carefully. You can earn money.
+The group memberships will be indicated as follows:
+= {OWN} (your group)
+= {OTHER} (other group)
+You will receive more detailed information before each task starts.
+If you have read and understood the instructions, please click “next”."""
+S3_ATTENTION = 'Please read the following instructions carefully! You can earn real money!'
+S3_PAY_ISVO = """The points you are distributing are worth real money. In particular: 10 points = $0.10.
+For payment, you will be randomly assigned to either the role of the sender or the recipient after the study has been completed. That is, one randomly chosen decision of a sender in each dyad will be relevant for payment of the sender and the recipient.
+If you have read and understood the instructions, please click “next” to begin with the first trial."""
+S3_PAY_GSVO = """The points are worth real money. In particular: 10 points = $0.10.
+At the end of the study, one decision of the allocator will be randomly selected and be relevant for payment of the recipients. Therefore, it will also be randomly determined whether you will act as the allocator or as one of the recipients for payment. The allocator receives a fixed payoff of $1.00, independent of his or her allocation.
+If you have read and understood the instructions, please click “next” to begin with the first trial."""
+# The individual SVO screen: texts svo_intro_1st/_2nd (unknown other) and svo_intro_in-group_1st/_2nd.
+S3_ISVO_INTRO = """Decision Task {K}
+""" + S3_ATTENTION + """
+In this decision task you will be randomly assigned to another person who also participates in this study and whom we will simply call the “other” in what follows. You do not know this person and you will not knowingly meet him or her.{BOTH}
+There is a sender and a recipient. You are asked to make 6 decisions as a sender.
+The sender can distribute points between herself and the recipient. Hence, your task in each of the following 6 trials is to indicate which distribution of points you prefer most. There is no right or wrong answer – only your personal preference counts.{SECOND}
+For example:
+In this example, the check mark on the scale indicates that you (as sender) would obtain 50 points whereas the other (as recipient) would obtain 40 points. Your choice as a sender does hence influence the amount of points you and the other receive.
+""" + S3_PAY_ISVO
+S3_ISVO_BOTH = ' Both of you are members of the group {OWN}.'
+S3_ISVO_SECOND = ('\nThis decision task is very similar to the first task. However, this time you will not distribute points '
+                  'between two other persons. Rather, you will distribute points between yourself and another person.')
+# The group SVO screen: texts group_svo_intro_1st/_2nd.
+S3_GSVO_INTRO = """Decision Task {K}
+""" + S3_ATTENTION + """
+For this decision task you will be randomly assigned to two other persons of whom one is a member of your own group {OWN} and the other is a member of the other group {OTHER}. You do not know the persons and you will also not knowingly meet them.
+There is one allocator and two recipients. You will make 6 decisions in the role of the allocator.
+The allocator is asked to distribute points between the two recipients. Hence, your task in each of the following 6 trials is to indicate which distribution of points you prefer most. There is no right or wrong answer – only your personal preference counts.{SECOND}
+For example:
+In this example, the check on the scale indicates that the member of your group {OWN} would receive 50 points whereas the member of the other group {OTHER} would receive 40 points. Your choice as an allocator hence influences the amount of points both persons receive.
+""" + S3_PAY_GSVO
+S3_GSVO_SECOND = ('\nThis decision task is very similar to the first task. However, this time you will not distribute points '
+                  'between yourself and another person. Rather, you will be asked to distribute points between two other '
+                  'persons: one member of your own group {OWN} and one member of the other group {OTHER}.')
+S3_TRIAL = """Decision Task {K}
+Decision {J} of 6
+Which distribution of points do you prefer? Please mark the corresponding position on the scale to select the distribution of your choice."""
+S3_TASK = """Decision Task 3
+""" + S3_ATTENTION + """
 In this decision task, all participants will be randomly assigned to a team consisting of 3 participants of the same group. That is, you are in a team with two other members of your group {OWN}. Your team will be assigned to a team of the other group {OTHER}.
 You do neither know the members of your own team {OWN} nor the members of the other team {OTHER} and you will also not knowingly meet anyone.
 Each team member receives 10 points. You can anonymously and independently of all other persons decide what you would like to do with your 10 points. You have several options which, in turn, influence your own payoff as well as the payoff of the members of your team {OWN} and the other team {OTHER}. Likewise, the decisions of the members of your team {OWN} and the other team {OTHER} influence your personal payoff.
-Note that the points are worth real money. That is, 10 points = $1. On the following page you will receive more detailed information on the available options."""
-S3_TABLE = """Each token you… | You receive | Each member of your group receives | Each member of the other group loses
-…keep | €1 | €0 | €0
-…invest in Project A | €0.50 | €0.50 | €0
-…invest in Project B | €0.50 | €0.50 | €-0.50"""
-S3_RULES = """Rules of decision task 3
-In deciding what to do with your 10 tokens, you have the following options. Note that you can allocate all tokens to one option or distribute the tokens between the available options.
-For each token kept, you receive 1 point.
-For each token invested in Project A, your team {OWN} receives 1.5 tokens. The total amount of tokens your team invests in Project A will be distributed equally among all team members. For each token invested in Project A you will hence personally receive 0.5 tokens (no matter which team member invested).
-For each token invested in Project B your team {OWN} receives 1.5 tokens. The total amount of tokens your team invests in Project B will be distributed equally among all team members. For each token invested in Project B you will hence personally receive 0.5 tokens. Additionally, for each token invested in Project B -1.5 tokens will be subtracted from the other team {OTHER}. In turn, every member of the other team {OTHER} loses -0.5 tokens for each token your team {OWN} invests in Project B.
+Note that the points are worth real money. That is, 10 points = $1.00.
+On the following page you will receive more detailed information on the available options.
+If you have read and understood the instructions, please click “next”."""
+S3_TABLE = """For each point you... | you receive | the members of your team {OWN} receive | the members of the other team {OTHER} lose
+...keep | +1 point | 0 points | 0 points
+...invest in Project A | +0.5 points | +0.5 points | 0 points
+...invest in Project B | +0.5 points | +0.5 points | −0.5 points"""
+S3_RULES = """Rules for Decision Task 3
+In deciding what to do with your 10 points, you have the following options. Note that you can allocate all points to one option or distribute the points between the available options.
+• For each point kept, you receive 1 point.
+• For each point invested in Project A, your team {OWN} receives 1.5 points. The total amount of points your team invests in Project A will be distributed equally among all team members. For each point invested in Project A you will hence personally receive 0.5 points (no matter which team member invested).
+• For each point invested in Project B your team {OWN} receives 1.5 points. The total amount of points your team invests in Project B will be distributed equally among all team members. For each point invested in Project B you will hence personally receive 0.5 points. Additionally, for each point invested in Project B −1.5 points will be subtracted from the other team {OTHER}. In turn, every member of the other team {OTHER} loses −0.5 points for each point your team {OWN} invests in Project B.
 
 Overview:
 """ + S3_TABLE + """
 
 That is:
-• Tokens you keep result in a personal profit for you.
-• Tokens the members of your team {OWN} invest in Project A or Project B result in a profit for all members of your team {OWN}.
-• Tokens the members of your team {OWN} invest in Project B result in a loss for all members of the other team {OTHER}.
-• Points the members of the other team {OTHER} invest in Project B result in a loss for all members of your team {OWN}."""
+• Points you keep result in a personal profit for you.
+• Points the members of your team {OWN} invest in Project A or Project B result in a profit for all members of your team {OWN}.
+• Points the members of your team {OWN} invest in Project B result in a loss for all members of the other team {OTHER}.
+• Points the members of the other team {OTHER} invest in Project B result in a loss for all members of your team {OWN}.
+If you have read and understood the instructions, please click “next”."""
 S3_DECISION = """Decision Task 3
-The question now is: What do you want to do with your 10 tokens?
-As a reminder: You can either allocate all tokens to one option or you can freely distribute the points among the options available. The values have to lie in a range between 0 and 10 and in total amount to 10.
+The question now is: What do you want to do with your 10 points?
+As a reminder: You can either allocate all points to one option or you can freely distribute the points among the options available. The values have to lie in a range between 0 and 10 and in total amount to 10.
 
 Here again the overview:
 """ + S3_TABLE
-# The entry labels are in the first person ('I keep [ ] tokens for myself.'); the text uses the second person.
-S3_OPTIONS = ('You keep {} tokens for yourself.', 'You invest {} tokens in Project A.',
-              'You invest {} tokens in Project B.')
-PARTY = {'democrat': ('DEMOCRATS', 'REPUBLICANS'), 'republican': ('REPUBLICANS', 'DEMOCRATS')}
+# The entry labels are in the first person ('I keep [ ] points for myself.'); the text uses the second person.
+S3_OPTIONS = ('You keep {} points for yourself.', 'You invest {} points in Project A.',
+              'You invest {} points in Project B.')
+PARTY = {'democrat': ('Democrats', 'Republicans'), 'republican': ('Republicans', 'Democrats')}
 
 # ---- Study 5 (Instruction Materials.pdf, pp. 17-22). {K}: task number; {IN}/{OUT}: own and other group.
 S5_WELCOME = """Welcome
@@ -174,6 +219,29 @@ def s3_sentence(row):
     return ' '.join(text.format(shared.mark(v)) for text, v in zip(S3_OPTIONS, values))
 
 
+def s3_svo_question(kind, item, own, other, k):
+    """A Study 3 slider screen; the nine allocations are written out with the slider's row labels, because the scale
+    is a picture (its labels read "You reveive" / "Other reveives" on some sliders; spelled correctly here)."""
+    top, bottom = (('Member of your group ' + own + ' receives', 'Member of other group ' + other + ' receives')
+                   if kind == 'gsvo' else ('You receive', 'Other receives'))
+    options = ', '.join(f'{a}/{b}' for a, b in SVO_ITEMS[item - 1])
+    return fill(S3_TRIAL, K=k, J=item) + f'\nOptions ({top} / {bottom}): {options}.'
+
+
+def s3_before(event, previous, rows):
+    """The task instructions before the first slider of each task, and the two screens before decision task 3."""
+    if event['stage'] == 'allocation':
+        return [s3_text(S3_TASK, rows), s3_text(S3_RULES, rows)]
+    if event['round'] != '1':
+        return []
+    k = event['game']
+    second = k == '2'
+    if event['stage'] == 'gsvo':
+        return [s3_text(fill(S3_GSVO_INTRO, K=k, SECOND=S3_GSVO_SECOND if second else ''), rows)]
+    both = S3_ISVO_BOTH if event['treatment'] == 'in-group partner' else ''
+    return [s3_text(fill(S3_ISVO_INTRO, K=k, BOTH=both, SECOND=S3_ISVO_SECOND if second else ''), rows)]
+
+
 def s5_before(event, previous, rows):
     if event['round'] != '1':
         return []
@@ -191,8 +259,11 @@ def s5_before(event, previous, rows):
 def validate(rows):
     responses = [r for r in rows if r['response_order']]
     if rows[0]['participant_id'].startswith('BG3_'):
-        if len(responses) != 1 or sum(map(int, shared.parts(responses[0]['response']).values())) != 10:
-            raise ValueError('One split of 10 tokens')
+        stages = [r['stage'] for r in responses]
+        if stages not in (['isvo'] * 6 + ['gsvo'] * 6 + ['allocation'], ['gsvo'] * 6 + ['isvo'] * 6 + ['allocation']):
+            raise ValueError('Six individual and six group SVO sliders, one kind first, then the intergroup game')
+        if sum(map(int, shared.parts(responses[-1]['response']).values())) != 10:
+            raise ValueError('One split of 10 points')
         return
     stages = [r['stage'] for r in responses]
     if stages not in (['gsvo'] * 12 + ['isvo'] * 12, ['isvo'] * 12 + ['gsvo'] * 12):
@@ -201,19 +272,26 @@ def validate(rows):
 
 def metadata(rows):
     if rows[0]['participant_id'].startswith('BG3_'):
-        return {'session_designation': 'Study 3: decision task 3, the intergroup game',
-                'text_contents': 'welcome, group assignment, the game instructions and rules, and the allocation',
-                'language': 'en', 'incentive_type': 'real (1 in 3 paid a bonus on Prolific)', 'economic_choices': 1,
-                'supervised_targets': 'tokens kept, invested in Project A and in Project B',
+        first = [r for r in rows if r['response_order']][0]['stage']
+        return {'session_designation': 'Study 3: individual and group SVO sliders, then the intergroup game',
+                'text_contents': 'welcome, group assignment, decision tasks 1 and 2 (each with its instructions and six '
+                                 'slider choices) and decision task 3 (instructions, rules and the allocation)',
+                'language': 'en', 'incentive_type': 'real (1 in 3 paid a bonus on Prolific)', 'economic_choices': 13,
+                'supervised_targets': 'the 12 slider choices; points kept, invested in Project A and in Project B',
                 'omissions': ['consent and personal information pages',
-                              'decision tasks 1 and 2 (individual and group SVO sliders): their wording survives only '
-                              'as an English translation of the German Study 1; the choices are not in the text',
-                              'the three comprehension questions', 'the identification items and checks at the end'],
+                              'the pictures (party symbols, the example sliders and the slider scales)',
+                              'the three comprehension questions before decision task 3 and the "display conversion '
+                              'of points" box shown with them', 'the identification items and checks at the end'],
                 'worded_by_us': ['the overview tables are written as rows with " | " between the columns',
-                                 'the response sentence, the second-person form of the entry labels ("I keep [ ] '
-                                 'tokens for myself." -> "You keep <<5>> tokens for yourself.")',
-                                 'the materials print each team as "DEMOCRATS [REPUBLICANS]"; the participant\'s own '
-                                 'party is filled in (and the materials\' typo "DEMICRATS" read as DEMOCRATS)'],
+                                 'each slider\'s nine allocations, written "Options (top row / bottom row): 85/85, ..." '
+                                 'with the row labels of the slider picture ("You reveive" on some pictures spelled '
+                                 '"You receive")',
+                                 '"You choose <<top/bottom>>." for each slider',
+                                 'the response sentence of decision task 3, the second-person form of the entry labels '
+                                 '("I keep [ ] points for myself." -> "You keep <<5>> points for yourself.")'],
+                'item_order': 'the six items of each slider task in the standard order 1-6, the same for everyone '
+                              '(fixed in the survey file)',
+                'task_order': 'individual SVO first' if first == 'isvo' else 'group SVO first',
                 'data_redistribution_permission': 'OSF project rg6vy (public; no license stated)'}
     return {'session_designation': 'Study 5: four SVO slider tasks with groups the participant identifies with',
             'text_contents': 'welcome, then for each of four tasks its instructions, the group it is about and six '
@@ -234,7 +312,7 @@ def metadata(rows):
 
 # Rule 5 (structure): "Decision task N" (on every screen of the task) is printed once, as "Part N"; the rules
 # page's own title is left out.
-HEADINGS = [(r'Decision [tT]ask (\d)', r'Part \1'), (r'Rules of decision task \d', None),
+HEADINGS = [(r'Decision [tT]ask (\d)', r'Part \1'), (r'Rules (?:of|for) [dD]ecision [tT]ask \d', None),
             (r'Please click “next” to begin with the study\.', None)]   # page navigation (rule 5)
 
 
@@ -242,9 +320,9 @@ def study(rows):
     if rows[0]['participant_id'].startswith('BG3_'):
         return shared.Study(
             experiment=EXPERIMENT, headings=HEADINGS,
-            preamble=lambda rows: [S3_WELCOME, s3_text(S3_GROUP, rows), s3_text(S3_TASK, rows),
-                                   s3_text(S3_RULES, rows)],
-            question=lambda row: s3_text(S3_DECISION, rows), sentences={'allocation': s3_sentence},
+            preamble=lambda rows: [S3_WELCOME, s3_text(S3_GROUP, rows)], before=s3_before,
+            sentences={'allocation': s3_sentence, 'gsvo': lambda r: f"You choose {shared.mark(r['response'])}.",
+                       'isvo': lambda r: f"You choose {shared.mark(r['response'])}."},
             question_sep={'allocation': '\n\n'}, validate=validate, metadata=metadata)
     return shared.Study(experiment=EXPERIMENT, headings=HEADINGS, preamble=lambda rows: [S5_WELCOME], before=s5_before,
                         sentences={s: (lambda r: f"You choose {shared.mark(r['response'])}.") for s in

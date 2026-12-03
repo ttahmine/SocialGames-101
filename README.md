@@ -7,7 +7,7 @@ language, so the data can be used to train and test language models of human
 decisions.
 
 **Current coverage:** 59 experiments from 23 studies, 33,274 participants and
-179,748 allocation decisions and 22,544 recorded punishment responses.
+184,848 allocation decisions and 22,544 recorded punishment responses.
 
 ## Datasets
 
@@ -41,7 +41,7 @@ decisions.
 | [columbus2021_parochial_reciprocity](columbus2021_parochial_reciprocity/) | SVO Slider Measure (6 items) with a Democrat and with a Republican; the next day an intergroup game (100 tokens to self, own group, or own group at the other group's cost), with beliefs; Prolific, US Democrats (English). ORDER ASSUMED: blocks, items and decisions were randomized and not recorded | Partner's party; whether the other group's harmful allocations count | 983 | 13,762 |
 | [columbus2023_outgroup_harm](columbus2023_outgroup_harm/) | Intergroup game (100 tokens to self, own group, or own group at the other group's cost), one decision; Prolific (English, Study 2) | None | 698 | 698 |
 | [columbus2019_situational_affordances](columbus2019_situational_affordances/) | Prisoner's dilemma with 10€ (transfers doubled), framed as a stock market or community game, one transfer and eleven conditional transfers; online (German, Study 2) | None | 1,000 | 12,000 |
-| [boehm2024_altruism_parochialism](boehm2024_altruism_parochialism/) | Intergroup game (10 tokens: keep, own team, or own team at the other team's cost), Democrats vs Republicans (Study 3); group and individual SVO sliders with groups the participant identifies with (Study 5); Prolific (English) | Study 5: group or individual SVO tasks first | 897 | 11,753 |
+| [boehm2024_altruism_parochialism](boehm2024_altruism_parochialism/) | Individual and group SVO sliders, then an intergroup game (10 points: keep, own team, or own team at the other team's cost), Democrats vs Republicans (Study 3); group and individual SVO sliders with groups the participant identifies with (Study 5); Prolific (English) | Study 3: individual SVO partner unknown or own party; Studies 3 and 5: group or individual SVO tasks first | 897 | 16,853 |
 
 Each folder's README gives the citation, the design and any limitations.
 

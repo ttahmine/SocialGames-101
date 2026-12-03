@@ -2,8 +2,11 @@
 records and check them against the source. Standard library only; reads only original_data/.
 
 Both files are semicolon-separated with decimal commas, one row per participant (Data Codebook.pdf). Kept: filter = 1
-(the authors' exclusions). Study 3: ipd_poolA and ipd_poolB are the tokens invested in Projects A and B; the rest of
-10 is kept. Study 5: MeasureOrder 1-8 (1-4 individual SVO first, 5-8 group SVO first). Slider columns S (group SVO) and V
+(the authors' exclusions). Study 3: svo_order (I-SVO or G-SVO first) and isvo_type (neutral or in-group partner) pick
+the version of decision tasks 1 and 2; i_svo1-6 and g_svo1-6 are the slider positions 1-9, left to right; the
+recomputed individual SVO angle matches i_svo, and the group SVO angle is g_svo + 1 degree for every participant (the
+authors' file subtracts 1); ipd_poolA and ipd_poolB are the points invested in Projects A and B; the rest of 10 is
+kept. Study 5: MeasureOrder 1-8 (1-4 individual SVO first, 5-8 group SVO first). Slider columns S (group SVO) and V
 (individual SVO), then C abortion, D diet, G gender, P politics, R religion; items 01-06 when the in-group is the first
 group of the pair (pro-choice, no meat-eaters, women, Democrats, Christians), 07-12 otherwise. Values 1-9: the
 position on the slider, left to right. Each SVO angle is recomputed from the positions as a check.
@@ -56,16 +59,40 @@ def build3():
     for line, src in enumerate(read('exp1'), 1):
         if src['filter'] != '1':
             continue
+        own, other = S.PARTY[src['politic_o']]
+        treatment = {'I-SVO neutral': 'neutral partner', 'I-SVO in-group': 'in-group partner'}[src['isvo_type']]
+        kinds = {'I-SVO first': ['isvo', 'gsvo'], 'G-SVO first': ['gsvo', 'isvo']}[src['svo_order']]
+        person = dict(participant_id=f'BG3_{line:04d}', session_status='complete', treatment=treatment,
+                      age=src['age'] if src['age'].isdigit() else '',
+                      gender=src['gender'] if src['gender'] in ('male', 'female') else '',
+                      political_party=src['politic_o'])
+        order = 0
+        for k, kind in enumerate(kinds, 1):
+            prefix = 'i' if kind == 'isvo' else 'g'
+            positions = [int(src[f'{prefix}_svo{j}']) for j in range(1, 7)]
+            offset = 0 if kind == 'isvo' else 1
+            assert abs(angle(positions) - float(src[f'{prefix}_svo'].replace(',', '.')) - offset) < 1e-6
+            if kind == 'gsvo':
+                partner = f'partner_1_type_1={own}; partner_2_type_1={other}'
+            else:
+                partner = f'type_1={own}' if treatment == 'in-group partner' else ''
+            for j, position in enumerate(positions, 1):
+                options = [f'{a}/{b}' for a, b in S.SVO_ITEMS[j - 1]]
+                row = {f: '' for f in S.FIELDS}
+                row.update(person, role='allocator' if kind == 'gsvo' else 'sender', game=str(k), stage=kind,
+                           round=str(j), response_order=str(order), partner_type=partner,
+                           question_id=f'{prefix}_svo{j}', question=S.s3_svo_question(kind, j, own, other, k),
+                           response_set=' | '.join(options), response=options[position - 1])
+                rows.append(row)
+                order += 1
         a, b = int(src['ipd_poolA']), int(src['ipd_poolB'])
         assert a + b == int(src['ipd_contribution']) <= 10
         row = {f: '' for f in S.FIELDS}
-        row.update(participant_id=f'BG3_{line:04d}', session_status='complete', role='team member', game='1',
-                   stage='allocation', response_order='0', question_id='ipd_poolA_ipd_poolB',
-                   question=S.S3_DECISION, response_set='0 to 10 tokens per option, sum 10',
-                   response=f'account_1={10 - a - b}; account_2={a}; account_3={b}',
-                   age=src['age'] if src['age'].isdigit() else '',
-                   gender=src['gender'] if src['gender'] in ('male', 'female') else '',
-                   political_party=src['politic_o'])
+        row.update(person, role='team member', game='3', stage='allocation', response_order=str(order),
+                   partner_type=f'partner_1_type_1={own}; partner_2_type_1={other}',
+                   question_id='ipd_poolA_ipd_poolB', question=S.fill(S.S3_DECISION, OWN=own, OTHER=other),
+                   response_set='0 to 10 points per option, sum 10',
+                   response=f'account_1={10 - a - b}; account_2={a}; account_3={b}')
         rows.append(row)
     return rows
 
@@ -126,7 +153,13 @@ def preprocess():
         found = S.shared.MARK.findall(rec['text'])
         if prefix == 'BG3':
             a, b = int(src['ipd_poolA']), int(src['ipd_poolB'])
-            assert found == [str(10 - a - b), str(a), str(b)], rec['participant_id']
+            kinds = ['i', 'g'] if src['svo_order'] == 'I-SVO first' else ['g', 'i']
+            expected = ['{}/{}'.format(*S.SVO_ITEMS[j - 1][int(src[f'{p}_svo{j}']) - 1]) for p in kinds
+                        for j in range(1, 7)]
+            assert found == expected + [str(10 - a - b), str(a), str(b)], rec['participant_id']
+            neutral = src['isvo_type'] == 'I-SVO neutral'
+            assert ('Both of you are members of the group' in rec['text']) != neutral, rec['participant_id']
+            assert 'token' not in rec['text'].lower(), rec['participant_id']
         else:
             expected = []
             for kind, level in ORDER[src['MeasureOrder']]:
