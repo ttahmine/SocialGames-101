@@ -1,0 +1,14 @@
+Field,Meaning in this study,Source
+participant_id,"Participant code TG4_ followed by the participant number of the clean file (participant, 1-210; trustors only). The panel code (psID) is not used.",participant
+session_status,"complete for everyone: the clean file holds only participants who finished both parts.",Study4_clean.csv
+role,"A: the trustor (role A in the instructions). Only trustors are included; the 12 trustees' return choices are not in the shared data.",trustor
+game,"1-10: the trust game with Person B1-B10. ORDER ASSUMED: the ten trustee pages were shown in random order, which is not recorded; the number is the trustee's, not the position shown. Blank for ratings.",issue (reshape index j in Analyses_Study4.do: transfer<k> = Trustor_Transfer_B<k>)
+stage,"rating (the six statements on each of Persons A-J, before the trust game), transfer (the game response) and expectation (the back-transfer the participant expects from the same trustee, asked on the same page right after the transfer).",Survey_Part_2_Trustors.qsf
+response_order,"0-9 for the ten transfers, in the assumed order B1-B10. Blank for other rows.",assumed (see game)
+partner_type,"The trustee's profile as shown: type_1 is the stance on installing wind turbines in the North Sea (legal or illegal), type_2 the caring level (1-5) about that issue. Blank for ratings.","trustee_stance (1 legal, 2 illegal, recoded from StanceB<k> in Analyses_Study4.do), trustee_caring"
+question_id,"Qualtrics export tag: Trustor_Transfer_B<k>, Trustor_Back_B<k>; ratings Person<letter>_<item> (items nice, kind, selfish, integer, trust, honest, as named in the clean file).",Survey_Part_2_Trustors.qsf; Study4_clean.csv
+question,"Wording the participant saw, in German, from the Qualtrics survey (HTML removed). Ratings: the statement of the matrix row.",Survey_Part_2_Trustors.qsf
+response_set,"Transfer: whole Taler 0-3 (typed, validated by the survey). Expectation: whole Taler from 0 to three times the transfer. Ratings: 1 (stimme überhaupt nicht zu) - 7 (stimme voll und ganz zu).",Survey_Part_2_Trustors.qsf validation settings and matrix labels
+response,"Transfer: Taler sent (0-3) of an endowment of 3 (1 Taler = 30 cents); each Taler sent is tripled. Expectation: Taler the participant expects back. Ratings: 1-7.","transfer, belief, nice, kind, selfish, integer, trust, honest"
+age,Age in years (asked in part 1).,Age
+gender,"female or male, by the part 1 survey's coding (1 weiblich, 2 männlich). The authors' analysis script codes 1 as male; see README.",Gender; Survey_Part_1.qsf

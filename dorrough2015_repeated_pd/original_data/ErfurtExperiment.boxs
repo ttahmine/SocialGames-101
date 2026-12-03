@@ -1,0 +1,1444 @@
+// ##############################
+//           Matching
+// ##############################
+matchAll()
+
+//define some variables 
+true = 1
+false = 0
+startWithInGroup = false 
+multFactor = 2
+
+// save S1-S12 and E1-E12 in *.*.subject[24]
+for(i=1; i<13; i=i+1)
+{
+*.*.subject[i-1] = "S" + i
+*.*.subject[i+11] = "E" + i
+}
+//VPN Code
+display("Bitte geben Sie nun den bereits im Onlinefragebogen generierten Code hier nochmals ein. ")
+display("ZWEITER Buchstabe des eigenen Vornamens")
+display("ERSTER Buchstabe des Vornamens der Mutter")
+display("ERSTER Buchstabe des Vornamens des Vaters (falls nicht bekannt "*" einsetzen)")
+display("ZWEITER Buchstabe des eigenen Geburtsortes")
+display("Tag des Geburtsdatums (z.B. 12 für 12.07. oder 08 für 08.03.)")
+inputString(vpncode)
+wait("Weiter")
+//you are ... 
+display("<h1>Sie interagieren in den folgenden zehn Runden mit Personen,<br> die ebenfalls hier im Experimentallabor sitzen und an Ihrer Universität studieren</h1>")
+wait("Weiter")
+display("Um sicher zu gehen, dass die Instruktionen verstanden wurden, wählen Sie die entsprechende Option:")
+display("A: Ich trete nun mit wechselnden Personen in Interaktion, die hier im Experimentallabor sitzen und an meiner Universität studieren")
+display("B: Ich trete nun mit wechselnden Personen in Interaktion, die in einem anderem Experimentallabor sitzen und an einer anderen Universität studieren.")
+choice(option,"A","B")
+wait("Weiter")
+if (option == "B")
+{
+display("Bitte machen Sie sich noch einmal bewusst, dass Sie in den folgenden zehn Runden nur mit Personen interagieren,<br>	die ebenfalls hier im Experimentallabor sitzen und an Ihrer Universität studieren.")
+}
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[16],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[17],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[18],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[19],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[20],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[21],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[22],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[23],"11","B")
+
+
+// ##############################
+//     Round 1 - Preliminary
+// ##############################
+// ask for double beliefs
+display("Ich glaube, dass ein Spieler B aus diesem Experimentallabor, der mit mir an meiner Universität studiert, folgenden Betrag an mich transferiert:")
+inputNumber(extrabelief[0])
+display("Ich glaube, dass ein Spieler B aus einem anderen Experimentallabor, der an einer anderen Universität studiert, folgenden Betrag an mich transferiert:")
+inputNumber(extrabelief[1])
+assert(extrabelief[1]>=0 && extrabelief[1])
+display("Ein Spieler B aus diesem Experimentallabor, der mit mir an meiner Universität studiert, glaubt, dass Ich an ihn folgendenden Betrag ransferiere:")
+inputNumber(extrabelief[2])
+assert()
+display("Ein Spieler B aus einem anderen Experimentallabor, der an einer anderen Universität studiert, glaubt, dass Ich an ihn folgendenden Betrag ransferiere:")
+inputNumber(extrabelief[3])
+assert(extrabelief[0]>=0 && extrabelief[0]<=10 					  		  && extrabelief[2]>=0 && extrabelief[2]<=10 					  		  && extrabelief[3]>=0 && extrabelief[3]<=10)
+wait("Weiter")
+
+// show with whom they play
+display("Sie spielen mit einem Spieler B der hier im Experimentallabor sitzt und an Ihrer Universität studiert")
+wait("Weiter")
+// ##############################
+// 	Round 1
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 1)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[0][1] = action
+results[0][2] = belief1
+results[0][3] = belief2
+results[0][4] = win	
+results[0][5] = totalwin
+results[0][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[13],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[14],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[15],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[16],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[17],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[18],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[19],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[20],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[21],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[22],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[23],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[12],"11","B")
+
+
+// ##############################
+// 	Round 2
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 2)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[1][1] = action
+results[1][2] = belief1
+results[1][3] = belief2
+results[1][4] = win	
+results[1][5] = totalwin
+results[1][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[14],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[15],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[16],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[17],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[18],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[19],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[20],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[21],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[22],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[23],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[12],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[13],"11","B")
+
+
+// ##############################
+// 	Round 3
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 3)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[2][1] = action
+results[2][2] = belief1
+results[2][3] = belief2
+results[2][4] = win	
+results[2][5] = totalwin
+results[2][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[15],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[16],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[17],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[18],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[19],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[20],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[21],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[22],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[23],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[12],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[13],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[14],"11","B")
+
+
+// ##############################
+// 	Round 4
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 4)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[3][1] = action
+results[3][2] = belief1
+results[3][3] = belief2
+results[3][4] = win	
+results[3][5] = totalwin
+results[3][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[16],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[17],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[18],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[19],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[20],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[21],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[22],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[23],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[12],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[13],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[14],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[15],"11","B")
+
+
+// ##############################
+// 	Round 5
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 5)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[4][1] = action
+results[4][2] = belief1
+results[4][3] = belief2
+results[4][4] = win	
+results[4][5] = totalwin
+results[4][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[17],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[18],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[19],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[20],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[21],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[22],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[23],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[12],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[13],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[14],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[15],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[16],"11","B")
+
+
+// ##############################
+// 	Round 6
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 6)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[5][1] = action
+results[5][2] = belief1
+results[5][3] = belief2
+results[5][4] = win	
+results[5][5] = totalwin
+results[5][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[18],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[19],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[20],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[21],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[22],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[23],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[12],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[13],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[14],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[15],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[16],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[17],"11","B")
+
+
+// ##############################
+// 	Round 7
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 7)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[6][1] = action
+results[6][2] = belief1
+results[6][3] = belief2
+results[6][4] = win	
+results[6][5] = totalwin
+results[6][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[19],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[20],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[21],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[22],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[23],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[12],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[13],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[14],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[15],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[16],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[17],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[18],"11","B")
+
+
+// ##############################
+// 	Round 8
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 8)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[7][1] = action
+results[7][2] = belief1
+results[7][3] = belief2
+results[7][4] = win	
+results[7][5] = totalwin
+results[7][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[20],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[21],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[22],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[23],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[12],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[13],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[14],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[15],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[16],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[17],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[18],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[19],"11","B")
+
+
+// ##############################
+// 	Round 9
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 9)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[8][1] = action
+results[8][2] = belief1
+results[8][3] = belief2
+results[8][4] = win	
+results[8][5] = totalwin
+results[8][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[21],"0","B")
+matchManual(subject[1],"1","A")
+matchManual(subject[22],"1","B")
+matchManual(subject[2],"2","A")
+matchManual(subject[23],"2","B")
+matchManual(subject[3],"3","A")
+matchManual(subject[12],"3","B")
+matchManual(subject[4],"4","A")
+matchManual(subject[13],"4","B")
+matchManual(subject[5],"5","A")
+matchManual(subject[14],"5","B")
+matchManual(subject[6],"6","A")
+matchManual(subject[15],"6","B")
+matchManual(subject[7],"7","A")
+matchManual(subject[16],"7","B")
+matchManual(subject[8],"8","A")
+matchManual(subject[17],"8","B")
+matchManual(subject[9],"9","A")
+matchManual(subject[18],"9","B")
+matchManual(subject[10],"10","A")
+matchManual(subject[19],"10","B")
+matchManual(subject[11],"11","A")
+matchManual(subject[20],"11","B")
+
+
+// ##############################
+// 	Round 10
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 10)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[9][1] = action
+results[9][2] = belief1
+results[9][3] = belief2
+results[9][4] = win	
+results[9][5] = totalwin
+results[9][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"0","B")
+matchManual(subject[13],"6","B")
+matchManual(subject[2],"1","A")
+matchManual(subject[14],"7","A")
+matchManual(subject[3],"1","B")
+matchManual(subject[15],"7","B")
+matchManual(subject[4],"2","A")
+matchManual(subject[16],"8","A")
+matchManual(subject[5],"2","B")
+matchManual(subject[17],"8","B")
+matchManual(subject[6],"3","A")
+matchManual(subject[18],"9","A")
+matchManual(subject[7],"3","B")
+matchManual(subject[19],"9","B")
+matchManual(subject[8],"4","A")
+matchManual(subject[20],"10","A")
+matchManual(subject[9],"4","B")
+matchManual(subject[21],"10","B")
+matchManual(subject[10],"5","A")
+matchManual(subject[22],"11","A")
+matchManual(subject[11],"5","B")
+matchManual(subject[23],"11","B")
+
+
+// ##############################
+//     Round 10 
+// ##############################
+display(" Warten Sie nun auf die Instruktionen der Versuchsleiter ")
+inputNumber(checkExperimenter)
+assert(checkExperimenter == 333)
+wait("Bitte noch nicht weiter klicken")
+display(" <h1> 2. Teil des Experiments </h1> ")
+display("Sie treten im zweiten Teil erneut über zehn Runden mit wechselnden Mitspielern in Interaktion,<br> die alle entweder hier im Experimentallabor sitzen und an Ihrer Universität studieren oder<br> in einem anderen Experimentallabor sitzen und an einer anderen Universität studieren.<br><br> Es gelten genau die Selben Regeln wie im ersten Teil.")
+//you are ... 
+display("<h1>Sie interagieren in den folgenden zehn Runden mit Personen,<br>	die in einem anderen Experimentallabor sitzen und an einer anderen Universität studieren</h1>")
+wait("Weiter")
+display("Um sicher zu gehen, dass die Instruktionen verstanden wurden, wählen Sie die entsprechende Option:")
+display("A: Ich trete nun mit wechselnden Personen in Interaktion, die hier im Experimentallabor sitzen und an meiner Universität studieren")
+display("B: Ich trete nun mit wechselnden Personen in Interaktion, die in einem anderem Experimentallabor sitzen und an einer anderen Universität studieren.")
+option=""
+choice(option,"A","B")
+wait("Weiter")
+if (option == "A")
+{
+display("Bitte machen Sie sich noch einmal bewusst, dass Sie in den folgenden zehn Runden nur mit Personen interagieren,<br> die in einem anderem Experimentallabor sitzen und an einer anderen Universität studieren.")
+}
+// ##############################
+//     Round 11 - Preliminary
+// ##############################
+// ask for double beliefs
+display("Ich glaube, dass ein Spieler B aus diesem Experimentallabor, der mit mir an meiner Universität studiert, folgenden Betrag an mich transferiert:")
+inputNumber(extrabelief[10])
+display("Ich glaube, dass ein Spieler B aus einem anderen Experimentallabor, der an einer anderen Universität studiert, folgenden Betrag an mich transferiert:")
+inputNumber(extrabelief[11])
+assert(extrabelief[11]>=0 && extrabelief[11])
+display("Ein Spieler B aus diesem Experimentallabor, der mit mir an meiner Universität studiert, glaubt, dass Ich an ihn folgendenden Betrag ransferiere:")
+inputNumber(extrabelief[12])
+assert()
+display("Ein Spieler B aus einem anderen Experimentallabor, der an einer anderen Universität studiert, glaubt, dass Ich an ihn folgendenden Betrag ransferiere:")
+inputNumber(extrabelief[13])
+assert(extrabelief[10]>=0 && extrabelief[10]<=10 					  		  && extrabelief[12]>=0 && extrabelief[12]<=10 					  		  && extrabelief[13]>=0 && extrabelief[13]<=10)
+wait("Weiter")
+
+// show with whom they play
+display("Sie spielen mit einem Spieler B der hier im Experimentallabor sitzt und an Ihrer Universität studiert")
+wait("Weiter")
+// ##############################
+// 	Round 11
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 11)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[10][1] = action
+results[10][2] = belief1
+results[10][3] = belief2
+results[10][4] = win	
+results[10][5] = totalwin
+results[10][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"0","B")
+matchManual(subject[14],"6","B")
+matchManual(subject[3],"1","B")
+matchManual(subject[15],"7","B")
+matchManual(subject[4],"2","A")
+matchManual(subject[16],"8","A")
+matchManual(subject[5],"3","A")
+matchManual(subject[17],"9","A")
+matchManual(subject[6],"2","B")
+matchManual(subject[18],"8","B")
+matchManual(subject[7],"3","B")
+matchManual(subject[19],"9","B")
+matchManual(subject[8],"4","A")
+matchManual(subject[20],"10","A")
+matchManual(subject[9],"5","A")
+matchManual(subject[21],"11","A")
+matchManual(subject[10],"4","B")
+matchManual(subject[22],"10","B")
+matchManual(subject[11],"5","B")
+matchManual(subject[23],"11","B")
+
+
+// ##############################
+// 	Round 12
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 12)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[11][1] = action
+results[11][2] = belief1
+results[11][3] = belief2
+results[11][4] = win	
+results[11][5] = totalwin
+results[11][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"1","B")
+matchManual(subject[14],"7","B")
+matchManual(subject[3],"0","B")
+matchManual(subject[15],"6","B")
+matchManual(subject[4],"2","A")
+matchManual(subject[16],"8","A")
+matchManual(subject[5],"3","A")
+matchManual(subject[17],"9","A")
+matchManual(subject[6],"3","B")
+matchManual(subject[18],"9","B")
+matchManual(subject[7],"2","B")
+matchManual(subject[19],"8","B")
+matchManual(subject[8],"4","A")
+matchManual(subject[20],"10","A")
+matchManual(subject[9],"5","A")
+matchManual(subject[21],"11","A")
+matchManual(subject[10],"5","B")
+matchManual(subject[22],"11","B")
+matchManual(subject[11],"4","B")
+matchManual(subject[23],"10","B")
+
+
+// ##############################
+// 	Round 13
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 13)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[12][1] = action
+results[12][2] = belief1
+results[12][3] = belief2
+results[12][4] = win	
+results[12][5] = totalwin
+results[12][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"8","A")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"9","A")
+matchManual(subject[4],"0","B")
+matchManual(subject[16],"6","B")
+matchManual(subject[5],"1","B")
+matchManual(subject[17],"7","B")
+matchManual(subject[6],"4","A")
+matchManual(subject[18],"10","A")
+matchManual(subject[7],"5","A")
+matchManual(subject[19],"11","A")
+matchManual(subject[8],"2","B")
+matchManual(subject[20],"8","B")
+matchManual(subject[9],"3","B")
+matchManual(subject[21],"9","B")
+matchManual(subject[10],"4","B")
+matchManual(subject[22],"10","B")
+matchManual(subject[11],"5","B")
+matchManual(subject[23],"11","B")
+
+
+// ##############################
+// 	Round 14
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 14)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[13][1] = action
+results[13][2] = belief1
+results[13][3] = belief2
+results[13][4] = win	
+results[13][5] = totalwin
+results[13][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"8","A")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"9","A")
+matchManual(subject[4],"1","B")
+matchManual(subject[16],"7","B")
+matchManual(subject[5],"0","B")
+matchManual(subject[17],"6","B")
+matchManual(subject[6],"4","A")
+matchManual(subject[18],"10","A")
+matchManual(subject[7],"5","A")
+matchManual(subject[19],"11","A")
+matchManual(subject[8],"3","B")
+matchManual(subject[20],"9","B")
+matchManual(subject[9],"2","B")
+matchManual(subject[21],"8","B")
+matchManual(subject[10],"5","B")
+matchManual(subject[22],"11","B")
+matchManual(subject[11],"4","B")
+matchManual(subject[23],"10","B")
+
+
+// ##############################
+// 	Round 15
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 15)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[14][1] = action
+results[14][2] = belief1
+results[14][3] = belief2
+results[14][4] = win	
+results[14][5] = totalwin
+results[14][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"8","A")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"9","A")
+matchManual(subject[4],"2","B")
+matchManual(subject[16],"8","B")
+matchManual(subject[5],"3","B")
+matchManual(subject[17],"9","B")
+matchManual(subject[6],"4","A")
+matchManual(subject[18],"10","A")
+matchManual(subject[7],"5","A")
+matchManual(subject[19],"11","A")
+matchManual(subject[8],"4","B")
+matchManual(subject[20],"10","B")
+matchManual(subject[9],"5","B")
+matchManual(subject[21],"11","B")
+matchManual(subject[10],"0","B")
+matchManual(subject[22],"6","B")
+matchManual(subject[11],"1","B")
+matchManual(subject[23],"7","B")
+
+
+// ##############################
+// 	Round 16
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 16)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[15][1] = action
+results[15][2] = belief1
+results[15][3] = belief2
+results[15][4] = win	
+results[15][5] = totalwin
+results[15][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"8","A")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"9","A")
+matchManual(subject[4],"3","B")
+matchManual(subject[16],"9","B")
+matchManual(subject[5],"2","B")
+matchManual(subject[17],"8","B")
+matchManual(subject[6],"4","A")
+matchManual(subject[18],"10","A")
+matchManual(subject[7],"5","A")
+matchManual(subject[19],"11","A")
+matchManual(subject[8],"5","B")
+matchManual(subject[20],"11","B")
+matchManual(subject[9],"4","B")
+matchManual(subject[21],"10","B")
+matchManual(subject[10],"1","B")
+matchManual(subject[22],"7","B")
+matchManual(subject[11],"0","B")
+matchManual(subject[23],"6","B")
+
+
+// ##############################
+// 	Round 17
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 17)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[16][1] = action
+results[16][2] = belief1
+results[16][3] = belief2
+results[16][4] = win	
+results[16][5] = totalwin
+results[16][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"8","A")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"9","A")
+matchManual(subject[4],"4","A")
+matchManual(subject[16],"10","A")
+matchManual(subject[5],"5","A")
+matchManual(subject[17],"11","A")
+matchManual(subject[6],"0","B")
+matchManual(subject[18],"6","B")
+matchManual(subject[7],"1","B")
+matchManual(subject[19],"7","B")
+matchManual(subject[8],"4","B")
+matchManual(subject[20],"10","B")
+matchManual(subject[9],"5","B")
+matchManual(subject[21],"11","B")
+matchManual(subject[10],"2","B")
+matchManual(subject[22],"8","B")
+matchManual(subject[11],"3","B")
+matchManual(subject[23],"9","B")
+
+
+// ##############################
+// 	Round 18
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 18)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[17][1] = action
+results[17][2] = belief1
+results[17][3] = belief2
+results[17][4] = win	
+results[17][5] = totalwin
+results[17][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"8","A")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"9","A")
+matchManual(subject[4],"4","A")
+matchManual(subject[16],"10","A")
+matchManual(subject[5],"5","A")
+matchManual(subject[17],"11","A")
+matchManual(subject[6],"1","B")
+matchManual(subject[18],"7","B")
+matchManual(subject[7],"0","B")
+matchManual(subject[19],"6","B")
+matchManual(subject[8],"5","B")
+matchManual(subject[20],"11","B")
+matchManual(subject[9],"4","B")
+matchManual(subject[21],"10","B")
+matchManual(subject[10],"3","B")
+matchManual(subject[22],"9","B")
+matchManual(subject[11],"2","B")
+matchManual(subject[23],"8","B")
+
+
+// ##############################
+// 	Round 19
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 19)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[18][1] = action
+results[18][2] = belief1
+results[18][3] = belief2
+results[18][4] = win	
+results[18][5] = totalwin
+results[18][6] = time
+wait("Weiter")
+matchDone()
+matchManual(subject[0],"0","A")
+matchManual(subject[12],"6","A")
+matchManual(subject[1],"1","A")
+matchManual(subject[13],"7","A")
+matchManual(subject[2],"2","A")
+matchManual(subject[14],"8","A")
+matchManual(subject[3],"3","A")
+matchManual(subject[15],"9","A")
+matchManual(subject[4],"4","A")
+matchManual(subject[16],"10","A")
+matchManual(subject[5],"5","A")
+matchManual(subject[17],"11","A")
+matchManual(subject[6],"2","B")
+matchManual(subject[18],"8","B")
+matchManual(subject[7],"3","B")
+matchManual(subject[19],"9","B")
+matchManual(subject[8],"0","B")
+matchManual(subject[20],"6","B")
+matchManual(subject[9],"1","B")
+matchManual(subject[21],"7","B")
+matchManual(subject[10],"4","B")
+matchManual(subject[22],"10","B")
+matchManual(subject[11],"5","B")
+matchManual(subject[23],"11","B")
+
+
+// ##############################
+// 	Round 20
+// ##############################
+// belief stage 1
+// firstly reset variables for not containing any content
+belief1=""
+belief2=""
+action=""
+display("Ich glaube, dass Spieler B folgenden Betrag an mich transferiert:")
+inputNumber(belief1)
+assert(belief1>=0 && belief1<=10 && belief1==round(belief1))
+display("Der andere Spieler glaubt, dass Ich folgenden Betrag an ihn transferiere:")
+inputNumber(belief2)
+assert(belief2>=0 && belief2<=10 && belief2==round(belief2))
+display("<h5>Sie spielen zur Zeit mit wechselnden Spielern die alle mit Ihnen hier im Experimentallabor sitzen und an Ihrer Universität studieren.</h5>")
+wait("Weiter")
+// action stage
+display("Bitte geben Sie nun ein wie viele von Ihren 10 zur Verfügung stehenden Talern Sie dem anderen Spieler abgeben möchten:")
+inputNumber(action)
+assert(action>=0 && action<=10 && action==round(action))
+
+waitForPlayers()
+
+// calc actions
+win = 10 - action + multFactor *opponent.action
+totalwin = totalwin + win
+
+// info stage
+display("Ergebnisse der Runde " + 20)
+display("Sie haben " + action + " abgegeben. Das entspricht einem Betrag von " + action*multFactor)
+display("Spieler B hat " + opponent.action + " abgegeben. Das entspricht einem Betrag von " + opponent.action * multFactor)
+display("Ihr Taler-Einkommen aus dieser Runde: " + win)
+// results in first round
+results[19][1] = action
+results[19][2] = belief1
+results[19][3] = belief2
+results[19][4] = win	
+results[19][5] = totalwin
+results[19][6] = time
+wait("Weiter")
+display("Sie haben insgemsamt folgende Anzahl an Talern verdient: " + totalWin)
+display("Dies entspricht einem Betrag von: " + totalWin*0.05)
+display("<br><br> Bitte verständigen Sie nun die Versuchsleitung per Handzeichen")
+wait("Beenden")

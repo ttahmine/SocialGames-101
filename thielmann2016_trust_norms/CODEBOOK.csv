@@ -1,0 +1,15 @@
+Field,Meaning in this study,Source
+participant_id,"TN1_ (Study 1) or TN2_ (Study 2) followed by the participant's row (3 digits) in the authors' data file. The authors' id is not used.","Row of data_study1.csv / data_study2.csv"
+session_status,"complete for everyone: the shared files hold the final samples.",data_study<k>.csv
+treatment,"exp2 only: trust_first, the counterbalanced game order (order_games = 1: trust game, then dictator game). Only this order is included; the materials give the wording of this order only.",order_games
+role,"trustor (Spieler 1) on the trust-game rows; dictator (Zuteiler) on the dictator row of exp2.",materials_ger.pdf
+game,"1: the trust game. 2 (exp2): the dictator game with a different person. Blank on the should and want rows.",materials_ger.pdf
+stage,"should (how much one should send), want (how much one wants to send), send (the transfer actually made), dictator (exp2). All three trust answers were on one screen, in this order.",materials_ger.pdf
+response_order,"0: the transfer; 1: the dictator allocation (exp2). Blank on the should and want rows.",
+question_id,"Source variable: should_trust, want_trust, do_trust, dictator_game.",coding sheet.pdf
+question,"The question on the screen, German, typed from the authors' verbatim materials.",materials_ger.pdf
+response_set,"Study 1: 0 to 30 points in steps of 5. Study 2: 0,00 to 3,00 euros in steps of 0,50 (dropdown lists).",materials_ger.pdf (notes)
+response,"Points (Study 1) or euros with a decimal comma and two decimals (Study 2, e.g. 1,50).","should_trust, want_trust, do_trust, dictator_game"
+age,Age in years.,age
+gender,female or male.,sex
+education,"Highest school or university level, in the authors' English labels (e.g. German Abitur, University).",education

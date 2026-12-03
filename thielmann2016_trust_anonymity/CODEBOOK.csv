@@ -1,0 +1,15 @@
+Field,Meaning in this study,Source
+participant_id,"TA_ followed by the participant's row (4 digits) in the authors' data file. The authors' id is not used.",Row of data_trust-game_DQ_RRT_final.csv
+session_status,"complete for everyone: the shared file holds the final sample.",data_trust-game_DQ_RRT_final.csv
+treatment,"hypothetical (condition 2: imagined game, no payment) or incentivized (condition 3: real bonus paid by the panel provider). Condition 1 (randomized response) is left out.",condition
+role,"trustor (Spieler 1).",materials_german.pdf
+game,"1: the binary trust game.",materials_german.pdf
+stage,"trust: keep the 3,00€ or pass them on.",materials_german.pdf
+response_order,"0: the only decision.",
+question_id,"Source variable: trust_dq.",coding sheet.pdf
+question,"The decision screen, German, typed from the authors' verbatim materials.",materials_german.pdf
+response_set,"behalten | weitergeben (short labels for the two options shown).",materials_german.pdf
+response,"behalten (trust_dq = 1, keep) or weitergeben (trust_dq = 2, pass on).",trust_dq
+age,Age in years.,age
+gender,female or male.,sex.f
+education,"Highest school or university level, in the authors' labels (Hauptschule, Realschule, Abitur, University, Other). Blank for 2 people.",education.f

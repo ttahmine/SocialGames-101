@@ -1,0 +1,7 @@
+# Source and derived files are hash-checked; never convert line endings.
+*.csv -text
+*.jsonl -text
+**/original_data/*.json -text
+*.zip binary
+*.pdf binary
+*.qsf -text

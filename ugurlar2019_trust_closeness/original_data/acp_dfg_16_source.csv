@@ -1,0 +1,3593 @@
+source_row,Status,Progress,Duration__in_seconds_,Finished,DistributionChannel,UserLanguage,consent,Q125_1,Q125_2,Q125_3,Q125_4,Q125_5,Q125_6,Q125_7,QID493_2,QID493_8,QID493_9,QID493_10,QID493_11,QID493_12,Closeness_manipulati_1,Edu,Gender,Age,Native,Q223,Q224,Q225,close,mean_trust,return,filter_$
+1,IP Address,100,63,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","6
+Extremely much","6
+Extremely much","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",2,1,1,2,3,4,5,Bachelor's degree,Female,47,Yes,a lot of,my full,yes,1,5.857142857142857,2.1666666666666665,Selected
+2,IP Address,100,92,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1.5,3,,6,,9,"1.
+Not close at all",Bachelor's degree,Male,26,Yes,a lot of,my full,yes,2,4,4.875,
+3,IP Address,100,83,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","4
+Much
+","5
+Very much
+",2,1,2,1,2,11,9,Master's degree,Female,32,Yes,some,most of my,yes,1,6.428571428571429,3.1666666666666665,Selected
+4,IP Address,100,91,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","6
+Extremely much","5
+Very much
+","4
+Much
+","2
+Somewhat
+","5
+Very much
+",2,4,3,8,4,6,6,Bachelor's degree,Female,32,Yes,a lot of,my full,yes,2,5.142857142857143,4.5,Selected
+5,IP Address,100,93,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much",,,,,,,9,Bachelor's degree,Male,55,Yes,almost no,almost no,yes,1,6.714285714285714,,
+6,IP Address,100,95,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","4
+Much
+","6
+Extremely much",2,3,4,10,14,12,8,Bachelor's degree,Male,28,Yes,some,very little of my,yes,2,4.857142857142857,7.5,Selected
+7,IP Address,100,138,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","3
+Modereate amount","3
+Modereate amount","1
+Very slightly","1
+Very slightly","1
+Very slightly",,,,,,,6,Bachelor's degree,Male,23,Yes,quite a bit,my full,yes,2,3.7142857142857144,,
+8,IP Address,100,91,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","5
+Very much
+","3
+Modereate amount","5
+Very much
+","5
+Very much
+","3
+Modereate amount",1,3,5,7,8,10,9,Bachelor's degree,Male,30,Yes,some,most of my,yes,1,5.285714285714286,5.666666666666667,Selected
+9,IP Address,100,140,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","4
+Much
+","3
+Modereate amount","3
+Modereate amount",1,3,6,5,10,15,6,Some college,Female,33,Yes,some,some of my,yes,1,4.142857142857143,6.666666666666667,Selected
+10,IP Address,100,148,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","4
+Much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much",25,25,30,45,20,45,8,Bachelor's degree,Male,25,Yes,some,almost no,yes,1,5.857142857142857,31.666666666666668,Not Selected
+11,IP Address,100,133,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","2
+Somewhat
+","3
+Modereate amount","2
+Somewhat
+",3,6,9,12,15,18,7,Some college,Male,20,Yes,a lot of,my full,yes,2,3.4285714285714284,10.5,Selected
+12,IP Address,100,159,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+",2,4,5,6,8,9,2,Master's degree,Male,35,Yes,a lot of,my full,yes,2,4,5.666666666666667,Selected
+13,IP Address,100,128,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+","4
+Much
+","6
+Extremely much",2,3,2,22,2,2,9,Bachelor's degree,Female,40,Yes,a lot of,my full,yes,2,5.714285714285714,5.5,Not Selected
+14,IP Address,100,158,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",,,,,,,10. Very close,Bachelor's degree,Male,32,Yes,a lot of,most of my,yes,1,6.285714285714286,,
+15,IP Address,100,187,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much",2,3,4,6,7,9,10. Very close,Some college,Female,29,,quite a bit,my full,yes,1,4.571428571428571,5.166666666666667,Selected
+16,IP Address,100,173,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+",1,2,3,4,5,6,4,Bachelor's degree,Male,41,Yes,a lot of,my full,yes,2,3.5714285714285716,3.5,Selected
+17,IP Address,100,183,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","4
+Much
+",0,1,1,1,2,3,9,Some college,Male,50,Yes,a lot of,my full,yes,1,3.2857142857142856,1.3333333333333333,Selected
+18,IP Address,100,139,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+",1,4,4,3,5,6,8,Bachelor's degree,Male,52,Yes,quite a bit,most of my,yes,1,5.428571428571429,3.8333333333333335,Selected
+19,IP Address,100,189,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+","4
+Much
+",100,100,100,100,100,100,8,Master's degree,Female,32,Yes,very little,most of my,yes,2,6,100,Not Selected
+20,IP Address,100,204,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","3
+Modereate amount","4
+Much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",1,2,,6,,9,5,Master's degree,Male,35,Yes,quite a bit,my full,yes,2,4.428571428571429,4.5,
+21,IP Address,100,42,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","3
+Modereate amount","5
+Very much
+",1,1,1,1,1,1,7,Master's degree,Male,28,Yes,a lot of,my full,yes,1,5,1,Selected
+22,IP Address,100,144,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","5
+Very much
+","5
+Very much
+","4
+Much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much",2,4,3,4,5,6,9,Bachelor's degree,Female,27,Yes,a lot of,my full,yes,1,5.714285714285714,4,Selected
+23,IP Address,100,219,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+","5
+Very much
+","4
+Much
+",3,6,9,12,15,18,8,Bachelor's degree,Male,55,Yes,quite a bit,my full,yes,2,6,10.5,Selected
+24,IP Address,100,138,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","2
+Somewhat
+","4
+Much
+","3
+Modereate amount","5
+Very much
+",0.5,1,1,2,2,2,3,Bachelor's degree,Male,36,Yes,a lot of,my full,yes,2,5.571428571428571,1.4166666666666667,Selected
+25,IP Address,100,201,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+",63,66,99,21,55,88,10. Very close,High school degree,Female,30,Yes,some,my full,yes,2,6.571428571428571,65.33333333333333,Not Selected
+26,IP Address,100,209,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",1,3,5,6,8,9,2,Some college,Female,31,Yes,a lot of,my full,yes,2,6.142857142857143,5.333333333333333,Selected
+27,IP Address,100,222,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","4
+Much
+","5
+Very much
+","3
+Modereate amount","5
+Very much
+","3
+Modereate amount","2
+Somewhat
+",7,5,4,6,7,4,6,Master's degree,Male,33,Yes,almost no,very little of my,yes,1,4.428571428571429,5.5,Selected
+28,IP Address,100,224,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","6
+Extremely much",2,4,6,6,7,9,2,High school degree,Male,26,Yes,a lot of,my full,yes,2,3.857142857142857,5.666666666666667,Selected
+29,IP Address,100,221,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","3
+Modereate amount","2
+Somewhat
+","4
+Much
+","5
+Very much
+","6
+Extremely much",1,2,5,6,14,18,6,Some college,Female,51,Yes,quite a bit,my full,yes,2,3.857142857142857,7.666666666666667,Selected
+30,IP Address,100,238,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",2,5,6,8,10,12,9,Some college,Male,34,Yes,a lot of,my full,yes,2,4.857142857142857,7.166666666666667,Selected
+31,IP Address,100,175,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","4
+Much
+","3
+Modereate amount","5
+Very much
+","5
+Very much
+","4
+Much
+",2,5,5,7,10,15,7,Bachelor's degree,Male,26,Yes,a lot of,my full,yes,2,5.571428571428571,7.333333333333333,Selected
+32,IP Address,100,189,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+","4
+Much
+",2,5,9,11,14,18,9,Master's degree,Male,39,Yes,a lot of,my full,yes,2,6,9.833333333333334,Selected
+33,IP Address,100,227,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much",2,5,7,10,12,15,9,Bachelor's degree,Male,30,Yes,some,most of my,yes,2,6.571428571428571,8.5,Selected
+34,IP Address,100,67,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","3
+Modereate amount","4
+Much
+","5
+Very much
+","1
+Very slightly","5
+Very much
+","2
+Somewhat
+",3,4,7,6,7,12,8,Bachelor's degree,Male,32,Yes,a lot of,my full,yes,2,4.714285714285714,6.5,Selected
+35,IP Address,100,235,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","4
+Much
+","4
+Much
+","6
+Extremely much",3,6,9,12,15,18,9,Bachelor's degree,Male,29,Yes,a lot of,my full,yes,1,4.285714285714286,10.5,Selected
+36,IP Address,100,221,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","3
+Modereate amount","1
+Very slightly","3
+Modereate amount","2
+Somewhat
+","2
+Somewhat
+",2,2,4,3,2,3,7,Bachelor's degree,Male,30,Yes,a lot of,my full,yes,2,3.5714285714285716,2.6666666666666665,Selected
+37,IP Address,100,65,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","4
+Much
+","6
+Extremely much","5
+Very much
+","4
+Much
+","6
+Extremely much",35,45,25,30,15,20,8,Bachelor's degree,Male,25,Yes,very little,some of my,yes,1,6,28.333333333333332,Not Selected
+38,IP Address,100,225,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","4
+Much
+","5
+Very much
+","6
+Extremely much",1,3,4,5,7,8,"1.
+Not close at all",Some college,Male,26,Yes,a lot of,my full,yes,2,3.7142857142857144,4.666666666666667,Selected
+39,IP Address,100,238,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","2
+Somewhat
+","2
+Somewhat
+","6
+Extremely much","6
+Extremely much","6
+Extremely much",1.5,3,5,6,8,9,5,Master's degree,Male,33,Yes,a lot of,my full,yes,2,4.142857142857143,5.416666666666667,Selected
+40,IP Address,100,183,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","4
+Much
+","3
+Modereate amount","4
+Much
+",2,5,9,12,16,19,6,Bachelor's degree,Male,40,Yes,a lot of,my full,yes,1,4.428571428571429,10.5,Not Selected
+41,IP Address,100,259,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+","4
+Much
+","4
+Much
+","3
+Modereate amount",1.5,3,,6,,9,2,Bachelor's degree,Male,27,Yes,a lot of,my full,yes,2,5.857142857142857,4.875,
+42,IP Address,100,260,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much",122,100,103,110,105,106,10. Very close,Bachelor's degree,Male,51,Yes,a lot of,some of my,yes,2,6.571428571428571,107.66666666666667,Not Selected
+43,IP Address,100,232,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","4
+Much
+",1,2,2,3,5,5,8,Bachelor's degree,Female,41,Yes,a lot of,my full,yes,1,6,3,Selected
+44,IP Address,100,171,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","6
+Extremely much",2,2,3,5,6,5,9,Bachelor's degree,Female,28,Yes,a lot of,my full,yes,1,6.142857142857143,3.8333333333333335,Selected
+45,IP Address,100,190,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","3
+Modereate amount","2
+Somewhat
+","3
+Modereate amount","6
+Extremely much","4
+Much
+",3,5,2,5,10,6,8,Master's degree,Male,30,Yes,very little,some of my,yes,1,4.857142857142857,5.166666666666667,Selected
+46,IP Address,100,249,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","1
+Very slightly","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","1
+Very slightly","3
+Modereate amount",1,2,5,8,10,12,5,Bachelor's degree,Male,32,Yes,very little,very little of my,yes,1,2.7142857142857144,6.333333333333333,Selected
+47,IP Address,100,286,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",2,4,5,7,8,9,9,Bachelor's degree,Male,28,Yes,very little,almost no,yes,2,6.428571428571429,5.833333333333333,Selected
+48,IP Address,100,296,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","6
+Extremely much",1,3,2,5,4,8,9,Master's degree,Female,64,Yes,very little,my full,yes,1,5.714285714285714,3.8333333333333335,Selected
+49,IP Address,100,237,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+",1,4,6,3,8,3,7,Bachelor's degree,Male,40,Yes,very little,some of my,yes,2,6.285714285714286,4.166666666666667,Selected
+50,IP Address,100,270,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","3
+Modereate amount","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",2,4,5,7,9,10,10. Very close,Master's degree,Female,37,Yes,a lot of,my full,yes,1,5,6.166666666666667,Selected
+51,IP Address,100,249,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","4
+Much
+","5
+Very much
+",1,2,1,2,2,3,8,Bachelor's degree,Male,34,Yes,some,most of my,yes,2,5.285714285714286,1.8333333333333333,Selected
+52,IP Address,100,276,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+",50,50,25,30,50,50,8,Bachelor's degree,Male,44,Yes,quite a bit,some of my,yes,2,5,42.5,Not Selected
+53,IP Address,100,296,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",3,6,9,12,15,18,10. Very close,High school degree,Female,44,Yes,quite a bit,most of my,yes,1,7,10.5,Selected
+54,IP Address,100,208,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+","5
+Very much
+","3
+Modereate amount",2,2,5,6,8,9,9,Bachelor's degree,Female,40,Yes,some,some of my,yes,1,5.857142857142857,5.333333333333333,Selected
+55,IP Address,100,265,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","5
+Very much
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","4
+Much
+",2,3,4,5,6,1,7,Bachelor's degree,Male,25,Yes,very little,my full,yes,2,5,3.5,Selected
+56,IP Address,100,298,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","1
+Very slightly","4
+Much
+","2
+Somewhat
+","1
+Very slightly","3
+Modereate amount","4
+Much
+",1,3,4,5,7,9,"1.
+Not close at all",Bachelor's degree,Male,57,Yes,a lot of,my full,yes,2,3.4285714285714284,4.833333333333333,Selected
+57,IP Address,100,305,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",1,3,5,6,8,9,9,Bachelor's degree,Female,26,Yes,a lot of,my full,yes,1,7,5.333333333333333,Selected
+58,IP Address,100,190,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","4
+Much
+","4
+Much
+",2,5,6,11,12,15,8,Bachelor's degree,Male,34,Yes,a lot of,my full,yes,1,5,8.5,Selected
+59,IP Address,100,293,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount",0,1,,6,,9,"1.
+Not close at all",Some college,Female,36,Yes,a lot of,my full,yes,2,4,4,
+60,IP Address,100,303,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",2,4,6,8,10,12,8,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,1,4,7,Selected
+61,IP Address,100,218,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","3
+Modereate amount","5
+Very much
+","5
+Very much
+","6
+Extremely much",1.5,3,,6,,9,2,Master's degree,Female,29,Yes,a lot of,my full,yes,2,4,4.875,
+62,IP Address,100,269,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","1
+Very slightly","3
+Modereate amount","2
+Somewhat
+","5
+Very much
+","4
+Much
+","5
+Very much
+",2,4,4,4,5,6,8,Bachelor's degree,Male,29,Yes,a lot of,my full,yes,1,4,4.166666666666667,Selected
+63,IP Address,100,140,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",1,2,1,2,1,2,10. Very close,Bachelor's degree,Female,51,Yes,some,very little of my,yes,2,6.571428571428571,1.5,Selected
+64,IP Address,100,245,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","2
+Somewhat
+","4
+Much
+","6
+Extremely much","6
+Extremely much",0,1,2,2,3,6,10. Very close,Master's degree,Male,27,Yes,a lot of,my full,yes,1,4,2.3333333333333335,Selected
+65,IP Address,100,326,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","6
+Extremely much",1,2,4,5,7,7,4,Bachelor's degree,Female,29,Yes,a lot of,my full,yes,2,4.571428571428571,4.333333333333333,Selected
+66,IP Address,100,218,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","4
+Much
+","3
+Modereate amount",3,5,7,10,13,18,6,Bachelor's degree,Female,40,Yes,a lot of,most of my,yes,1,5.142857142857143,9.333333333333334,Selected
+67,IP Address,100,232,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+",12,2,5,12,2,5,10. Very close,Master's degree,Male,56,Yes,quite a bit,my full,no,2,6.428571428571429,6.333333333333333,Selected
+68,IP Address,100,144,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","4
+Much
+","2
+Somewhat
+","3
+Modereate amount","5
+Very much
+","3
+Modereate amount",2,5,8,10,12,15,7,Bachelor's degree,Male,29,Yes,some,very little of my,yes,2,4.428571428571429,8.666666666666666,Selected
+69,IP Address,100,305,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",2,3,1,2,3,4,6,Bachelor's degree,Male,35,Yes,almost no,almost no,yes,2,5.285714285714286,2.5,Selected
+70,IP Address,100,172,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount",2,3,5,6,6,9,8,Bachelor's degree,Female,25,Yes,a lot of,my full,yes,2,4,5.166666666666667,Selected
+71,IP Address,100,336,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",3,6,9,12,15,18,10. Very close,Bachelor's degree,Male,40,Yes,a lot of,my full,yes,1,5.714285714285714,10.5,Selected
+72,IP Address,100,346,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1.5,3,4,6,7,9,7,Bachelor's degree,Female,49,No,quite a bit,most of my,yes,1,4,5.083333333333333,Selected
+73,IP Address,100,298,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","1
+Very slightly","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","1
+Very slightly","0 
+Not at all
+",1,3,2,10,12,10,5,Master's degree,Female,28,Yes,almost no,most of my,yes,2,1.8571428571428572,6.333333333333333,Selected
+74,IP Address,100,344,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",1,3,4,6,7,9,10. Very close,Bachelor's degree,Male,49,Yes,a lot of,my full,yes,1,7,5,Selected
+75,IP Address,100,329,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",2,4,7,10,13,16,7,High school degree,Male,,Yes,some,some of my,yes,1,5.714285714285714,8.666666666666666,Selected
+76,IP Address,100,356,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","1
+Very slightly","2
+Somewhat
+","1
+Very slightly","0 
+Not at all
+","1
+Very slightly",1,2,2,2,2,2,"1.
+Not close at all",Bachelor's degree,Female,51,Yes,a lot of,my full,yes,2,2,1.8333333333333333,Selected
+77,IP Address,100,371,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1.5,,,,,,4,Some college,Female,48,Yes,a lot of,my full,yes,1,4,1.5,
+78,IP Address,100,344,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",0,1,2,3,4,5,8,Bachelor's degree,Male,28,Yes,a lot of,my full,no,2,5,2.5,Selected
+79,IP Address,100,297,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1.5,3,,6,,9,"1.
+Not close at all",Bachelor's degree,Male,34,Yes,a lot of,my full,yes,2,4,4.875,
+80,IP Address,100,353,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+",3,6,9,12,15,18,10. Very close,Bachelor's degree,Male,27,Yes,a lot of,my full,yes,1,6,10.5,Selected
+81,IP Address,100,160,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","5
+Very much
+","5
+Very much
+","4
+Much
+","4
+Much
+","4
+Much
+",2,5,7,9,12,15,7,Bachelor's degree,Female,28,Yes,a lot of,my full,yes,1,5.142857142857143,8.333333333333334,Selected
+82,IP Address,100,297,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+",2,4,8,11,14,17,9,Bachelor's degree,Male,26,Yes,very little,some of my,yes,1,6.571428571428571,9.333333333333334,Selected
+83,IP Address,100,279,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",4,6,9,16,20,24,9,Master's degree,Male,28,Yes,quite a bit,some of my,no,2,5.857142857142857,13.166666666666666,Not Selected
+84,IP Address,100,385,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",1.5,3,,6,,9,10. Very close,Bachelor's degree,Female,26,Yes,quite a bit,my full,yes,1,6.857142857142857,4.875,
+85,IP Address,100,397,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",2,3,5,6,7,10,10. Very close,Bachelor's degree,Male,32,,a lot of,my full,yes,1,4.285714285714286,5.5,Selected
+86,IP Address,100,219,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+",1,2,3,4,5,6,10. Very close,Bachelor's degree,Female,46,Yes,quite a bit,my full,yes,1,3.2857142857142856,3.5,Selected
+87,IP Address,100,173,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","3
+Modereate amount",2,2,2,2,2,2,8,Master's degree,Male,28,Yes,a lot of,my full,yes,2,4.428571428571429,2,Selected
+88,IP Address,100,317,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","6
+Extremely much","5
+Very much
+",2,3,5,8,10,15,8,Master's degree,Male,29,Yes,a lot of,my full,yes,1,6.285714285714286,7.166666666666667,Selected
+89,IP Address,100,404,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","4
+Much
+","5
+Very much
+","6
+Extremely much",2,4,6,8,10,12,"1.
+Not close at all",Bachelor's degree,Female,21,Yes,a lot of,my full,yes,2,3.7142857142857144,7,Selected
+90,IP Address,100,84,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","3
+Modereate amount","4
+Much
+",3,8,5,12,4,1,6,Bachelor's degree,Male,25,Yes,very little,most of my,yes,1,4.714285714285714,5.5,Selected
+91,IP Address,100,394,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","1
+Very slightly","4
+Much
+","4
+Much
+","5
+Very much
+","6
+Extremely much",1,3,4,6,7,9,6,Some college,Male,71,Yes,a lot of,my full,yes,2,3.857142857142857,5,Selected
+92,IP Address,100,333,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount",3,6,9,12,15,18,9,Master's degree,Female,37,Yes,very little,my full,yes,2,4.857142857142857,10.5,Selected
+93,IP Address,100,293,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","2
+Somewhat
+","2
+Somewhat
+","2
+Somewhat
+",0,2,2,3,4,4,"1.
+Not close at all",Some college,Female,71,Yes,a lot of,my full,yes,2,3.5714285714285716,2.5,Selected
+94,IP Address,100,194,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","6
+Extremely much","5
+Very much
+","4
+Much
+","5
+Very much
+",2,1,2,3,5,6,8,Bachelor's degree,Male,54,Yes,a lot of,my full,yes,1,5.714285714285714,3.1666666666666665,Selected
+95,IP Address,100,377,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+",2,5,6,8,3,8,7,Bachelor's degree,Female,25,Yes,a lot of,my full,yes,1,4.857142857142857,5.333333333333333,Selected
+96,IP Address,100,411,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",2,5,6,10,9,15,9,Bachelor's degree,Male,29,Yes,a lot of,my full,yes,1,6,7.833333333333333,Selected
+97,IP Address,100,312,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","4
+Much
+",0,0,0,0,0,0,"1.
+Not close at all",Bachelor's degree,Male,36,Yes,quite a bit,my full,yes,2,3,0,Selected
+98,IP Address,100,406,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","5
+Very much
+","1
+Very slightly","3
+Modereate amount","6
+Extremely much","4
+Much
+",3,6,9,12,15,18,9,Bachelor's degree,Female,50,Yes,a lot of,my full,yes,1,5,10.5,Selected
+99,IP Address,100,250,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","3
+Modereate amount","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","5
+Very much
+",3,6,9,12,15,18,8,Bachelor's degree,Male,58,Yes,quite a bit,most of my,yes,1,4.142857142857143,10.5,Selected
+100,IP Address,100,347,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+",2,4,7,10,12,14,9,Bachelor's degree,Male,33,Yes,quite a bit,most of my,yes,1,6.428571428571429,8.166666666666666,Selected
+101,IP Address,100,240,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+",20,19,10,20,10,20,8,Some college,Male,26,Yes,some,very little of my,yes,1,5.571428571428571,16.5,Not Selected
+102,IP Address,100,427,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",2,4,6,8,10,15,9,Master's degree,Male,52,Yes,a lot of,my full,no,1,5.571428571428571,7.5,Selected
+103,IP Address,100,407,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",1.5,3,,6,8,9,10. Very close,Master's degree,Male,46,Yes,a lot of,my full,yes,1,4.571428571428571,5.5,
+104,IP Address,100,373,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",2,4,6,6,10,12,9,Master's degree,Male,24,Yes,quite a bit,my full,yes,1,5.571428571428571,6.666666666666667,Selected
+105,IP Address,100,127,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+","5
+Very much
+","6
+Extremely much",1,3,4,3,2,1,9,Bachelor's degree,Male,48,Yes,very little,very little of my,yes,2,6.428571428571429,2.3333333333333335,Selected
+106,IP Address,100,376,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+","3
+Modereate amount","5
+Very much
+",1,3,6,8,10,3,10. Very close,Bachelor's degree,Female,28,Yes,a lot of,my full,yes,2,5.142857142857143,5.166666666666667,Selected
+107,IP Address,100,238,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","6
+Extremely much","4
+Much
+","4
+Much
+",2,3,2,1,1,1,8,Bachelor's degree,Male,35,Yes,quite a bit,most of my,yes,1,5.714285714285714,1.6666666666666667,Selected
+108,IP Address,100,475,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","5
+Very much
+","5
+Very much
+",3,4,9,12,15,18,7,Master's degree,Male,44,Yes,very little,most of my,yes,1,4.428571428571429,10.166666666666666,Selected
+109,IP Address,100,423,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","3
+Modereate amount","6
+Extremely much","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",2,3,2,3,3,2,8,Bachelor's degree,Male,49,Yes,some,my full,yes,2,5.571428571428571,2.5,Selected
+110,IP Address,100,123,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",2,4,6,7,9,9,8,Bachelor's degree,Male,38,Yes,a lot of,my full,yes,2,4.142857142857143,6.166666666666667,Selected
+111,IP Address,100,483,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",3,6,9,12,15,18,10. Very close,Master's degree,Male,52,Yes,a lot of,my full,yes,1,5.857142857142857,10.5,Selected
+112,IP Address,100,502,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","4
+Much
+","5
+Very much
+",2,1,2,3,5,1,8,Bachelor's degree,Male,40,Yes,a lot of,my full,yes,2,5.857142857142857,2.3333333333333335,Selected
+113,IP Address,100,122,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","4
+Much
+","4
+Much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","5
+Very much
+",2,1,2,0,1,2,9,Master's degree,Male,42,Yes,a lot of,my full,yes,1,5.857142857142857,1.3333333333333333,Selected
+114,IP Address,100,351,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+",1,2,4,5,7,10,"1.
+Not close at all",Bachelor's degree,Female,33,Yes,a lot of,my full,yes,2,3,4.833333333333333,Selected
+115,IP Address,100,483,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","4
+Much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+",1,3,4,2,8,6,8,Bachelor's degree,Female,25,Yes,a lot of,my full,yes,1,5.428571428571429,4,Selected
+116,IP Address,100,390,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","2
+Somewhat
+","4
+Much
+","3
+Modereate amount","6
+Extremely much",1.5,3,,6,,9,2,Master's degree,Female,62,Yes,quite a bit,my full,yes,2,3.5714285714285716,4.875,
+117,IP Address,100,218,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+",1.5,3,,6,,9,9,Some college,Female,33,Yes,quite a bit,my full,yes,1,3.857142857142857,4.875,
+118,IP Address,100,470,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+","5
+Very much
+","5
+Very much
+",2,3,7,10,14,16,9,Bachelor's degree,Male,40,Yes,very little,most of my,yes,2,6.428571428571429,8.666666666666666,Selected
+119,IP Address,100,414,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",3,6,9,12,15,18,10. Very close,Bachelor's degree,Male,28,Yes,a lot of,my full,yes,2,5,10.5,Selected
+120,IP Address,100,154,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+",2,3,3,5,4,3,6,Bachelor's degree,Male,27,Yes,quite a bit,most of my,yes,1,5.285714285714286,3.3333333333333335,Selected
+121,IP Address,100,102,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",2,1,4,6,3,2,8,Master's degree,Male,30,Yes,a lot of,my full,yes,2,6.142857142857143,3,Selected
+122,IP Address,100,347,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+",3,12,21,48,75,102,"1.
+Not close at all",Bachelor's degree,Female,61,No,quite a bit,my full,yes,1,5.571428571428571,43.5,Not Selected
+123,IP Address,100,174,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+",0,0,0,0,0,0,"1.
+Not close at all",Some college,Female,34,Yes,a lot of,my full,yes,2,1,0,Selected
+124,IP Address,100,546,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","4
+Much
+","5
+Very much
+",2,4,6,8,10,15,9,Bachelor's degree,Male,35,Yes,some,most of my,yes,2,6.285714285714286,7.5,Selected
+125,IP Address,100,578,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much",2,3,4,6,7,9,2,Bachelor's degree,Female,35,Yes,a lot of,my full,yes,2,4.714285714285714,5.166666666666667,Selected
+126,IP Address,100,517,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","3
+Modereate amount","4
+Much
+","6
+Extremely much",3,2,3,2,2,3,8,Bachelor's degree,Male,52,Yes,some,my full,yes,1,5.428571428571429,2.5,Selected
+127,IP Address,100,588,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1,3,4,6,7,9,10. Very close,Bachelor's degree,Male,26,Yes,a lot of,my full,yes,1,4,5,Selected
+128,IP Address,100,275,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+",3,6,9,12,15,18,8,Bachelor's degree,Female,25,Yes,some,my full,yes,1,5.285714285714286,10.5,Selected
+129,IP Address,100,577,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","3
+Modereate amount","2
+Somewhat
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",2,3,4,5,8,10,3,Master's degree,Male,58,Yes,a lot of,my full,yes,1,4.285714285714286,5.333333333333333,Selected
+130,IP Address,100,538,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","3
+Modereate amount","5
+Very much
+","5
+Very much
+","3
+Modereate amount","4
+Much
+","4
+Much
+",3,6,9,12,15,18,9,Master's degree,Male,32,Yes,quite a bit,very little of my,yes,1,5.285714285714286,10.5,Selected
+131,IP Address,100,398,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","5
+Very much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+",1,2,3,4,5,6,6,Bachelor's degree,Male,34,Yes,a lot of,my full,yes,2,5.142857142857143,3.5,Selected
+132,IP Address,100,266,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+",3,6,9,12,15,18,10. Very close,Bachelor's degree,Female,55,Yes,a lot of,my full,yes,1,4.857142857142857,10.5,Selected
+133,IP Address,100,615,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","4
+Much
+",2,5,5,8,12,15,9,Master's degree,Male,27,Yes,a lot of,my full,yes,2,6,7.833333333333333,Selected
+134,IP Address,100,254,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","4
+Much
+","4
+Much
+",1,1,1,2,3,4,2,Some college,Female,23,Yes,quite a bit,my full,yes,2,3.4285714285714284,2,Selected
+135,IP Address,100,408,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","3
+Modereate amount",1,2,1,4,1,1,8,Bachelor's degree,Male,45,Yes,some,very little of my,yes,2,4.714285714285714,1.6666666666666667,Selected
+136,IP Address,100,663,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",2,4,6,8,10,12,2,High school degree,Male,37,Yes,a lot of,my full,yes,2,4.571428571428571,7,Selected
+137,IP Address,100,580,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","2
+Somewhat
+","3
+Modereate amount","4
+Much
+",3,,,,,,9,Master's degree,Male,38,Yes,a lot of,my full,yes,1,3.142857142857143,3,
+138,IP Address,100,87,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much",5,6,7,10,9,10,10. Very close,Master's degree,Female,56,Yes,quite a bit,most of my,no,1,6.714285714285714,7.833333333333333,Selected
+139,IP Address,100,147,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","1
+Very slightly","3
+Modereate amount","4
+Much
+","3
+Modereate amount","1
+Very slightly","3
+Modereate amount",4,3,2,3,4,6,7,Bachelor's degree,Female,32,Yes,a lot of,my full,yes,1,3.5714285714285716,3.6666666666666665,Selected
+140,IP Address,100,680,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","4
+Much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+",4,,,,,,9,Master's degree,Male,35,Yes,quite a bit,most of my,yes,1,6.285714285714286,4,
+141,IP Address,100,540,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","4
+Much
+","6
+Extremely much",3,6,6,10,12,15,10. Very close,Bachelor's degree,Female,46,Yes,quite a bit,very little of my,yes,1,5.714285714285714,8.666666666666666,Selected
+142,IP Address,100,453,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","4
+Much
+","3
+Modereate amount",1,2,3,4,5,6,7,Master's degree,Female,46,Yes,quite a bit,most of my,yes,1,5.428571428571429,3.5,Selected
+143,IP Address,100,603,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","5
+Very much
+","2
+Somewhat
+","2
+Somewhat
+","4
+Much
+","3
+Modereate amount","5
+Very much
+",2,1,8,7,7,4,7,Bachelor's degree,Female,45,Yes,a lot of,my full,yes,2,4.142857142857143,4.833333333333333,Selected
+144,IP Address,100,357,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","3
+Modereate amount","4
+Much
+","3
+Modereate amount","5
+Very much
+","2
+Somewhat
+",2,4,7,9,12,15,9,Master's degree,Male,29,Yes,very little,my full,yes,2,4.428571428571429,8.166666666666666,Selected
+145,IP Address,100,359,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","4
+Much
+","4
+Much
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+",2,5,7,10,9,15,8,Bachelor's degree,Male,58,Yes,some,most of my,yes,1,5,8,Selected
+146,IP Address,100,728,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","6
+Extremely much","6
+Extremely much",1.5,3,,6,,9,2,Bachelor's degree,Female,28,Yes,quite a bit,my full,yes,2,4.571428571428571,4.875,
+147,IP Address,100,447,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+",2,4,5,6,8,12,9,Bachelor's degree,Female,42,Yes,quite a bit,most of my,yes,1,6.571428571428571,6.166666666666667,Selected
+148,IP Address,100,707,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","6
+Extremely much","4
+Much
+","6
+Extremely much",2,2,1,2,1,2,10. Very close,Bachelor's degree,Male,55,Yes,a lot of,my full,yes,2,6,1.6666666666666667,Selected
+149,IP Address,100,430,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","3
+Modereate amount","6
+Extremely much","6
+Extremely much","6
+Extremely much",3,3,6,9,12,15,10. Very close,Master's degree,Female,58,Yes,a lot of,my full,yes,1,4.285714285714286,8,Selected
+150,IP Address,100,170,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","5
+Very much
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","2
+Somewhat
+","4
+Much
+",2,3,2,3,2,3,7,Some college,Male,32,Yes,a lot of,my full,yes,2,4.428571428571429,2.5,Selected
+151,IP Address,100,698,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","2
+Somewhat
+","3
+Modereate amount","5
+Very much
+",3,6,9,12,15,18,7,Bachelor's degree,Male,43,Yes,some,most of my,yes,2,3.4285714285714284,10.5,Selected
+152,IP Address,100,630,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","4
+Much
+","2
+Somewhat
+","5
+Very much
+",1,2,3,4,5,6,8,Bachelor's degree,Male,42,Yes,quite a bit,my full,yes,1,4.285714285714286,3.5,Selected
+153,IP Address,100,340,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","4
+Much
+","6
+Extremely much","4
+Much
+","6
+Extremely much","6
+Extremely much",9,18,27,36,45,54,8,Master's degree,Male,40,Yes,very little,very little of my,yes,2,6.285714285714286,31.5,Not Selected
+154,IP Address,100,590,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","4
+Much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+",2,3,5,2,2,3,10. Very close,Bachelor's degree,Female,53,Yes,a lot of,my full,yes,1,5.428571428571429,2.8333333333333335,Selected
+155,IP Address,100,461,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","1
+Very slightly","0 
+Not at all
+","1
+Very slightly","0 
+Not at all
+","0 
+Not at all
+",0,0,0,0,0,0,7,Bachelor's degree,Male,48,Yes,very little,some of my,yes,2,1.2857142857142858,0,Selected
+156,IP Address,100,793,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","5
+Very much
+","4
+Much
+","6
+Extremely much","4
+Much
+","6
+Extremely much","6
+Extremely much",1.5,3,,6,,9,10. Very close,Master's degree,Female,39,No,quite a bit,most of my,yes,1,5.857142857142857,4.875,
+157,IP Address,100,556,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","1
+Very slightly","1
+Very slightly","1
+Very slightly","1
+Very slightly","1
+Very slightly",1,3,3,6,7,9,4,Bachelor's degree,Male,34,Yes,quite a bit,my full,yes,2,3.142857142857143,4.833333333333333,Selected
+158,IP Address,100,448,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","6
+Extremely much","3
+Modereate amount","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",2,3,4,2,5,6,10. Very close,Master's degree,Male,27,,a lot of,my full,yes,2,5.142857142857143,3.6666666666666665,Selected
+159,IP Address,100,550,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+",3,6,9,12,15,18,8,Bachelor's degree,Male,27,Yes,a lot of,my full,yes,2,5.714285714285714,10.5,Selected
+160,IP Address,100,439,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","2
+Somewhat
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",0,2,3,5,6,9,10. Very close,Some college,Female,34,Yes,quite a bit,my full,yes,1,5.285714285714286,4.166666666666667,Selected
+161,IP Address,100,860,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","3
+Modereate amount","5
+Very much
+","5
+Very much
+","4
+Much
+","4
+Much
+",30,30,50,40,20,20,8,Bachelor's degree,Female,45,Yes,quite a bit,some of my,yes,2,5.571428571428571,31.666666666666668,Not Selected
+162,IP Address,100,240,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","6
+Extremely much","5
+Very much
+","4
+Much
+","6
+Extremely much","5
+Very much
+","5
+Very much
+",3,6,9,12,15,18,10. Very close,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,2,6,10.5,Selected
+163,IP Address,100,353,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",0,1,3,5,7,9,2,Bachelor's degree,Male,27,Yes,some,my full,yes,2,4,4.166666666666667,Selected
+164,IP Address,100,300,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","4
+Much
+","2
+Somewhat
+","4
+Much
+","5
+Very much
+","5
+Very much
+",2,4,5,7,10,15,8,Master's degree,Male,28,Yes,a lot of,my full,yes,1,4,7.166666666666667,Selected
+165,IP Address,100,876,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","3
+Modereate amount","3
+Modereate amount","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+",0,0,1,1,2,3,8,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,2,4.285714285714286,1.1666666666666667,Selected
+166,IP Address,100,502,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","1
+Very slightly","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",0,1,3,5,7,9,"1.
+Not close at all",PhD,Male,36,Yes,a lot of,my full,yes,2,3.7142857142857144,4.166666666666667,Selected
+167,IP Address,100,230,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",1,2,3,4,5,6,10. Very close,Master's degree,Female,29,Yes,almost no,almost no,yes,1,6.142857142857143,3.5,Selected
+168,IP Address,100,971,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",0,1,1,2,2,3,6,Bachelor's degree,Male,61,Yes,a lot of,my full,yes,1,4,1.5,Selected
+169,IP Address,100,747,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","4
+Much
+","3
+Modereate amount","5
+Very much
+","6
+Extremely much",1,3,4,6,7,9,5,Bachelor's degree,Female,59,Yes,a lot of,my full,yes,2,4,5,Selected
+170,IP Address,100,694,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",3,6,9,12,15,18,10. Very close,Bachelor's degree,Male,37,Yes,a lot of,my full,yes,2,6.571428571428571,10.5,Selected
+171,IP Address,100,243,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+","6
+Extremely much",2,1,1,1,2,1,9,Master's degree,Male,30,Yes,quite a bit,my full,yes,2,6.571428571428571,1.3333333333333333,Selected
+172,IP Address,100,1050,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+",2,4,6,8,10,12,4,High school degree,Female,26,Yes,quite a bit,most of my,yes,2,3.7142857142857144,7,Selected
+173,IP Address,100,1005,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",3,6,9,12,15,18,6,Bachelor's degree,Male,32,Yes,some,some of my,yes,1,5.571428571428571,10.5,Selected
+174,IP Address,100,435,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","4
+Much
+","4
+Much
+","3
+Modereate amount",2,5,8,11,14,15,7,Bachelor's degree,Female,33,Yes,some,most of my,yes,1,4.571428571428571,9.166666666666666,Selected
+175,IP Address,100,268,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","4
+Much
+","4
+Much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+",2,5,7,9,13,16,8,Bachelor's degree,Male,38,Yes,some,very little of my,yes,1,6,8.666666666666666,Selected
+176,IP Address,100,347,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",3,6,9,12,15,18,9,Bachelor's degree,Male,35,Yes,a lot of,my full,yes,2,5.857142857142857,10.5,Selected
+177,IP Address,100,145,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",1.5,3,,6,,9,10. Very close,Bachelor's degree,Female,32,Yes,quite a bit,my full,yes,1,6.142857142857143,4.875,
+178,IP Address,100,217,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",2,3,5,6,9,10,9,Bachelor's degree,Male,35,Yes,a lot of,my full,yes,2,5.428571428571429,5.833333333333333,Selected
+179,IP Address,100,914,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",3,6,9,12,15,18,8,Bachelor's degree,Male,42,Yes,a lot of,my full,yes,2,4,10.5,Selected
+180,IP Address,100,68,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+",2,2,2,2,2,2,9,Bachelor's degree,Male,,Yes,almost no,almost no,yes,2,5.714285714285714,2,Selected
+181,IP Address,100,806,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","2
+Somewhat
+","4
+Much
+","4
+Much
+","3
+Modereate amount","3
+Modereate amount","2
+Somewhat
+",3,6,9,12,15,18,6,Bachelor's degree,Female,62,Yes,a lot of,my full,yes,1,4,10.5,Selected
+182,IP Address,100,136,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","1
+Very slightly","1
+Very slightly","1
+Very slightly","1
+Very slightly","1
+Very slightly","1
+Very slightly",1,2,3,5,6,8,6,Bachelor's degree,Male,34,Yes,a lot of,my full,yes,2,2.2857142857142856,4.166666666666667,Selected
+183,IP Address,100,1242,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","4
+Much
+","4
+Much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much",1.5,3,,6,,9,8,Bachelor's degree,Male,27,Yes,a lot of,my full,yes,2,4.857142857142857,4.875,
+184,IP Address,100,85,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","4
+Much
+","3
+Modereate amount","3
+Modereate amount","4
+Much
+","5
+Very much
+","1
+Very slightly",1,5,6,8,11,16,7,Bachelor's degree,Male,40,Yes,some,very little of my,yes,1,4.142857142857143,7.833333333333333,Selected
+185,IP Address,100,204,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1,2,3,4,5,6,10. Very close,Master's degree,Male,35,Yes,a lot of,my full,yes,1,4,3.5,Selected
+186,IP Address,100,822,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",1.5,3,4,6,5,8,"1.
+Not close at all",Bachelor's degree,Male,32,Yes,a lot of,my full,yes,2,6.142857142857143,4.583333333333333,Selected
+187,IP Address,100,489,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","6
+Extremely much",6,4,6,8,10,12,3,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,2,4.428571428571429,7.666666666666667,Selected
+188,IP Address,100,274,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","2
+Somewhat
+","4
+Much
+","2
+Somewhat
+","4
+Much
+","3
+Modereate amount","3
+Modereate amount",2,5,8,11,14,17,8,Master's degree,Female,33,Yes,some,some of my,yes,1,4,9.5,Selected
+189,IP Address,100,154,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",2,4,5,8,12,15,10. Very close,Master's degree,Female,40,Yes,a lot of,my full,yes,2,4,7.666666666666667,Selected
+190,IP Address,100,1346,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much",2,4,3,6,4,6,9,Bachelor's degree,Female,26,Yes,a lot of,my full,yes,1,6.285714285714286,4.166666666666667,Selected
+191,IP Address,100,1120,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","4
+Much
+","4
+Much
+","3
+Modereate amount",3,6,9,12,15,18,7,Bachelor's degree,Male,28,Yes,a lot of,my full,yes,1,4.571428571428571,10.5,Selected
+192,IP Address,100,771,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","3
+Modereate amount","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",0,2,3,4,5,6,2,Bachelor's degree,Male,27,Yes,a lot of,most of my,yes,2,4.142857142857143,3.3333333333333335,Selected
+193,IP Address,100,109,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",1.5,3,,6,,9,10. Very close,Bachelor's degree,Female,27,Yes,a lot of,my full,yes,1,7,4.875,
+194,IP Address,100,250,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","2
+Somewhat
+","4
+Much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much",3,3,6,8,10,15,10. Very close,High school degree,Female,31,Yes,quite a bit,my full,yes,2,5.285714285714286,7.5,Selected
+195,IP Address,100,186,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","5
+Very much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much",2,4,6,8,10,12,9,Master's degree,Male,30,Yes,very little,very little of my,yes,2,6.142857142857143,7,Selected
+196,IP Address,100,305,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","2
+Somewhat
+","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",2,4,6,8,10,12,9,Bachelor's degree,Male,32,Yes,a lot of,my full,yes,1,4.857142857142857,7,Selected
+197,IP Address,100,349,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","3
+Modereate amount","3
+Modereate amount",2,2,2,2,2,2,6,Bachelor's degree,Female,29,Yes,some,most of my,yes,1,4.857142857142857,2,Selected
+198,IP Address,100,236,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","4
+Much
+",2,4,7,9,12,15,9,Bachelor's degree,Male,29,Yes,quite a bit,most of my,yes,1,6,8.166666666666666,Selected
+199,IP Address,100,1585,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+","3
+Modereate amount","6
+Extremely much",3,6,9,12,15,18,9,Bachelor's degree,Male,44,Yes,a lot of,most of my,yes,1,5.142857142857143,10.5,Selected
+200,IP Address,100,404,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","4
+Much
+","2
+Somewhat
+","1
+Very slightly","3
+Modereate amount","6
+Extremely much",1,1,1,2,5,5,7,Bachelor's degree,Female,30,Yes,a lot of,my full,yes,2,3.4285714285714284,2.5,Selected
+201,IP Address,100,376,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",2,3,2,3,2,2,8,Bachelor's degree,Male,38,Yes,quite a bit,most of my,yes,2,5.857142857142857,2.3333333333333335,Selected
+202,IP Address,100,1437,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","3
+Modereate amount","2
+Somewhat
+","4
+Much
+",3,6,9,12,15,18,"1.
+Not close at all",Bachelor's degree,Female,62,Yes,very little,some of my,yes,1,5.142857142857143,10.5,Selected
+203,IP Address,100,357,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","5
+Very much
+","6
+Extremely much",3,6,9,12,15,18,10. Very close,Some college,Male,33,Yes,a lot of,my full,yes,1,2.5714285714285716,10.5,Selected
+204,IP Address,100,141,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","3
+Modereate amount","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",2,4,6,6,8,10,8,Bachelor's degree,Male,39,Yes,a lot of,most of my,yes,2,5.285714285714286,6,Selected
+205,IP Address,100,127,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","4
+Much
+",1,2,3,4,5,6,8,Some college,Male,34,Yes,a lot of,my full,yes,1,3.2857142857142856,3.5,Selected
+206,IP Address,100,269,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","4
+Much
+","2
+Somewhat
+","5
+Very much
+","6
+Extremely much",1,3,4,6,6,8,3,High school degree,Female,50,Yes,a lot of,my full,yes,2,3.7142857142857144,4.666666666666667,Selected
+207,IP Address,100,101,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+","3
+Modereate amount","3
+Modereate amount",2,5,6,5,2,3,8,Bachelor's degree,Female,25,Yes,almost no,almost no,yes,2,4.857142857142857,3.8333333333333335,Selected
+208,IP Address,100,1302,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","4
+Much
+","5
+Very much
+","2
+Somewhat
+",2,3,4,5,6,8,10. Very close,Bachelor's degree,Female,45,Yes,a lot of,my full,yes,1,4.428571428571429,4.666666666666667,Selected
+209,IP Address,100,718,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",2,5,4,6,8,10,9,Master's degree,Male,30,Yes,a lot of,my full,yes,1,5.857142857142857,5.833333333333333,Selected
+210,IP Address,100,188,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","1
+Very slightly","3
+Modereate amount","1
+Very slightly",2,4,6,8,10,12,5,Bachelor's degree,Male,30,Yes,a lot of,my full,yes,2,3.4285714285714284,7,Selected
+211,IP Address,100,259,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1.5,3,,6,,9,10. Very close,Bachelor's degree,Female,23,Yes,a lot of,my full,yes,1,4,4.875,
+212,IP Address,100,1868,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount",1,2,3,4,5,6,4,Bachelor's degree,Male,28,Yes,a lot of,my full,yes,2,4,3.5,Selected
+213,IP Address,100,130,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","2
+Somewhat
+",1.5,3,,6,,9,"1.
+Not close at all",Bachelor's degree,Female,47,Yes,a lot of,my full,yes,2,1.8571428571428572,4.875,
+214,IP Address,100,513,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","6
+Extremely much","6
+Extremely much",1,2,4,6,7,8,6,Bachelor's degree,Male,38,Yes,a lot of,my full,yes,2,4.142857142857143,4.666666666666667,Selected
+215,IP Address,100,118,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","4
+Much
+","6
+Extremely much","5
+Very much
+",2,5,7,11,13,15,10. Very close,Bachelor's degree,Male,30,Yes,very little,very little of my,yes,2,6.142857142857143,8.833333333333334,Selected
+216,IP Address,100,835,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",0,1,1,2,2,3,8,Bachelor's degree,Male,46,Yes,a lot of,my full,yes,1,4,1.5,Selected
+217,IP Address,100,530,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","2
+Somewhat
+","5
+Very much
+","1
+Very slightly",1,2,3,4,5,6,9,Bachelor's degree,Female,25,Yes,a lot of,my full,yes,1,3.5714285714285716,3.5,Selected
+218,IP Address,100,80,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","2
+Somewhat
+","4
+Much
+","3
+Modereate amount",1,1,1,1,1,1,5,Some college,Male,35,Yes,some,some of my,yes,1,4.571428571428571,1,Selected
+219,IP Address,100,279,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","4
+Much
+","6
+Extremely much",6,5,3,7,5,3,10. Very close,Bachelor's degree,Male,,Yes,very little,most of my,yes,1,6.142857142857143,4.833333333333333,Selected
+220,IP Address,100,178,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","4
+Much
+",3,6,9,12,15,18,7,Bachelor's degree,Female,47,Yes,a lot of,my full,yes,1,3.857142857142857,10.5,Selected
+221,IP Address,100,189,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","4
+Much
+","2
+Somewhat
+",0,0,0,0,0,0,5,Some college,Female,29,Yes,a lot of,my full,yes,2,4.142857142857143,0,Selected
+222,IP Address,100,250,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","2
+Somewhat
+",2,4,6,8,10,12,6,Bachelor's degree,Male,32,,a lot of,my full,yes,2,4.714285714285714,7,Selected
+223,IP Address,100,368,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","4
+Much
+","5
+Very much
+","6
+Extremely much",1,3,4,6,6,9,5,Some college,Female,39,Yes,a lot of,my full,yes,2,3.5714285714285716,4.833333333333333,Selected
+224,IP Address,100,2418,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","6
+Extremely much",1.5,3,,6,,9,10. Very close,PhD,Male,37,Yes,a lot of,my full,yes,1,3.4285714285714284,4.875,
+225,IP Address,100,156,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+","4
+Much
+",2,2,3,6,7,9,9,Bachelor's degree,Male,30,Yes,some,most of my,yes,1,6.285714285714286,4.833333333333333,Selected
+226,IP Address,100,141,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+",1,2,3,4,5,6,7,Bachelor's degree,Male,33,Yes,very little,almost no,yes,1,5,3.5,Selected
+227,IP Address,100,953,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+","4
+Much
+",2,3,5,4,6,5,9,Bachelor's degree,Female,28,Yes,a lot of,most of my,yes,2,5.571428571428571,4.166666666666667,Selected
+228,IP Address,100,95,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","4
+Much
+","2
+Somewhat
+","3
+Modereate amount","5
+Very much
+","3
+Modereate amount",2,4,6,10,12,15,6,Bachelor's degree,Male,32,Yes,a lot of,my full,yes,2,4.571428571428571,8.166666666666666,Selected
+229,IP Address,100,316,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","4
+Much
+","3
+Modereate amount",1,2,3,4,5,6,3,Bachelor's degree,Male,52,Yes,a lot of,my full,yes,2,4.142857142857143,3.5,Selected
+230,IP Address,100,127,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+",1,2,3,4,3,4,7,Bachelor's degree,Male,48,Yes,very little,most of my,yes,1,5.142857142857143,2.8333333333333335,Selected
+231,IP Address,100,442,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","6
+Extremely much",2,4,6,8,10,12,2,Bachelor's degree,Male,35,Yes,a lot of,my full,yes,2,3.857142857142857,7,Selected
+232,IP Address,100,186,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","4
+Much
+","4
+Much
+","2
+Somewhat
+","3
+Modereate amount","5
+Very much
+","2
+Somewhat
+",2,4,7,10,14,17,8,Master's degree,Male,28,Yes,quite a bit,most of my,yes,1,4.714285714285714,9,Selected
+233,IP Address,100,190,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+",1,2,3,4,5,6,9,Bachelor's degree,Male,54,Yes,very little,almost no,yes,2,6.571428571428571,3.5,Selected
+234,IP Address,100,284,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",2,5,7,9,11,15,9,Bachelor's degree,Male,56,Yes,a lot of,some of my,yes,1,6.428571428571429,8.166666666666666,Selected
+235,IP Address,100,1245,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","4
+Much
+","3
+Modereate amount",2,4,8,10,13,16,7,Bachelor's degree,Female,47,Yes,a lot of,my full,yes,1,5.285714285714286,8.833333333333334,Selected
+236,IP Address,100,181,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","3
+Modereate amount",3,6,9,12,15,18,8,Bachelor's degree,Male,28,Yes,a lot of,my full,yes,1,5.571428571428571,10.5,Selected
+237,IP Address,100,122,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","3
+Modereate amount","4
+Much
+","6
+Extremely much","5
+Very much
+","4
+Much
+","6
+Extremely much",1,2,3,4,5,6,"1.
+Not close at all",Bachelor's degree,Female,47,Yes,some,very little of my,no,1,5.714285714285714,3.5,Selected
+238,IP Address,100,230,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+",3,4,6,8,10,12,8,Master's degree,Male,30,Yes,a lot of,my full,yes,2,5.142857142857143,7.166666666666667,Selected
+239,IP Address,100,334,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","4
+Much
+","3
+Modereate amount","1
+Very slightly","1
+Very slightly","0 
+Not at all
+",0,1,2,3,4,5,2,Master's degree,Male,26,No,a lot of,my full,yes,2,3.857142857142857,2.5,Selected
+240,IP Address,100,520,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1,3,4,6,7,9,10. Very close,Bachelor's degree,Male,50,Yes,a lot of,my full,yes,1,4,5,Selected
+241,IP Address,100,317,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","5
+Very much
+","4
+Much
+",3,6,9,12,15,18,10. Very close,Master's degree,Female,32,Yes,a lot of,my full,yes,1,5,10.5,Selected
+242,IP Address,100,191,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",3,5,8,10,12,15,10. Very close,Bachelor's degree,Female,27,Yes,a lot of,my full,yes,1,4.857142857142857,8.833333333333334,Selected
+243,IP Address,100,115,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much","6
+Extremely much",3,3,3,3,3,3,10. Very close,Bachelor's degree,Male,30,Yes,quite a bit,some of my,yes,2,6.714285714285714,3,Selected
+244,IP Address,100,116,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","5
+Very much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","3
+Modereate amount",2,3,4,2,5,6,7,Bachelor's degree,Male,24,Yes,some,almost no,yes,2,5.571428571428571,3.6666666666666665,Selected
+245,IP Address,100,215,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+","5
+Very much
+","4
+Much
+","6
+Extremely much",3,6,9,12,15,18,9,Master's degree,Female,37,Yes,a lot of,most of my,yes,1,6,10.5,Selected
+246,IP Address,100,123,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+",3,6,9,12,15,18,10. Very close,Bachelor's degree,Female,26,Yes,a lot of,my full,yes,1,4,10.5,Selected
+247,IP Address,100,137,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","4
+Much
+","2
+Somewhat
+","5
+Very much
+","5
+Very much
+","3
+Modereate amount","2
+Somewhat
+",2,4,5,6,8,9,9,Master's degree,Female,37,Yes,a lot of,my full,yes,2,4.857142857142857,5.666666666666667,Selected
+248,IP Address,100,742,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",2,5,8,10,14,16,10. Very close,Bachelor's degree,Male,30,Yes,quite a bit,my full,yes,2,6.285714285714286,9.166666666666666,Selected
+249,IP Address,100,336,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",2,4,6,8,10,12,10. Very close,Some college,Female,26,Yes,a lot of,my full,yes,1,5.571428571428571,7,Selected
+250,IP Address,100,141,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+","4
+Much
+","4
+Much
+","6
+Extremely much",2,1,2,1,2,1,9,Bachelor's degree,Female,29,Yes,a lot of,my full,yes,1,6,1.5,Selected
+251,IP Address,100,748,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+",3,6,9,12,15,18,9,,Male,30,Yes,quite a bit,my full,no,2,5.428571428571429,10.5,Selected
+252,IP Address,100,93,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","6
+Extremely much","1
+Very slightly","1
+Very slightly","4
+Much
+",2,1,2,3,2,1,8,Bachelor's degree,Female,23,Yes,some,my full,yes,1,3.857142857142857,1.8333333333333333,Selected
+253,IP Address,100,152,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","6
+Extremely much","5
+Very much
+","4
+Much
+","6
+Extremely much","4
+Much
+","4
+Much
+",1,1,1,5,6,2,8,Bachelor's degree,Male,30,Yes,some,most of my,yes,1,5.857142857142857,2.6666666666666665,Selected
+254,IP Address,100,384,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","5
+Very much
+","4
+Much
+","5
+Very much
+","6
+Extremely much","5
+Very much
+",1,4,7,8,12,17,9,Master's degree,Male,39,Yes,a lot of,my full,yes,2,6.285714285714286,8.166666666666666,Selected
+255,IP Address,100,219,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+",1,2,3,4,5,6,9,Bachelor's degree,Female,25,Yes,a lot of,my full,yes,2,5.285714285714286,3.5,Selected
+256,IP Address,100,807,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","4
+Much
+","6
+Extremely much",65,23,21,54,89,8,10. Very close,Bachelor's degree,Male,32,Yes,almost no,most of my,yes,2,6.142857142857143,43.333333333333336,Not Selected
+257,IP Address,100,782,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","5
+Very much
+","6
+Extremely much","5
+Very much
+","6
+Extremely much",2,5,8,9,13,16,10. Very close,Master's degree,Male,30,Yes,almost no,almost no,yes,1,6.714285714285714,8.833333333333334,Selected
+258,IP Address,100,154,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","3
+Modereate amount","4
+Much
+","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount",1,2,3,4,5,6,6,Bachelor's degree,Male,38,Yes,some,my full,yes,2,4.142857142857143,3.5,Selected
+259,IP Address,100,178,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","5
+Very much
+","6
+Extremely much","4
+Much
+",3,6,9,12,15,18,8,Bachelor's degree,Male,28,Yes,a lot of,my full,yes,1,5.285714285714286,10.5,Selected
+260,IP Address,100,618,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+",3,6,9,12,15,18,8,Bachelor's degree,Male,35,Yes,a lot of,most of my,yes,2,5.571428571428571,10.5,Selected
+261,IP Address,100,471,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","5
+Very much
+","5
+Very much
+","3
+Modereate amount","4
+Much
+","4
+Much
+","4
+Much
+",3,6,9,12,15,18,10. Very close,Bachelor's degree,Female,25,Yes,a lot of,my full,yes,1,5,10.5,Selected
+262,IP Address,100,488,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",99,98,97,96,95,94,9,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,2,6,96.5,Not Selected
+263,IP Address,100,534,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",3,6,9,12,15,18,7,Bachelor's degree,Female,30,Yes,quite a bit,most of my,no,2,4.142857142857143,10.5,Selected
+264,IP Address,100,75,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","3
+Modereate amount","5
+Very much
+",3,6,9,12,15,18,10. Very close,Master's degree,Male,38,Yes,a lot of,my full,yes,2,5.285714285714286,10.5,Selected
+265,IP Address,100,278,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","2
+Somewhat
+","3
+Modereate amount","3
+Modereate amount","4
+Much
+","6
+Extremely much","6
+Extremely much",0,0,0,0,0,0,10. Very close,Some college,Male,33,Yes,quite a bit,my full,yes,1,4.428571428571429,0,Selected
+266,IP Address,100,679,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",0,1,3,6,8,10,9,Some college,Male,41,Yes,quite a bit,my full,yes,1,4,4.666666666666667,Selected
+267,IP Address,100,1110,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","3
+Modereate amount","5
+Very much
+","5
+Very much
+","4
+Much
+",2,3,6,8,10,12,8,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,1,5.285714285714286,6.833333333333333,Selected
+268,IP Address,100,1683,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","3
+Modereate amount","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",3,6,9,12,15,18,6,Master's degree,Female,58,Yes,very little,almost no,yes,2,5.714285714285714,10.5,Selected
+269,IP Address,100,259,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount",1,2,3,4,5,6,4,Bachelor's degree,Male,25,Yes,some,some of my,yes,2,4,3.5,Selected
+270,IP Address,100,550,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","3
+Modereate amount","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","5
+Very much
+","6
+Extremely much",1,3,5,4,6,8,6,Some college,Female,25,Yes,a lot of,my full,yes,2,4.714285714285714,4.5,Selected
+271,IP Address,100,391,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","4
+Much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much",1.5,,,,,,10. Very close,Bachelor's degree,Female,44,Yes,a lot of,my full,yes,1,4.428571428571429,1.5,
+272,IP Address,100,196,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","0 
+Not at all
+","1
+Very slightly","2
+Somewhat
+","3
+Modereate amount","4
+Much
+","5
+Very much
+","6
+Extremely much",1,2,3,4,5,6,8,Bachelor's degree,Male,30,Yes,some,some of my,yes,2,4,3.5,Selected
+273,IP Address,100,517,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",1,1,0,2,2,3,9,Bachelor's degree,Female,48,Yes,a lot of,my full,yes,2,5.428571428571429,1.5,Selected
+274,IP Address,100,205,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","6
+Extremely much","6
+Extremely much","5
+Very much
+","3
+Modereate amount","4
+Much
+",2,5,6,8,10,13,8,Bachelor's degree,Female,,Yes,quite a bit,most of my,yes,1,5.857142857142857,7.333333333333333,Selected
+275,IP Address,100,603,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","3
+Modereate amount","4
+Much
+",2,3,6,8,10,12,8,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,2,5.285714285714286,6.833333333333333,Selected
+276,IP Address,100,232,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+",1.5,3,,6,,9,4,High school degree,Male,22,Yes,a lot of,my full,yes,2,6,4.875,
+277,IP Address,100,380,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","3
+Modereate amount","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+",2,3,2,1,3,2,7,Bachelor's degree,Male,27,Yes,quite a bit,some of my,yes,1,5.285714285714286,2.1666666666666665,Selected
+278,IP Address,100,316,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","1
+Very slightly","3
+Modereate amount","3
+Modereate amount","4
+Much
+","5
+Very much
+","3
+Modereate amount","5
+Very much
+",2,4,35,10,5,3,10. Very close,Master's degree,Male,27,Yes,very little,very little of my,yes,1,4.428571428571429,9.833333333333334,Not Selected
+279,IP Address,100,249,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+","4
+Much
+",1,3,3,5,2,2,8,Bachelor's degree,Male,43,Yes,quite a bit,most of my,yes,2,5.428571428571429,2.6666666666666665,Selected
+280,IP Address,100,347,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","2
+Somewhat
+","1
+Very slightly","4
+Much
+","4
+Much
+","4
+Much
+","4
+Much
+",3,6,9,12,15,18,7,Master's degree,Male,30,Yes,a lot of,my full,yes,2,4,10.5,Selected
+281,IP Address,100,117,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+","4
+Much
+","5
+Very much
+",1,2,3,4,5,6,9,Bachelor's degree,Male,25,Yes,a lot of,my full,yes,1,5.571428571428571,3.5,Selected
+282,IP Address,100,928,True,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","3
+Modereate amount","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much",3,6,9,12,15,18,9,Bachelor's degree,Male,63,Yes,quite a bit,some of my,yes,1,5.571428571428571,10.5,Selected
+283,IP Address,22,76,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+284,IP Address,43,120,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+285,IP Address,4,4,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+286,IP Address,4,7,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+287,IP Address,52,252,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","2
+Somewhat
+","3
+Modereate amount","1
+Very slightly","6
+Extremely much","4
+Much
+","5
+Very much
+",,,,,,,,,,,,,,,1,4.285714285714286,,
+288,IP Address,52,79,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","5
+Very much
+","5
+Very much
+","4
+Much
+","6
+Extremely much","3
+Modereate amount","4
+Much
+",,,,,,,,,,,,,,,1,5.571428571428571,,
+289,IP Address,22,156,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+290,IP Address,4,93,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+291,IP Address,52,52,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","4
+Much
+","3
+Modereate amount","5
+Very much
+","3
+Modereate amount","2
+Somewhat
+",,,,,,,,,,,,,,,1,4.571428571428571,,
+292,IP Address,4,322,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+293,IP Address,22,250,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+294,IP Address,52,1043,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","3
+Modereate amount","3
+Modereate amount","5
+Very much
+","6
+Extremely much","4
+Much
+",,,,,,,,,,,,,,,1,5.142857142857143,,
+295,IP Address,52,1271,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","5
+Very much
+","4
+Much
+","4
+Much
+","5
+Very much
+","4
+Much
+","2
+Somewhat
+","1
+Very slightly",,,,,,,,,,,,,,,2,4.571428571428571,,
+296,IP Address,22,112,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+297,IP Address,22,39,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+298,IP Address,22,12,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+299,IP Address,4,64,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+300,IP Address,52,1796,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","4
+Much
+","3
+Modereate amount","5
+Very much
+",,,,,,,,,,,,,,,1,4.714285714285714,,
+301,IP Address,87,275,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","2
+Somewhat
+","5
+Very much
+","4
+Much
+","3
+Modereate amount","6
+Extremely much","5
+Very much
+","4
+Much
+",2,3,6,5,10,16,10. Very close,Bachelor's degree,Female,37,Yes,,,,2,5.142857142857143,7,Selected
+302,IP Address,4,11,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+303,IP Address,22,27,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+304,IP Address,22,54,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+305,IP Address,22,91,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,
+306,IP Address,22,28,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+307,IP Address,52,212,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","4
+Much
+","4
+Much
+","5
+Very much
+","5
+Very much
+","5
+Very much
+","6
+Extremely much","4
+Much
+",,,,,,,,,,,,,,,1,5.714285714285714,,
+308,IP Address,52,44,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much","6
+Extremely much",,,,,,,,,,,,,,,1,7,,
+309,IP Address,22,85,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,1,,,
+310,IP Address,22,33,False,anonymous,EN,"Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",,,,,,,,,,,,,,,,,,,,,,2,,,

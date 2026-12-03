@@ -1,0 +1,115 @@
+{
+  "labels": {
+    "Progress": "Progress",
+    "Duration (in seconds)": "Duration (in seconds)",
+    "Finished": "Finished",
+    "Q27": "General information\n\n \n\nThe purpose of this study is to explore resource allocation patterns in interpersonal interactions. Specifically, we will ask you to allocate certain payoffs between yourself and another person. After the resource allocation task, we will ask you to complete questionnaires that assess your thoughts and attitudes about the game and your counterpart. We will also ask you to provide demographic information. Overall, this survey will take approximately 5 minutes. For your participation in this study, you will receive a Prolific payment of £0.50. You will also receive a bonus payment based on your decision and the decision of one other participant who also participates in the study. \n\n\n\nYou must be at least 18 years old to participate in this study. There are no obvious risks to participating. The risks to participating are no greater than those encountered in everyday life. You will never be pressed for an answer, and your answers will never be judged. \n\n\n\nYour participation in this stud",
+    "Q62": "The question below aims to check whether you have understood the instructions.\n\n\n \nHow much will you earn if both of you choose to:\n\n \n(a) give away all of your 50 cents; \n\n(b) keep all of your 50 cents?\n\n \n\n \n\nPlease select the option that gives the correct answer both for (a) AND (b).",
+    "Q65": "The question below aims to check whether you have understood the instructions.\n\n\n \nHow much will you earn if both of you choose to:\n\n \n(a) give away all of your 50 cents; \n\n(b) keep all of your 50 cents?\n\n \n\n \n\nPlease select the option that gives the correct answer both for (a) AND (b).",
+    "own_shape": "Which of the following shapes would you prefer?",
+    "own_shape_DO_1": "Which of the following shapes would you prefer? - Display Order <span style=\"color:#ffffff;\">a</span>",
+    "own_shape_DO_2": "Which of the following shapes would you prefer? - Display Order <span style=\"color:#ffffff;\">b</span>",
+    "own_color": "Which of the following colors would you prefer?",
+    "own_color_DO_1": "Which of the following colors would you prefer? - Display Order <span style=\"color:#1abc9c;\">Green</span>",
+    "own_color_DO_2": "Which of the following colors would you prefer? - Display Order <span style=\"color:#3498db;\">Blue</span>",
+    "Contribution_BT_1": "The allocation below is between you and your interaction partner \n\nwho is a member of Blue Triangles. \n\n \n\nHow many cents do you wish to give the \"Blue Triangle\" interaction partner? - 1",
+    "Contribution_GT_1": "The allocation below is between you and your interaction partner \n\nwho is a member of Green Triangles. \n\n \n\nHow many cents do you wish to give the \"Green Triangle\" interaction partner? - 1",
+    "Contribution_GS_1": "The allocation below is between you and your interaction partner \n\nwho is a member of Green Squares. \n\n \n\nHow many cents do you wish to give the \"Green Square\" interaction partner? - 1",
+    "Contribution_BS_1": "The allocation below is between you and your interaction partner \n\nwho is a member of Blue Squares. \n\n \n\nHow many cents do you wish to give to the \"Blue Square\" interaction partner? - 1",
+    "FL_12_DO_CL_Decision": "FL_12 - Block Randomizer - Display Order CL_Decision",
+    "FL_12_DO_CC_Decision": "FL_12 - Block Randomizer - Display Order CC_Decision",
+    "FL_12_DO_NL_Decision": "FL_12 - Block Randomizer - Display Order NL_Decision",
+    "FL_12_DO_NC_Decision": "FL_12 - Block Randomizer - Display Order NC_Decision",
+    "Closeness_GS": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is a member of Green Squares:",
+    "Closeness_GT": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is a member of Green Triangles:",
+    "Closeness_BS": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is a member of Blue Squares:",
+    "Closeness_BT": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is a member of Blue Squares:",
+    "age": "How old are you?",
+    "gender": "What is your gender?",
+    "Education": "What is the highest educational level you have reached?",
+    "Residency": "What is your current country of residence?"
+  },
+  "value_labels": {
+    "Finished": {
+      "0": "False",
+      "1": "True"
+    },
+    "Q27": {
+      "1": "Yes, I am 18 or older and would like to take part in this study",
+      "2": "No, I would not like to participate"
+    },
+    "Q62": {
+      "1": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "2": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents.",
+      "4": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "5": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents."
+    },
+    "Q65": {
+      "1": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "2": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents.",
+      "4": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "5": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents."
+    },
+    "own_shape": {
+      "1": "a",
+      "2": "b"
+    },
+    "own_color": {
+      "1": "Green",
+      "2": "Blue"
+    },
+    "Closeness_GS": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_GT": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_BS": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_BT": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "gender": {
+      "1": "Female",
+      "2": "Male",
+      "3": "Other"
+    },
+    "Education": {
+      "1": "Less than undergraduate degree",
+      "2": "Undergraduate degree",
+      "3": "Master's degree",
+      "4": "Doctorate",
+      "5": "Other"
+    },
+    "Residency": {
+      "1": "US",
+      "2": "Other"
+    }
+  },
+  "source_sha256": "ab47a329d5bc75b972129ad37ddf6e4ecdce628cd036d27712bf5531d8312906"
+}

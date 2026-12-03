@@ -1,0 +1,1629 @@
+{
+ "par_no": {
+  "label": ""
+ },
+ "V7": {
+  "label": "Status"
+ },
+ "V10": {
+  "label": "Finished"
+ },
+ "Q147": {
+  "label": "Thank you for your interest in participating in our study. Mobile phones are nor applicable to vi..."
+ },
+ "Q8": {
+  "label": "CONSENT TO PARTICIPATE IN RESEARCH You are invited to participate in a research project conducted...",
+  "values": {
+   "1": "Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",
+   "2": "No, I would not like to participate or am ineligible."
+  }
+ },
+ "Q90": {
+  "label": "Task 1: Economic Decision For this task you will be matched with another participant. Please keep..."
+ },
+ "Q83_1": {
+  "label": "Timing-First Click"
+ },
+ "Q83_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q83_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q83_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q85_1": {
+  "label": "Timing-First Click"
+ },
+ "Q85_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q85_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q85_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q79": {
+  "label": "On the following screens, we will present several initial endowments that you can send to \"..."
+ },
+ "A1": {
+  "label": "  Among 22 gift cards, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 card",
+   "2": "1 card",
+   "3": "5 cards",
+   "4": "8 cards",
+   "5": "15 cards",
+   "6": "20 cards",
+   "7": "22 cards"
+  }
+ },
+ "Q24_1": {
+  "label": "Timing-First Click"
+ },
+ "Q24_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q24_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q24_4": {
+  "label": "Timing-Click Count"
+ },
+ "A2": {
+  "label": "Among 32 books, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 book",
+   "2": "2 books",
+   "3": "6 books",
+   "4": "11 books",
+   "5": "16 books",
+   "6": "20 books",
+   "7": "22 books",
+   "8": "29 books",
+   "9": "32 books"
+  }
+ },
+ "Q36_1": {
+  "label": "Timing-First Click"
+ },
+ "Q36_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q36_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q36_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q25": {
+  "label": "Among 98 dollars, ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 dollar",
+   "2": "8 dollars",
+   "3": "15 dollars",
+   "4": "35 dollars",
+   "5": "49 dollars",
+   "6": "60 dollars",
+   "7": "71 dollars",
+   "8": "85 dollars",
+   "9": "92 dollars",
+   "10": "98 dollars"
+  }
+ },
+ "Q26_1": {
+  "label": "Timing-First Click"
+ },
+ "Q26_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q26_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q26_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q37": {
+  "label": "Among 25 candy bars, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 candy bar",
+   "2": "4 candy bars",
+   "3": "6 candy bars",
+   "4": "9 candy bars",
+   "5": "11 candy bars",
+   "6": "17 candy bars",
+   "7": "20 candy bars",
+   "8": "25 candy bars"
+  }
+ },
+ "Q38_1": {
+  "label": "Timing-First Click"
+ },
+ "Q38_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q38_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q38_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q29": {
+  "label": "Among 10 apples, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 apple",
+   "2": "1 apples",
+   "3": "3 apples",
+   "4": "5 apples",
+   "5": "6 apples",
+   "6": "8 apples",
+   "7": "10 apples"
+  }
+ },
+ "Q30_1": {
+  "label": "Timing-First Click"
+ },
+ "Q30_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q30_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q30_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q31": {
+  "label": "Among 70 pencils, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 pencil",
+   "2": "3 pencils",
+   "3": "4 pencils",
+   "4": "8 pencils",
+   "5": "15 pencils",
+   "6": "21 pencils",
+   "7": "39 pencils",
+   "8": "45 pencils",
+   "9": "64 pencils",
+   "10": "66 pencils",
+   "11": "69 pencils",
+   "12": "70 pencils"
+  }
+ },
+ "Q32_1": {
+  "label": "Timing-First Click"
+ },
+ "Q32_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q32_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q32_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q39": {
+  "label": "Among 92 postage stamps, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 stamp",
+   "2": "9 stamps",
+   "3": "16 stamps",
+   "4": "31 stamps",
+   "5": "54 stamps",
+   "6": "64 stamps",
+   "7": "81 stamps",
+   "8": "92 stamps"
+  }
+ },
+ "Q82_1": {
+  "label": "Timing-First Click"
+ },
+ "Q82_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q82_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q82_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q27": {
+  "label": "Among 15 slices of pizza, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 slice",
+   "2": "1 slice",
+   "3": "2 slices",
+   "4": "3 slices",
+   "5": "6 slices",
+   "6": "7 slices",
+   "7": "9 slices",
+   "8": "12 slices",
+   "9": "13 slices",
+   "10": "14 slices",
+   "11": "15 slices"
+  }
+ },
+ "Q28_1": {
+  "label": "Timing-First Click"
+ },
+ "Q28_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q28_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q28_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q33": {
+  "label": "Among 34 cookies, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 cookies",
+   "2": "3 cookies",
+   "3": "8 cookies",
+   "4": "14 cookies",
+   "5": "19 cookies",
+   "6": "23 cookies",
+   "7": "29 cookies",
+   "8": "34 cookies"
+  }
+ },
+ "Q34_1": {
+  "label": "Timing-First Click"
+ },
+ "Q34_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q34_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q34_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q40": {
+  "label": "Among 30 days of vacation, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 day",
+   "2": "2 days",
+   "3": "6 days",
+   "4": "10 days",
+   "5": "15 days",
+   "6": "19 days",
+   "7": "23 days",
+   "8": "26 days",
+   "9": "30 days"
+  }
+ },
+ "Q41_1": {
+  "label": "Timing-First Click"
+ },
+ "Q41_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q41_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q41_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q42": {
+  "label": "Among 2100 cents, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 cent",
+   "2": "100 cents",
+   "3": "150 cents",
+   "4": "210 cents",
+   "5": "350 cents",
+   "6": "600 cents",
+   "7": "900 cents",
+   "8": "1400 cents",
+   "9": "1900 cents",
+   "10": "2000 cents",
+   "11": "2100 cents"
+  }
+ },
+ "Q43_1": {
+  "label": "Timing-First Click"
+ },
+ "Q43_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q43_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q43_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q44": {
+  "label": "Among 102 hours of internet access, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 hour",
+   "2": "3 hours",
+   "3": "11 hours",
+   "4": "18 hours",
+   "5": "16 hours",
+   "6": "30 hours",
+   "7": "49 hours",
+   "8": "71 hours",
+   "9": "93 hours",
+   "10": "102 hours"
+  }
+ },
+ "Q45_1": {
+  "label": "Timing-First Click"
+ },
+ "Q45_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q45_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q45_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q46": {
+  "label": "Among 10 cinema tickets, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 ticket",
+   "2": "2 tickets",
+   "3": "3 tickets",
+   "4": "4 tickets",
+   "5": "7 tickets",
+   "6": "9 tickets",
+   "7": "10 tickets"
+  }
+ },
+ "Q47_1": {
+  "label": "Timing-First Click"
+ },
+ "Q47_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q47_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q47_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q48": {
+  "label": "Among 50 tea bags, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 bag",
+   "2": "6 bags",
+   "3": "12 bags",
+   "4": "21 bags",
+   "5": "37 bags",
+   "6": "42 bags",
+   "7": "45 bags",
+   "8": "50 bags"
+  }
+ },
+ "Q49_1": {
+  "label": "Timing-First Click"
+ },
+ "Q49_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q49_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q49_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q50": {
+  "label": "Among 102 bitcoins, I send ${q://QID113/ChoiceTextEntryValue} : ",
+  "values": {
+   "1": "0 bitcoin",
+   "2": "10 bitcoins",
+   "3": "23 bitcoins",
+   "4": "42 bitcoins",
+   "5": "55 bitcoins",
+   "6": "63 bitcoins",
+   "7": "71 bitcoins",
+   "8": "88 bitcoins",
+   "9": "94 bitcoins",
+   "10": "102 bitcoins"
+  }
+ },
+ "Q51_1": {
+  "label": "Timing-First Click"
+ },
+ "Q51_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q51_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q51_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q13": {
+  "label": "In this part we will ask you to recall the amounts of items you have sent to ..."
+ },
+ "Q14": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... gift cards."
+ },
+ "Q54_1": {
+  "label": "Timing-First Click"
+ },
+ "Q54_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q54_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q54_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q53": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... books."
+ },
+ "Q55_1": {
+  "label": "Timing-First Click"
+ },
+ "Q55_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q55_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q55_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q56": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}  ..... dollars."
+ },
+ "Q57_1": {
+  "label": "Timing-First Click"
+ },
+ "Q57_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q57_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q57_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q58": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}  ..... candy bars."
+ },
+ "Q59_1": {
+  "label": "Timing-First Click"
+ },
+ "Q59_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q59_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q59_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q60": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... apples."
+ },
+ "Q61_1": {
+  "label": "Timing-First Click"
+ },
+ "Q61_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q61_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q61_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q62": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... pencils."
+ },
+ "Q63_1": {
+  "label": "Timing-First Click"
+ },
+ "Q63_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q63_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q63_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q64": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}  ..... postage stamps."
+ },
+ "Q65_1": {
+  "label": "Timing-First Click"
+ },
+ "Q65_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q65_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q65_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q66": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... pizza slices."
+ },
+ "Q67_1": {
+  "label": "Timing-First Click"
+ },
+ "Q67_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q67_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q67_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q68": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}  ..... cookies."
+ },
+ "Q69_1": {
+  "label": "Timing-First Click"
+ },
+ "Q69_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q69_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q69_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q70": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... days of vacation."
+ },
+ "Q71_1": {
+  "label": "Timing-First Click"
+ },
+ "Q71_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q71_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q71_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q72": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}  ..... cents."
+ },
+ "Q73_1": {
+  "label": "Timing-First Click"
+ },
+ "Q73_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q73_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q73_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q74": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... hours of internet access."
+ },
+ "Q75_1": {
+  "label": "Timing-First Click"
+ },
+ "Q75_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q75_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q75_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q76": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... cinema tickets."
+ },
+ "Q77_1": {
+  "label": "Timing-First Click"
+ },
+ "Q77_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q77_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q77_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q78": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}   ..... tea bags."
+ },
+ "Q79_1": {
+  "label": "Timing-First Click"
+ },
+ "Q79_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q79_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q79_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q80": {
+  "label": "I have sent ${q://QID113/ChoiceTextEntryValue}  ..... bitcoins."
+ },
+ "Q81_1": {
+  "label": "Timing-First Click"
+ },
+ "Q81_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q81_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q81_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q11_8": {
+  "label": "To what extent are you close to ${q://QID113/ChoiceTextEntryValue}?-${q://QID113/ChoiceTextEntryValue} is",
+  "values": {
+   "1": "1.         Not very close",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Very close"
+  }
+ },
+ "Q200": {
+  "label": "On the following screens, we will present several initial endowments that you can send to \"..."
+ },
+ "Q201": {
+  "label": "  Among 22 gift cards, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 card",
+   "2": "1 card",
+   "3": "5 cards",
+   "4": "8 cards",
+   "5": "15 cards",
+   "6": "20 cards",
+   "7": "22 cards"
+  }
+ },
+ "Q202_1": {
+  "label": "Timing-First Click"
+ },
+ "Q202_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q202_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q202_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q203": {
+  "label": "Among 32 books, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 book",
+   "2": "2 books",
+   "3": "6 books",
+   "4": "11 books",
+   "5": "16 books",
+   "6": "20 books",
+   "7": "22 books",
+   "8": "29 books",
+   "9": "32 books"
+  }
+ },
+ "Q204_1": {
+  "label": "Timing-First Click"
+ },
+ "Q204_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q204_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q204_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q205": {
+  "label": "Among 98 dollars, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 dollar",
+   "2": "8 dollars",
+   "3": "15 dollars",
+   "4": "35 dollars",
+   "5": "49 dollars",
+   "6": "60 dollars",
+   "7": "71 dollars",
+   "8": "85 dollars",
+   "9": "92 dollars",
+   "10": "98 dollars"
+  }
+ },
+ "Q206_1": {
+  "label": "Timing-First Click"
+ },
+ "Q206_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q206_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q206_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q207": {
+  "label": "Among 25 candy bars, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 candy bar",
+   "2": "4 candy bars",
+   "3": "6 candy bars",
+   "4": "9 candy bars",
+   "5": "11 candy bars",
+   "6": "17 candy bars",
+   "7": "20 candy bars",
+   "8": "25 candy bars"
+  }
+ },
+ "Q208_1": {
+  "label": "Timing-First Click"
+ },
+ "Q208_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q208_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q208_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q209": {
+  "label": "Among 10 apples, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 apple",
+   "2": "1 apples",
+   "3": "3 apples",
+   "4": "5 apples",
+   "5": "6 apples",
+   "6": "8 apples",
+   "7": "10 apples"
+  }
+ },
+ "Q210_1": {
+  "label": "Timing-First Click"
+ },
+ "Q210_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q210_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q210_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q211": {
+  "label": "Among 70 pencils, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 pencil",
+   "2": "3 pencils",
+   "3": "4 pencils",
+   "4": "8 pencils",
+   "5": "15 pencils",
+   "6": "21 pencils",
+   "7": "39 pencils",
+   "8": "45 pencils",
+   "9": "64 pencils",
+   "10": "66 pencils",
+   "11": "69 pencils",
+   "12": "70 pencils"
+  }
+ },
+ "Q212_1": {
+  "label": "Timing-First Click"
+ },
+ "Q212_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q212_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q212_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q213": {
+  "label": "Among 92 postage stamps, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 stamp",
+   "2": "9 stamps",
+   "3": "16 stamps",
+   "4": "31 stamps",
+   "5": "54 stamps",
+   "6": "64 stamps",
+   "7": "81 stamps",
+   "8": "92 stamps"
+  }
+ },
+ "Q214_1": {
+  "label": "Timing-First Click"
+ },
+ "Q214_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q214_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q214_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q215": {
+  "label": "Among 15 slices of pizza, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 slice",
+   "2": "1 slice",
+   "3": "2 slices",
+   "4": "3 slices",
+   "5": "6 slices",
+   "6": "7 slices",
+   "7": "9 slices",
+   "8": "12 slices",
+   "9": "13 slices",
+   "10": "14 slices",
+   "11": "15 slices"
+  }
+ },
+ "Q216_1": {
+  "label": "Timing-First Click"
+ },
+ "Q216_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q216_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q216_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q217": {
+  "label": "Among 34 cookies, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 cookies",
+   "2": "3 cookies",
+   "3": "8 cookies",
+   "4": "14 cookies",
+   "5": "19 cookies",
+   "6": "23 cookies",
+   "7": "29 cookies",
+   "8": "34 cookies"
+  }
+ },
+ "Q218_1": {
+  "label": "Timing-First Click"
+ },
+ "Q218_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q218_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q218_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q219": {
+  "label": "Among 30 days of vacation, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 day",
+   "2": "2 days",
+   "3": "6 days",
+   "4": "10 days",
+   "5": "15 days",
+   "6": "19 days",
+   "7": "23 days",
+   "8": "26 days",
+   "9": "30 days"
+  }
+ },
+ "Q220_1": {
+  "label": "Timing-First Click"
+ },
+ "Q220_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q220_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q220_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q221": {
+  "label": "Among 2100 cents, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 cent",
+   "2": "100 cents",
+   "3": "150 cents",
+   "4": "210 cents",
+   "5": "350 cents",
+   "6": "600 cents",
+   "7": "900 cents",
+   "8": "1400 cents",
+   "9": "1900 cents",
+   "10": "2000 cents",
+   "11": "2100 cents"
+  }
+ },
+ "Q222_1": {
+  "label": "Timing-First Click"
+ },
+ "Q222_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q222_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q222_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q223": {
+  "label": "Among 102 hours of internet access, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 hour",
+   "2": "3 hours",
+   "3": "11 hours",
+   "4": "18 hours",
+   "5": "16 hours",
+   "6": "30 hours",
+   "7": "49 hours",
+   "8": "71 hours",
+   "9": "93 hours",
+   "10": "102 hours"
+  }
+ },
+ "Q224_1": {
+  "label": "Timing-First Click"
+ },
+ "Q224_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q224_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q224_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q225": {
+  "label": "Among 10 cinema tickets, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 ticket",
+   "2": "2 tickets",
+   "3": "3 tickets",
+   "4": "4 tickets",
+   "5": "7 tickets",
+   "6": "9 tickets",
+   "7": "10 tickets"
+  }
+ },
+ "Q226_1": {
+  "label": "Timing-First Click"
+ },
+ "Q226_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q226_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q226_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q227": {
+  "label": "Among 50 tea bags, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 bag",
+   "2": "6 bags",
+   "3": "12 bags",
+   "4": "21 bags",
+   "5": "37 bags",
+   "6": "42 bags",
+   "7": "45 bags",
+   "8": "50 bags"
+  }
+ },
+ "Q228_1": {
+  "label": "Timing-First Click"
+ },
+ "Q228_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q228_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q228_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q229": {
+  "label": "Among 102 bitcoins, I send ${q://QID199/ChoiceTextEntryValue}: ",
+  "values": {
+   "1": "0 bitcoin",
+   "2": "10 bitcoins",
+   "3": "23 bitcoins",
+   "4": "42 bitcoins",
+   "5": "55 bitcoins",
+   "6": "63 bitcoins",
+   "7": "71 bitcoins",
+   "8": "88 bitcoins",
+   "9": "94 bitcoins",
+   "10": "102 bitcoins"
+  }
+ },
+ "Q230_1": {
+  "label": "Timing-First Click"
+ },
+ "Q230_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q230_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q230_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q231": {
+  "label": "In this part we will ask you to recall the amounts of items you have sent to ..."
+ },
+ "Q232": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue} ..... gift cards."
+ },
+ "Q233_1": {
+  "label": "Timing-First Click"
+ },
+ "Q233_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q233_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q233_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q234": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... books."
+ },
+ "Q235_1": {
+  "label": "Timing-First Click"
+ },
+ "Q235_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q235_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q235_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q236": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue} ..... dollars."
+ },
+ "Q237_1": {
+  "label": "Timing-First Click"
+ },
+ "Q237_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q237_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q237_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q238": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue} ..... candy bars."
+ },
+ "Q239_1": {
+  "label": "Timing-First Click"
+ },
+ "Q239_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q239_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q239_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q240": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... apples."
+ },
+ "Q241_1": {
+  "label": "Timing-First Click"
+ },
+ "Q241_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q241_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q241_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q242": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... pencils."
+ },
+ "Q243_1": {
+  "label": "Timing-First Click"
+ },
+ "Q243_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q243_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q243_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q244": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... postage stamps."
+ },
+ "Q245_1": {
+  "label": "Timing-First Click"
+ },
+ "Q245_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q245_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q245_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q246": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... pizza slices."
+ },
+ "Q247_1": {
+  "label": "Timing-First Click"
+ },
+ "Q247_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q247_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q247_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q248": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue} ..... cookies."
+ },
+ "Q249_1": {
+  "label": "Timing-First Click"
+ },
+ "Q249_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q249_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q249_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q250": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... days of vacation."
+ },
+ "Q251_1": {
+  "label": "Timing-First Click"
+ },
+ "Q251_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q251_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q251_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q252": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... cents."
+ },
+ "Q253_1": {
+  "label": "Timing-First Click"
+ },
+ "Q253_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q253_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q253_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q254": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... hours of internet access."
+ },
+ "Q255_1": {
+  "label": "Timing-First Click"
+ },
+ "Q255_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q255_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q255_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q256": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue} ..... cinema tickets."
+ },
+ "Q257_1": {
+  "label": "Timing-First Click"
+ },
+ "Q257_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q257_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q257_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q258": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue}  ..... tea bags."
+ },
+ "Q259_1": {
+  "label": "Timing-First Click"
+ },
+ "Q259_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q259_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q259_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q260": {
+  "label": "I have sent ${q://QID199/ChoiceTextEntryValue} ..... bitcoins."
+ },
+ "Q261_1": {
+  "label": "Timing-First Click"
+ },
+ "Q261_2": {
+  "label": "Timing-Last Click"
+ },
+ "Q261_3": {
+  "label": "Timing-Page Submit"
+ },
+ "Q261_4": {
+  "label": "Timing-Click Count"
+ },
+ "Q262_8": {
+  "label": "To what extent are you close to ${q://QID199/ChoiceTextEntryValue}?-${q://QID113/ChoiceTextEntryValue} is",
+  "values": {
+   "1": "1.         Not very close",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Very close"
+  }
+ },
+ "Q81_1.0": {
+  "label": "How difficult was the recall task?-Tha game was:",
+  "values": {
+   "1": "1. Extremely easy",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Extremely difficult"
+  }
+ },
+ "Q15": {
+  "label": "To conclude, please answer these final questions: Which kind of device did you use while particip...",
+  "values": {
+   "1": "Smartphone",
+   "2": "Tablet",
+   "3": "Laptop",
+   "4": "Computer"
+  }
+ },
+ "Q17": {
+  "label": "How did you navigate among choices?",
+  "values": {
+   "1": "By touchpad",
+   "2": "By mouse",
+   "3": "Other"
+  }
+ },
+ "Q19": {
+  "label": "What is the highest level of education you have attained?",
+  "values": {
+   "1": "Some high school",
+   "2": "High school degree",
+   "3": "Some college",
+   "4": "Bachelor's degree",
+   "5": "Master's degree",
+   "6": "PhD"
+  }
+ },
+ "Q21": {
+  "label": "What is your gender?",
+  "values": {
+   "1": "Male",
+   "2": "Female",
+   "3": "Other"
+  }
+ },
+ "Q23": {
+  "label": "What is your age?"
+ },
+ "Q25.0": {
+  "label": "Is English your native language?",
+  "values": {
+   "1": "Yes",
+   "2": "No"
+  }
+ },
+ "filter_$": {
+  "label": "V10 = 1 (FILTER)",
+  "values": {
+   "0": "Not Selected",
+   "1": "Selected"
+  }
+ },
+ "md_decision_time": {
+  "label": ""
+ },
+ "mc_decision_time": {
+  "label": ""
+ },
+ "meanc_recall_time": {
+  "label": ""
+ },
+ "meand_recall_time": {
+  "label": ""
+ },
+ "Group": {
+  "label": "",
+  "values": {
+   "1": "close",
+   "2": "distant"
+  }
+ },
+ "mean_decision_time": {
+  "label": ""
+ },
+ "mean_recall_time": {
+  "label": ""
+ },
+ "closeness_level": {
+  "label": ""
+ },
+ "log_RT_decision": {
+  "label": ""
+ },
+ "log_RT_recall": {
+  "label": ""
+ },
+ "closeness_manipulation": {
+  "label": ""
+ },
+ "co_A1": {
+  "label": ""
+ },
+ "co_A2": {
+  "label": ""
+ },
+ "co_Q25": {
+  "label": ""
+ },
+ "co_Q37": {
+  "label": ""
+ },
+ "co_Q29": {
+  "label": ""
+ },
+ "co_Q31": {
+  "label": ""
+ },
+ "co_Q39": {
+  "label": ""
+ },
+ "co_Q27": {
+  "label": ""
+ },
+ "co_Q33": {
+  "label": ""
+ },
+ "co_Q40": {
+  "label": ""
+ },
+ "co_Q42": {
+  "label": ""
+ },
+ "co_Q44": {
+  "label": ""
+ },
+ "co_Q46": {
+  "label": ""
+ },
+ "co_Q48": {
+  "label": ""
+ },
+ "co_Q50": {
+  "label": ""
+ },
+ "c_gift": {
+  "label": ""
+ },
+ "c_book": {
+  "label": ""
+ },
+ "c_dollar": {
+  "label": ""
+ },
+ "c_candy": {
+  "label": ""
+ },
+ "c_apple": {
+  "label": ""
+ },
+ "c_pencil": {
+  "label": ""
+ },
+ "c_stamp": {
+  "label": ""
+ },
+ "c_pizza": {
+  "label": ""
+ },
+ "c_cookie": {
+  "label": ""
+ },
+ "c_days": {
+  "label": ""
+ },
+ "c_cents": {
+  "label": ""
+ },
+ "c_hour": {
+  "label": ""
+ },
+ "c_ticket": {
+  "label": ""
+ },
+ "c_tea": {
+  "label": ""
+ },
+ "c_bitcoin": {
+  "label": ""
+ },
+ "close_accuracy": {
+  "label": ""
+ },
+ "mean_close_accuracy": {
+  "label": ""
+ },
+ "do_Q201": {
+  "label": ""
+ },
+ "do_Q203": {
+  "label": ""
+ },
+ "do_Q205": {
+  "label": ""
+ },
+ "do_Q207": {
+  "label": ""
+ },
+ "do_Q209": {
+  "label": ""
+ },
+ "do_Q211": {
+  "label": ""
+ },
+ "do_Q213": {
+  "label": ""
+ },
+ "do_Q215": {
+  "label": ""
+ },
+ "do_Q217": {
+  "label": ""
+ },
+ "do_Q219": {
+  "label": ""
+ },
+ "do_Q221": {
+  "label": ""
+ },
+ "do_Q223": {
+  "label": ""
+ },
+ "do_Q225": {
+  "label": ""
+ },
+ "do_Q227": {
+  "label": ""
+ },
+ "do_Q229": {
+  "label": ""
+ },
+ "d_gift": {
+  "label": ""
+ },
+ "d_book": {
+  "label": ""
+ },
+ "d_dollar": {
+  "label": ""
+ },
+ "d_candy": {
+  "label": ""
+ },
+ "d_apple": {
+  "label": ""
+ },
+ "d_pencil": {
+  "label": ""
+ },
+ "d_stamp": {
+  "label": ""
+ },
+ "d_pizza": {
+  "label": ""
+ },
+ "d_cookie": {
+  "label": ""
+ },
+ "d_days": {
+  "label": ""
+ },
+ "d_cents": {
+  "label": ""
+ },
+ "d_hour": {
+  "label": ""
+ },
+ "d_ticket": {
+  "label": ""
+ },
+ "d_tea": {
+  "label": ""
+ },
+ "d_bitcoin": {
+  "label": ""
+ },
+ "distant_accuracy": {
+  "label": ""
+ },
+ "mean_distant_accuracy": {
+  "label": ""
+ },
+ "accuracy": {
+  "label": ""
+ },
+ "mean_accuracy": {
+  "label": ""
+ },
+ "log_mean_recall": {
+  "label": ""
+ },
+ "total_sent": {
+  "label": ""
+ }
+}

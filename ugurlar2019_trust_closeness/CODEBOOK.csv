@@ -1,0 +1,17 @@
+Field,Meaning in this study,Source
+participant_id,"Participant code DFG<n>_ followed by the row in the study's source extract (source_row), e.g. DFG7_012 (exp1 DFG1, exp2 DFG2, exp3 DFG5, exp4 DFG7, exp5 DFG12, exp6 DFG16). Rows without any game decision are left out (30 in ACP_DFG_16).",source_row
+session_status,complete if Qualtrics marks the response finished; incomplete otherwise.,Finished
+duration,Time in the survey in seconds.,Duration__in_seconds_
+treatment,"exp3: closeness of the imagined person (close = #1, distant = #100 on their list) and that person's imagined answer about sharing mood results (accepts, refuses, no answer shown), e.g. close, accepts. exp4: control, close (five similarities) or distant (five differences). exp5: close or distant, and time or money (the trust game's currency), e.g. distant, time. exp6: close or distant. Not used in exp1-2 (within subjects).","close.0, trust (exp3); closeness (exp4); close, game (exp5); close (exp6)"
+role,"B: Participant B of the trust game, the person who sends back (exp1, 2, 4, 5, 6). Not used in exp3 (SVO).",Survey instructions
+game,"exp1-2: 1-6, one per imagined partner, numbered in the order the text shows them (ORDER ASSUMED). exp3: 1-6, the SVO item. exp4-6: 1 (one partner). Blank for the worked example and non-game rows.",Survey flow
+stage,"return (a return decision, strategy method: for one amount Participant A might send); svo (an SVO Slider Measure choice, exp3); practice send and practice return (the worked example's fields, which participants could fill in); perceived_trust, closeness, expectation, own_sending, questionnaire (answers after or around the game, beside the text).",Source codebook roles
+response_order,"0, 1, ... for the game responses (worked example, returns or SVO choices) in the order of the text: the survey order, with randomized pages in the order the survey lists them (ORDER ASSUMED; ACP_DFG_16 has a fixed order). Blank for other rows.",Survey flow (assumed where randomized)
+partner_type,"exp1-2: the imagined Participant A of the return decision: immediate kin, close friend, extended kin, acquaintance, person from my state, person from another state.",Survey block of the decision
+question_id,"Column in the source extract (form fields as <question>_<field>; SVO items by their name, the answer coming from the nine region columns).",<study>_source.csv
+question,"Wording the participant saw, from the Qualtrics survey file (.qsf; exp1-2: the Word export), with [initials] for the initials the participant typed. Return decisions: the question's paragraphs and the field's label. SVO: the nine options as you-other amounts (from the item pictures).",materials/*.qsf; materials/*.docx; <study>_question_labels.json
+response_set,"Game responses: typed amount (a free text field). SVO: one of the nine options. Other rows: the answer labels in the export, separated by |.",<study>_question_labels.json
+response,"Return: the amount typed (dollars or, in exp5's time condition, blocks), as recorded, including entries such as 1.50 or A. SVO: the chosen option as you-other. Other rows: the answer label.",<study>_source.csv
+age,Age in years.,Age
+gender,"male, female or other.",Gender
+education,Highest education attained.,Edu

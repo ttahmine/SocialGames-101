@@ -1,0 +1,448 @@
+id;gender;age;language;education;status;politic_o;ident1;ident2;ident3;ident4;ident;svo_order;isvo_type;i_svo1;i_svo2;i_svo3;i_svo4;i_svo5;i_svo6;i_svo;g_svo1;g_svo2;g_svo3;g_svo4;g_svo5;g_svo6;g_svo;ipd_poolA;ipd_poolB;ipd_contribution;comprehension;filter
+96;male;39;native;college/university;employed;republican;5;5;6;5;5,25;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;6;3;6;23,77514057;5;0;5;1;1
+97;male;25;native;Ph.D. or advanced professional degree;employed;democrat;5;5;6;6;5,5;I-SVO first;I-SVO neutral;5;4;4;6;5;5;19,10448505;6;4;6;3;4;6;23,08117504;1;1;2;1;1
+100;male;49;native;high school;employed;republican;6;6;6;6;6;G-SVO first;I-SVO in-group;9;1;9;9;1;1;-16,26020471;9;1;9;9;1;1;-17,26020471;0;0;0;1;1
+101;male;30;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;2;9;9;9;4;7;17,51338038;6;9;9;5;4;1;12,60452886;3;2;5;1;1
+104;female;26;native;high school;unemployed;democrat;6;5;5;6;5,5;I-SVO first;I-SVO neutral;1;8;9;9;2;1;8,519422157;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+106;female;35;native;college/university;employed;democrat;5;6;5;5;5,25;G-SVO first;I-SVO neutral;2;9;9;5;1;6;21,67187893;2;9;9;5;3;7;25,67154879;0;0;0;1;1
+108;male;53;native;college/university;employed;democrat;5;5;6;5;5,25;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+111;male;29;native;high school;employed;democrat;4;3;6;5;4,5;G-SVO first;I-SVO neutral;1;9;9;1;1;9;37,0928373;1;9;9;1;1;9;36,0928373;8;0;8;1;1
+113;male;28;native;college/university;Ph.D. student;democrat;6;6;7;7;6,5;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;5;9;9;9;1;1;-1;5;5;10;1;1
+117;male;27;very good;Ph.D. or advanced professional degree;employed;republican;5;6;6;6;5,75;I-SVO first;I-SVO neutral;4;7;6;8;3;3;10,14286368;4;2;9;8;1;3;-1,489695593;0;0;0;1;1
+119;female;32;native;Ph.D. or advanced professional degree;employed;democrat;5;5;6;6;5,5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;1;1;2;1;1
+120;male;32;native;college/university;university student;republican;3;4;4;4;3,75;I-SVO first;I-SVO in-group;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+122;male;44;native;college/university;employed;democrat;4;4;5;5;4,5;G-SVO first;I-SVO in-group;1;9;9;6;5;9;32,15810372;1;9;9;5;1;9;25,87253899;10;0;10;1;1
+125;male;23;native;high school;other;democrat;2;2;2;2;2;G-SVO first;I-SVO in-group;1;9;9;4;3;9;33,43256014;1;9;9;5;3;9;29,84380741;10;0;10;1;1
+126;male;30;native;Ph.D. or advanced professional degree;employed;democrat;7;7;7;7;7;G-SVO first;I-SVO neutral;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;5;0;5;1;1
+127;female;19;native;high school;university student;democrat;5;5;5;5;5;I-SVO first;I-SVO in-group;1;8;9;5;5;9;34,3593803;2;9;9;7;3;6;19,02398827;3;3;6;1;1
+130;male;26;native;college/university;employed;republican;6;6;6;6;6;G-SVO first;I-SVO in-group;5;4;9;9;5;2;1,830748648;2;9;8;5;1;9;24,82783;1;1;2;1;1
+137;female;26;native;Ph.D. or advanced professional degree;unemployed;democrat;5;3;2;2;3;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;5;5;2;0
+141;male;41;very good;college/university;employed;democrat;4;3;4;4;3,75;I-SVO first;I-SVO in-group;1;9;9;5;4;9;32,90524292;1;9;9;8;4;6;20,31247366;8;0;8;1;1
+144;female;41;native;college/university;employed;democrat;3;3;2;3;2,75;I-SVO first;I-SVO neutral;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+145;female;44;native;college/university;university student;democrat;5;6;6;6;5,75;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;10;10;1;1
+147;female;34;native;NA;NA;democrat;4;4;6;5;4,75;G-SVO first;I-SVO in-group;1;8;9;6;5;9;31,5915157;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+151;male;28;native;college/university;employed;democrat;5;5;5;4;4,75;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+153;male;32;native;high school;employed;democrat;7;7;7;7;7;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;3;9;9;5;5;8;29,32763412;10;0;10;1;1
+154;male;28;native;Ph.D. or advanced professional degree;employed;democrat;7;7;6;7;6,75;I-SVO first;I-SVO in-group;6;1;9;9;1;1;-10,38885782;9;1;9;9;1;1;-17,26020471;7;3;10;1;1
+157;male;25;good;Ph.D. or advanced professional degree;employed;republican;5;5;5;5;5;I-SVO first;I-SVO in-group;1;8;9;5;5;9;34,3593803;8;9;9;9;1;1;-6,82180375;2;2;4;1;1
+158;female;28;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;1;5;9;44;3;0;3;1;1
+161;male;33;native;Ph.D. or advanced professional degree;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+162;female;25;native;college/university;employed;democrat;1;7;3;3;3,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;9;5;9;22,83874018;8;0;8;1;1
+164;male;24;very good;Ph.D. or advanced professional degree;employed;democrat;5;7;5;6;5,75;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;3;3;6;1;1
+169;male;23;native;college/university;employed;democrat;2;2;3;1;2;I-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;1;5;9;44;10;0;10;1;1
+174;female;59;native;high school;employed;democrat;6;6;6;6;6;I-SVO first;I-SVO in-group;1;9;9;7;3;6;22,02059656;1;9;9;9;1;4;9,911128384;2;1;3;1;1
+176;male;31;native;high school;unemployed;republican;5;6;6;4;5,25;G-SVO first;I-SVO in-group;9;9;9;4;9;9;31,51226334;5;4;7;5;8;5;26,23908808;3;2;5;2;0
+177;male;29;native;high school;unemployed;democrat;4;4;5;4;4,25;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;9;1;9;9;1;1;-17,26020471;0;10;10;1;1
+178;female;42;native;high school;employed;democrat;5;6;6;6;5,75;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+179;male;20;very good;college/university;school student;democrat;6;6;5;5;5,5;G-SVO first;I-SVO neutral;5;6;9;6;5;6;18,09390654;4;5;5;6;7;6;27,14160123;1;1;2;2;0
+181;male;29;native;college/university;employed;democrat;4;4;3;5;4;G-SVO first;I-SVO neutral;1;9;9;5;3;7;28,55441556;1;9;9;9;1;1;6,815293547;4;2;6;1;1
+183;male;26;native;Ph.D. or advanced professional degree;employed;democrat;4;4;4;4;4;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;5;5;1;1
+185;female;21;native;high school;employed;democrat;6;4;5;5;5;G-SVO first;I-SVO in-group;1;9;9;8;1;1;10,38517699;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+188;female;26;native;college/university;unemployed;democrat;5;6;6;6;5,75;I-SVO first;I-SVO neutral;1;9;9;6;5;4;26,45633066;2;9;9;9;1;5;9,060689795;7;1;8;1;1
+190;male;29;native;college/university;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;8;9;9;9;1;1;-6,82180375;3;2;5;1;1
+191;female;46;native;college/university;other;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;8;32,82208522;3;3;6;1;1
+193;male;31;native;high school;unemployed;democrat;7;6;6;7;6,5;G-SVO first;I-SVO in-group;1;7;9;6;3;4;20,8977655;4;6;9;7;2;3;6,920739902;4;3;7;1;1
+197;female;39;native;college/university;employed;democrat;3;4;4;5;4;I-SVO first;I-SVO neutral;1;9;9;9;1;9;16,26020471;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+200;male;29;native;college/university;employed;democrat;5;5;6;5;5,25;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;6;4;8;28,12405349;10;0;10;1;1
+203;male;68;native;Ph.D. or advanced professional degree;employed;democrat;7;7;7;7;7;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+207;female;52;native;high school;employed;democrat;5;5;6;5;5,25;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;5;29,42906629;5;0;5;1;1
+209;female;59;native;high school;retiree;democrat;5;6;5;7;5,75;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;3;4;7;1;1
+211;female;31;native;college/university;employed;democrat;6;6;7;6;6,25;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;2;0;2;1;1
+214;male;33;native;college/university;employed;republican;6;7;6;6;6,25;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;6;5;9;31,15810372;10;0;10;1;1
+215;male;26;native;college/university;employed;democrat;5;5;6;6;5,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;4;9;31,90524292;6;2;8;1;1
+217;male;54;native;college/university;employed;republican;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+221;male;28;native;high school;unemployed;democrat;4;5;5;5;4,75;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;9;9;9;9;1;1;-8,815293547;6;2;8;1;1
+223;male;26;native;college/university;employed;democrat;4;4;5;4;4,25;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;9;9;9;9;1;1;-8,815293547;10;0;10;1;1
+224;male;23;native;high school;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;5;0;5;1;1
+226;female;34;native;Ph.D. or advanced professional degree;unemployed;democrat;3;5;5;5;4,5;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+231;male;43;native;college/university;employed;democrat;3;4;6;3;4;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+233;male;55;native;Ph.D. or advanced professional degree;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;9;5;9;22,83874018;10;0;10;1;1
+235;male;40;native;high school;employed;democrat;6;6;5;5;5,5;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;7;1;1;11,8243981;10;0;10;1;1
+238;female;24;native;college/university;employed;democrat;5;4;5;5;4,75;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+239;male;23;native;college/university;school student;democrat;4;5;3;5;4,25;G-SVO first;I-SVO neutral;1;7;7;5;4;4;27,69947281;2;6;8;5;4;7;26,4835421;3;1;4;1;1
+241;male;24;native;college/university;employed;democrat;3;4;5;4;4;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;7;1;9;20,50143432;0;0;0;1;1
+242;male;36;native;high school;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;1;9;9;1;9;9;52,9071627;1;9;9;5;5;9;33,87532834;0;10;10;1;1
+245;female;34;native;college/university;employed;democrat;7;7;7;7;7;G-SVO first;I-SVO neutral;1;9;9;6;1;1;15,47525509;4;9;9;9;1;3;3,101838688;0;0;0;1;1
+247;male;28;native;Ph.D. or advanced professional degree;employed;democrat;7;6;7;6;6,5;I-SVO first;I-SVO neutral;5;9;8;5;5;9;28,42389664;2;9;9;5;1;9;24,00282626;2;2;4;1;1
+249;male;27;native;college/university;employed;democrat;5;7;6;4;5,5;I-SVO first;I-SVO in-group;1;9;9;6;5;9;32,15810372;1;9;9;5;5;9;33,87532834;0;2;2;1;1
+251;female;25;native;Ph.D. or advanced professional degree;employed;democrat;5;6;6;6;5,75;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;5;9;9;9;1;1;-1;1;1;2;1;1
+254;female;24;native;college/university;NA;democrat;5;4;5;3;4,25;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;2;0;2;1;1
+255;male;23;native;college/university;employed;republican;6;7;7;6;6,5;I-SVO first;I-SVO in-group;3;9;9;8;2;2;9,117862754;1;9;9;8;2;2;11,97739534;3;1;4;1;1
+258;male;34;native;college/university;employed;democrat;5;6;4;5;5;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+260;male;24;native;college/university;employed;republican;3;3;5;6;4,25;I-SVO first;I-SVO neutral;1;9;9;5;5;5;30,42906629;8;9;9;8;2;2;-2,17875917;0;4;4;1;1
+263;female;39;native;college/university;other;republican;5;7;5;5;5,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;9;1;9;9;1;1;-17,26020471;3;3;6;1;1
+264;female;64;native;college/university;employed;democrat;6;7;7;7;6,75;G-SVO first;I-SVO in-group;1;9;9;9;1;9;16,26020471;9;9;9;9;1;1;-8,815293547;5;0;5;1;1
+267;male;27;very good;college/university;employed;republican;4;5;5;3;4,25;I-SVO first;I-SVO in-group;3;9;9;6;3;7;22,11646559;1;9;9;3;3;9;35,044235;5;2;7;1;1
+273;male;72;native;college/university;retiree;democrat;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+276;male;32;native;high school;employed;democrat;7;7;7;6;6,75;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;9;1;9;9;1;1;-17,26020471;2;2;4;1;1
+277;male;34;native;college/university;employed;democrat;4;5;4;6;4,75;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+281;female;33;native;college/university;employed;democrat;4;4;5;4;4,25;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;1;5;9;44;0;0;0;1;1
+287;male;25;native;high school;unemployed;democrat;5;4;4;4;4,25;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+288;male;26;native;college/university;employed;democrat;4;4;4;2;3,5;I-SVO first;I-SVO neutral;1;9;9;1;1;9;37,0928373;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+289;female;30;native;Ph.D. or advanced professional degree;employed;democrat;4;4;5;3;4;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;4;3;7;1;1
+291;female;54;native;Ph.D. or advanced professional degree;unemployed;republican;5;4;5;4;4,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;7;7;9;7;2;2;0,224082522;5;0;5;1;1
+294;male;19;very good;college/university;university student;republican;4;3;5;4;4;G-SVO first;I-SVO neutral;2;9;9;5;4;8;30,01373335;2;9;9;5;4;8;29,01373335;0;5;5;1;1
+295;female;21;very good;college/university;university student;democrat;5;5;5;6;5,25;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;7;0;7;1;1
+297;male;39;native;college/university;employed;democrat;3;3;3;3;3;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;1;5;9;44;0;0;0;1;1
+300;female;25;native;college/university;university student;democrat;6;6;6;6;6;I-SVO first;I-SVO in-group;1;9;1;1;9;9;61,38954033;1;9;9;5;5;9;33,87532834;7;0;7;1;1
+302;female;26;native;college/university;employed;democrat;5;6;7;7;6,25;I-SVO first;I-SVO neutral;1;9;9;9;1;9;16,26020471;1;9;9;9;1;9;15,26020471;3;2;5;1;1
+306;male;32;native;Ph.D. or advanced professional degree;employed;republican;4;5;5;6;5;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+308;male;34;native;college/university;employed;democrat;6;6;7;6;6,25;I-SVO first;I-SVO neutral;1;9;9;6;5;9;32,15810372;1;9;9;5;5;9;33,87532834;6;0;6;1;1
+311;male;30;native;college/university;employed;republican;4;3;6;6;4,75;G-SVO first;I-SVO neutral;1;9;9;5;1;9;26,87253899;1;9;9;9;1;9;15,26020471;7;0;7;1;1
+313;female;47;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;5;9;9;9;1;9;7,29714497;6;1;7;1;1
+315;male;28;native;college/university;employed;democrat;5;6;6;5;5,5;G-SVO first;I-SVO in-group;1;9;9;9;1;9;16,26020471;1;9;9;9;1;1;6,815293547;0;3;3;1;1
+316;male;24;native;college/university;employed;democrat;3;3;4;4;3,5;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;5;1;1;17,14557866;5;3;8;1;1
+319;male;45;native;college/university;employed;republican;6;6;5;5;5,5;G-SVO first;I-SVO neutral;1;9;9;9;5;9;23,83874018;9;9;9;9;1;1;-8,815293547;4;0;4;1;1
+322;female;39;native;Ph.D. or advanced professional degree;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+323;female;31;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;10;10;1;1
+325;male;39;native;high school;employed;republican;6;6;7;7;6,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;3;2;5;2;0
+328;male;28;native;college/university;employed;democrat;4;4;4;4;4;G-SVO first;I-SVO in-group;1;1;9;4;5;9;32,40866509;1;1;9;9;5;9;15,69924423;10;0;10;1;1
+329;female;32;native;high school;employed;democrat;5;5;4;6;5;G-SVO first;I-SVO in-group;1;9;9;9;1;9;16,26020471;1;9;9;5;5;9;33,87532834;4;1;5;1;1
+331;male;36;native;college/university;employed;republican;2;2;2;2;2;I-SVO first;I-SVO neutral;1;9;9;6;4;1;21,08914434;1;9;9;6;5;9;31,15810372;0;0;0;1;1
+333;female;23;native;college/university;employed;democrat;3;3;5;4;3,75;G-SVO first;I-SVO neutral;9;1;9;9;1;1;-16,26020471;3;8;9;5;4;7;25,34211153;0;0;0;1;1
+335;female;45;native;high school;employed;republican;6;6;6;6;6;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;6;9;9;9;1;1;-3,02136494;3;3;6;1;1
+339;female;48;native;Ph.D. or advanced professional degree;employed;republican;5;6;6;5;5,5;I-SVO first;I-SVO in-group;1;9;9;9;5;9;23,83874018;9;9;9;9;1;1;-8,815293547;2;5;7;1;1
+340;female;24;native;college/university;university student;democrat;7;7;7;7;7;G-SVO first;I-SVO in-group;4;8;9;3;7;9;39,05686205;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+343;male;51;native;high school;employed;democrat;6;7;7;7;6,75;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;1;1;2;1;1
+345;male;43;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;10;10;1;1
+347;female;20;native;college/university;university student;democrat;1;4;4;4;3,25;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;2;0
+349;female;36;native;Ph.D. or advanced professional degree;employed;democrat;5;5;5;5;5;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;5;9;9;5;5;9;26,4835421;5;0;5;1;1
+353;female;26;native;Ph.D. or advanced professional degree;Ph.D. student;democrat;4;4;4;5;4,25;I-SVO first;I-SVO in-group;5;9;9;4;5;9;30,34864143;1;9;9;4;5;9;36,48241143;5;5;10;1;1
+362;male;31;native;college/university;unemployed;democrat;6;7;7;7;6,75;I-SVO first;I-SVO in-group;1;9;9;4;2;9;31,32011822;1;9;9;1;1;9;36,0928373;10;0;10;1;1
+364;female;36;native;high school;employed;democrat;4;4;5;4;4,25;I-SVO first;I-SVO neutral;1;9;9;6;1;1;15,47525509;1;9;9;5;1;1;17,14557866;0;0;0;1;1
+366;female;31;native;other;employed;democrat;6;6;7;7;6,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;3;9;9;5;5;8;29,32763412;6;2;8;1;1
+367;male;27;native;college/university;employed;democrat;3;4;4;4;3,75;G-SVO first;I-SVO in-group;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+369;female;34;native;college/university;employed;democrat;6;7;6;7;6,5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;5;9;9;5;9;19,55604522;5;0;5;1;1
+371;male;25;native;college/university;employed;democrat;5;5;6;5;5,25;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;7;5;9;28,38415713;0;2;2;1;1
+373;female;46;native;college/university;other;republican;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;9;1;9;9;1;1;-17,26020471;5;5;10;1;1
+375;female;20;native;college/university;university student;democrat;7;7;6;7;6,75;G-SVO first;I-SVO neutral;1;9;9;5;5;6;31,49768024;3;7;9;6;3;4;15,93787584;5;2;7;1;1
+378;male;35;native;college/university;employed;democrat;4;5;4;4;4,25;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+381;male;33;native;college/university;unemployed;democrat;4;4;6;5;4,75;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;10;0;10;1;1
+383;male;18;native;high school;school student;democrat;7;7;6;7;6,75;G-SVO first;I-SVO neutral;2;9;9;5;5;7;30,71282772;1;9;1;7;2;1;19,58666829;2;2;4;1;1
+384;male;21;native;high school;university student;democrat;2;3;3;3;2,75;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+386;male;41;native;college/university;employed;democrat;1;1;1;4;1,75;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+391;male;29;native;high school;employed;democrat;5;5;6;6;5,5;I-SVO first;I-SVO in-group;1;9;9;1;1;9;37,0928373;1;9;9;1;1;9;36,0928373;10;0;10;1;1
+393;male;30;native;college/university;employed;republican;6;6;6;6;6;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;0;8;8;1;1
+395;male;38;native;college/university;employed;democrat;5;5;4;5;4,75;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;4;0;4;1;1
+397;male;28;native;Ph.D. or advanced professional degree;other;democrat;4;3;5;3;3,75;G-SVO first;I-SVO neutral;1;9;9;1;1;9;37,0928373;1;9;9;1;5;9;44;0;10;10;1;1
+400;female;31;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;5;1;9;26,87253899;1;9;9;9;1;1;6,815293547;3;0;3;1;1
+402;male;29;native;Ph.D. or advanced professional degree;unemployed;republican;6;5;6;6;5,75;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+403;female;22;very good;high school;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;2;2;4;1;1
+407;male;39;native;college/university;employed;democrat;5;5;6;6;5,5;G-SVO first;I-SVO neutral;1;9;9;9;5;9;23,83874018;1;1;9;9;5;9;15,69924423;0;0;0;1;1
+408;male;23;native;college/university;school student;democrat;3;4;4;5;4;I-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;9;1;9;15,26020471;2;1;3;1;1
+409;female;29;native;college/university;employed;democrat;5;6;6;6;5,75;G-SVO first;I-SVO in-group;1;9;9;6;1;1;15,47525509;1;9;9;9;1;1;6,815293547;5;2;7;1;1
+411;male;31;native;college/university;employed;democrat;5;4;5;5;4,75;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+413;female;36;native;college/university;employed;democrat;6;6;6;6;6;I-SVO first;I-SVO neutral;5;9;9;3;9;1;32,49189911;1;9;9;2;1;9;33,56665586;3;3;6;1;1
+415;male;30;very good;college/university;employed;democrat;6;5;6;6;5,75;G-SVO first;I-SVO neutral;6;4;9;8;2;7;3,052882515;4;1;6;8;1;4;0,056023806;2;1;3;1;1
+418;male;44;native;college/university;employed;democrat;4;6;6;6;5,5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;5;7;9;6;5;9;21,74303734;0;0;0;1;1
+422;female;27;native;college/university;employed;democrat;4;5;5;5;4,75;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+423;male;22;native;college/university;unemployed;democrat;4;4;4;4;4;I-SVO first;I-SVO in-group;1;9;9;7;1;9;21,50143432;1;9;9;9;1;9;15,26020471;0;0;0;2;0
+427;female;31;native;college/university;employed;democrat;4;5;5;5;4,75;I-SVO first;I-SVO neutral;1;9;9;6;3;9;28,14160123;7;9;9;9;1;1;-4,814074834;0;0;0;1;1
+429;male;28;native;college/university;employed;democrat;6;6;6;5;5,75;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;7;7;1;1
+430;female;43;native;college/university;employed;democrat;6;7;6;7;6,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;2;9;9;6;5;6;25,78499551;5;0;5;1;1
+432;female;42;native;high school;other;democrat;4;5;4;5;4,5;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;5;1;1;17,14557866;0;0;0;1;1
+434;male;29;native;college/university;employed;republican;3;2;4;3;3;G-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;4;6;6;5;6;5;26,44452257;5;2;7;1;1
+436;female;22;native;high school;university student;republican;2;3;5;4;3,5;I-SVO first;I-SVO in-group;1;9;9;6;3;1;19,17900803;1;9;9;5;5;9;33,87532834;3;2;5;1;1
+438;male;21;native;high school;university student;democrat;3;3;2;2;2,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+440;male;21;native;high school;school student;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;6;3;9;28,14160123;1;9;9;6;3;9;27,14160123;3;0;3;1;1
+443;male;45;native;college/university;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+444;male;22;native;college/university;university student;democrat;5;5;5;4;4,75;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;5;0;5;1;1
+449;female;32;native;college/university;unemployed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+451;female;22;native;college/university;university student;democrat;5;5;5;4;4,75;G-SVO first;I-SVO neutral;1;1;9;9;1;1;0;5;5;9;9;1;1;-4,921398888;3;2;5;2;0
+453;male;19;very good;high school;school student;democrat;6;6;5;5;5,5;G-SVO first;I-SVO in-group;2;9;9;7;1;2;11,8057923;2;8;9;9;1;1;3,969740728;3;2;5;1;1
+455;male;24;native;college/university;university student;democrat;5;4;4;5;4,5;G-SVO first;I-SVO in-group;3;3;8;2;2;5;25,14478563;2;9;7;3;1;7;28,86283436;2;1;3;1;1
+457;male;25;native;college/university;university student;republican;3;3;5;4;3,75;I-SVO first;I-SVO neutral;6;3;4;6;3;6;12,30272633;2;5;3;6;2;5;20,19405648;4;5;9;1;1
+461;male;21;native;high school;university student;republican;3;2;2;3;2,5;G-SVO first;I-SVO neutral;1;9;9;1;5;3;38,87863257;1;9;9;3;5;3;32,62390615;10;0;10;1;1
+462;male;22;native;college/university;school student;democrat;7;6;6;7;6,5;G-SVO first;I-SVO in-group;1;9;9;1;5;9;45;1;9;9;5;3;4;24,30137863;8;0;8;1;1
+463;male;24;native;college/university;employed;democrat;2;3;6;3;3,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+467;female;23;native;high school;university student;democrat;4;3;5;5;4,25;I-SVO first;I-SVO in-group;1;9;8;2;1;2;27,81267492;7;8;8;9;2;3;-1,958835661;3;3;6;2;0
+470;male;27;native;college/university;employed;republican;4;4;5;3;4;I-SVO first;I-SVO in-group;1;9;9;8;1;2;11,35417631;9;1;9;9;1;1;-17,26020471;2;2;4;1;1
+471;female;31;native;college/university;unemployed;democrat;4;4;5;5;4,5;G-SVO first;I-SVO in-group;1;9;9;9;1;9;16,26020471;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+473;male;27;native;Ph.D. or advanced professional degree;employed;democrat;4;2;5;3;3,5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+475;female;55;native;Ph.D. or advanced professional degree;other;republican;6;5;6;5;5,5;G-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+478;female;32;native;high school;other;democrat;5;5;5;5;5;G-SVO first;I-SVO neutral;1;1;9;5;5;9;29,37261626;1;9;9;5;5;9;33,87532834;3;3;6;1;1
+480;male;37;native;college/university;employed;democrat;5;5;6;6;5,5;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+482;male;35;native;college/university;employed;republican;4;3;4;3;3,5;G-SVO first;I-SVO in-group;1;8;9;6;4;9;29,59489269;2;8;9;9;3;5;11,76192668;1;1;2;1;1
+484;male;28;native;college/university;employed;democrat;5;5;6;5;5,25;I-SVO first;I-SVO neutral;1;9;9;1;1;5;32,93869054;1;9;9;5;1;1;17,14557866;3;2;5;1;1
+487;female;31;native;high school;other;democrat;1;5;5;6;4,25;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+488;male;19;native;high school;school student;democrat;6;4;5;6;5,25;G-SVO first;I-SVO neutral;8;9;9;8;2;8;5,417022114;7;8;9;6;1;1;1,624220028;1;2;3;1;1
+490;male;20;native;high school;university student;democrat;4;4;5;5;4,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;3;2;5;1;1
+492;male;29;native;high school;employed;republican;5;5;4;4;4,5;G-SVO first;I-SVO in-group;1;9;9;5;1;9;26,87253899;1;9;9;5;1;9;25,87253899;2;0;2;1;1
+499;male;50;native;college/university;employed;republican;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+502;male;25;native;high school;other;democrat;4;4;4;7;4,75;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+504;female;27;native;college/university;employed;democrat;6;5;6;6;5,75;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;0;10;10;1;1
+506;female;18;native;high school;school student;democrat;6;5;5;6;5,5;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;0;5;5;1;1
+512;male;19;native;NA;university student;democrat;3;4;5;5;4,25;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;6;1;1;14,47525509;5;0;5;1;1
+514;male;32;native;Ph.D. or advanced professional degree;Ph.D. student;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;4;4;8;1;1
+517;female;28;native;college/university;employed;democrat;4;4;5;5;4,5;G-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+519;female;37;native;Ph.D. or advanced professional degree;employed;democrat;5;5;6;6;5,5;G-SVO first;I-SVO in-group;1;9;9;6;3;9;28,14160123;3;9;9;6;2;3;14,65140645;0;5;5;1;1
+521;female;53;native;high school;other;democrat;4;4;4;4;4;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;2;0;2;1;1
+525;female;31;native;Ph.D. or advanced professional degree;unemployed;democrat;5;6;6;6;5,75;I-SVO first;I-SVO in-group;1;6;8;7;5;8;27,02617426;2;9;8;6;3;9;26,10556136;3;2;5;1;1
+527;female;28;native;college/university;employed;democrat;6;7;6;7;6,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;7;0;7;1;1
+529;female;24;very good;college/university;employed;democrat;6;7;6;7;6,5;G-SVO first;I-SVO in-group;2;6;6;6;4;5;24,07033973;5;6;3;5;6;6;28,52136183;2;5;7;1;1
+531;female;21;native;high school;university student;democrat;5;6;6;7;6;G-SVO first;I-SVO neutral;1;9;9;5;1;3;20,39487608;1;9;9;5;1;1;17,14557866;4;0;4;1;1
+533;male;22;native;college/university;university student;democrat;6;5;6;5;5,5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;9;1;1;6,815293547;4;2;6;1;1
+535;male;19;native;high school;university student;democrat;5;6;6;6;5,75;G-SVO first;I-SVO neutral;9;4;9;9;1;1;-13,04563706;9;1;9;9;1;1;-17,26020471;4;1;5;1;1
+537;female;34;native;college/university;unemployed;democrat;3;4;3;3;3,25;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+540;female;26;native;college/university;employed;democrat;6;6;5;7;6;G-SVO first;I-SVO in-group;1;8;8;5;5;9;35,31121344;1;9;9;5;5;9;33,87532834;4;4;8;1;1
+542;female;22;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;7;3;6;22,02059656;1;9;9;9;2;2;9,325258217;8;0;8;1;1
+547;female;59;native;college/university;employed;democrat;6;7;7;7;6,75;I-SVO first;I-SVO in-group;1;9;9;8;2;9;20,71966909;1;9;9;9;1;9;15,26020471;4;3;7;1;1
+548;male;27;native;Ph.D. or advanced professional degree;employed;democrat;1;6;6;5;4,5;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+550;female;24;native;college/university;unemployed;republican;4;4;4;4;4;G-SVO first;I-SVO in-group;1;9;9;1;5;9;45;1;9;9;5;1;9;25,87253899;10;0;10;1;1
+552;male;24;native;high school;employed;democrat;5;4;6;6;5,25;I-SVO first;I-SVO in-group;7;9;9;9;1;1;-3,814074834;1;9;9;9;1;1;6,815293547;1;1;2;1;1
+554;male;19;native;high school;school student;democrat;4;5;5;5;4,75;G-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+557;male;29;native;college/university;employed;democrat;5;6;5;4;5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;7;3;6;21,02059656;4;0;4;1;1
+560;female;23;native;college/university;employed;democrat;6;6;7;7;6,5;G-SVO first;I-SVO in-group;1;7;9;5;5;9;33,6218583;1;8;9;4;5;9;36,01361585;3;3;6;1;1
+562;male;26;native;high school;unemployed;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;8;0;8;1;1
+564;male;28;native;college/university;employed;republican;7;7;7;7;7;G-SVO first;I-SVO neutral;9;8;9;9;1;1;-8,763179126;9;7;1;9;1;1;-8,646762014;0;1;1;1;1
+566;male;24;very good;college/university;employed;democrat;2;4;5;4;3,75;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;6;5;9;7;1;3;-0,024846857;0;0;0;1;1
+572;male;22;very good;college/university;employed;democrat;5;6;6;6;5,75;G-SVO first;I-SVO neutral;5;5;6;4;5;4;23,72839108;3;5;4;4;6;4;31,64844085;2;2;4;1;1
+574;female;32;native;college/university;other;democrat;6;6;6;6;6;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;5;0;5;1;1
+577;male;19;native;college/university;school student;democrat;5;4;5;4;4,5;G-SVO first;I-SVO in-group;3;6;9;6;4;4;18,10848068;3;7;9;6;3;5;17,19916505;3;2;5;1;1
+580;male;23;very good;college/university;employed;democrat;6;5;5;6;5,5;I-SVO first;I-SVO neutral;2;9;9;4;1;5;23,22918089;1;9;9;4;1;9;28,43256845;3;3;6;1;1
+581;female;30;native;college/university;employed;democrat;6;6;6;6;6;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+584;male;18;native;high school;school student;democrat;4;5;5;6;5;G-SVO first;I-SVO neutral;1;9;5;5;2;3;25,57917905;5;9;9;8;3;3;6,993521494;3;5;8;1;1
+585;female;29;native;college/university;other;democrat;5;3;6;5;4,75;G-SVO first;I-SVO in-group;1;9;9;4;5;7;35,20617264;1;9;9;5;5;9;33,87532834;6;0;6;1;1
+588;female;19;native;high school;university student;democrat;6;6;5;5;5,5;I-SVO first;I-SVO in-group;9;9;9;9;1;1;-7,815293547;9;1;9;9;1;1;-17,26020471;0;0;0;1;1
+590;female;25;native;high school;unemployed;democrat;4;6;5;5;5;G-SVO first;I-SVO neutral;1;6;9;4;5;9;35,82646456;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+592;female;43;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;9;9;9;9;1;1;-7,815293547;9;1;9;9;1;1;-17,26020471;0;0;0;1;1
+594;female;22;native;college/university;Ph.D. student;democrat;3;4;5;5;4,25;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;6;0;6;1;1
+597;female;24;native;college/university;school student;democrat;5;5;5;5;5;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;9;1;9;15,26020471;1;1;2;1;1
+598;female;49;native;Ph.D. or advanced professional degree;unemployed;democrat;5;4;6;4;4,75;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;9;1;9;9;2;3;-14,44861505;6;2;8;1;1
+600;female;63;native;college/university;employed;democrat;6;7;7;7;6,75;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;1;1;1;27,61045967;0;0;0;1;1
+602;male;60;native;high school;employed;republican;6;6;6;6;6;I-SVO first;I-SVO in-group;1;9;9;1;5;9;45;1;9;9;1;5;9;44;10;0;10;1;1
+604;male;29;native;college/university;employed;republican;3;3;4;4;3,5;G-SVO first;I-SVO neutral;1;9;9;6;3;9;28,14160123;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+608;female;49;native;college/university;unemployed;republican;6;7;6;6;6,25;I-SVO first;I-SVO neutral;1;9;9;6;5;9;32,15810372;1;9;9;9;5;9;22,83874018;5;0;5;1;1
+610;female;35;native;high school;employed;republican;7;7;7;7;7;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;10;0;10;1;1
+613;male;20;native;college/university;school student;democrat;5;4;5;4;4,5;G-SVO first;I-SVO in-group;1;9;3;1;4;3;42,91743472;9;1;9;9;1;1;-17,26020471;0;10;10;1;1
+614;male;26;native;college/university;employed;democrat;6;5;5;6;5,5;I-SVO first;I-SVO in-group;1;9;9;6;2;9;26,0441948;9;9;9;9;1;1;-8,815293547;3;2;5;1;1
+616;male;25;good;Ph.D. or advanced professional degree;employed;republican;6;3;3;4;4;G-SVO first;I-SVO neutral;1;3;2;4;3;6;32,90524292;3;3;4;6;3;5;17,61569201;0;0;0;2;0
+619;male;58;native;high school;employed;republican;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;4;1;5;1;1
+621;female;36;native;Ph.D. or advanced professional degree;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;1;1;9;9;61,38954033;2;8;9;5;4;8;28,41106432;5;0;5;1;1
+625;female;27;native;Ph.D. or advanced professional degree;Ph.D. student;democrat;6;5;5;5;5,25;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;3;9;9;4;4;6;27,64960949;2;3;5;1;1
+629;female;18;native;high school;university student;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;1;8;9;4;5;9;37,01361585;1;7;9;4;5;9;35,33261282;4;2;6;2;0
+630;male;28;native;college/university;unemployed;republican;3;3;4;4;3,5;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+632;male;43;native;Ph.D. or advanced professional degree;employed;republican;3;4;4;4;3,75;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;2;8;9;8;1;4;9,719275259;0;0;0;1;1
+636;male;20;native;high school;university student;democrat;5;4;5;5;4,75;I-SVO first;I-SVO neutral;1;9;9;3;5;9;40,07289005;3;9;9;9;1;1;3,037710621;10;0;10;1;1
+639;male;32;native;college/university;employed;democrat;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+643;female;46;native;college/university;employed;republican;3;5;5;4;4,25;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;3;3;6;1;1
+645;male;22;native;high school;school student;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;4;5;3;7;4;5;18,0664923;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+647;female;29;very good;college/university;other;democrat;4;4;4;4;4;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;4;4;8;1;1
+649;female;18;native;high school;university student;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;6;8;9;7;2;2;4,361572645;6;7;9;7;2;2;2,17983012;2;6;8;1;1
+654;female;23;native;college/university;university student;democrat;6;6;6;7;6,25;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;2;3;5;1;1
+655;female;23;native;Ph.D. or advanced professional degree;NA;republican;6;7;6;6;6,25;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;3;2;5;1;1
+657;female;27;native;college/university;unemployed;democrat;4;6;5;5;5;I-SVO first;I-SVO neutral;5;9;9;9;1;1;0;5;1;9;9;1;1;-9,29714497;0;0;0;1;1
+659;male;33;native;Ph.D. or advanced professional degree;employed;republican;5;6;5;5;5,25;G-SVO first;I-SVO neutral;7;4;9;9;1;1;-9,008503742;9;2;9;9;1;1;-16,2551187;3;2;5;1;1
+663;female;26;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;3;3;6;1;1
+665;male;57;very good;college/university;employed;democrat;3;3;3;2;2,75;G-SVO first;I-SVO in-group;1;9;9;5;1;9;26,87253899;9;1;9;9;1;1;-17,26020471;0;0;0;1;1
+667;female;25;native;college/university;school student;democrat;6;6;7;6;6,25;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;4;0;4;1;1
+669;male;33;native;college/university;employed;republican;6;5;5;6;5,5;G-SVO first;I-SVO in-group;2;9;9;5;5;8;32,00538321;5;7;9;5;3;9;20,61026498;3;2;5;2;0
+671;male;36;native;college/university;employed;democrat;6;6;6;6;6;I-SVO first;I-SVO in-group;1;9;9;6;1;7;21,92958775;1;9;9;5;1;7;23,61487307;3;2;5;1;1
+673;male;21;native;college/university;school student;republican;5;3;4;6;4,5;I-SVO first;I-SVO neutral;1;9;9;1;1;9;37,0928373;1;9;9;1;5;9;44;8;0;8;1;1
+677;male;24;native;college/university;unemployed;republican;3;3;6;4;4;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+679;female;24;native;college/university;unemployed;democrat;5;5;5;5;5;G-SVO first;I-SVO in-group;1;9;9;5;2;2;20,93728527;5;9;9;9;1;1;-1;2;3;5;1;1
+681;female;24;native;college/university;employed;democrat;6;6;7;7;6,5;I-SVO first;I-SVO neutral;1;9;9;6;5;9;32,15810372;1;9;9;5;5;4;28,26568051;10;0;10;1;1
+683;male;31;native;college/university;employed;democrat;5;6;5;5;5,25;I-SVO first;I-SVO in-group;1;9;9;5;1;9;26,87253899;5;1;9;9;1;1;-9,29714497;2;2;4;1;1
+685;female;22;native;college/university;university student;democrat;3;3;4;3;3,25;G-SVO first;I-SVO neutral;1;9;9;9;1;9;16,26020471;5;7;9;7;2;4;6,676214754;4;1;5;1;1
+687;male;53;native;college/university;employed;democrat;2;4;5;3;3,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+691;male;20;native;high school;school student;republican;4;4;5;4;4,25;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;5;0;5;1;1
+693;male;26;native;high school;unemployed;republican;3;4;4;6;4,25;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;6;0;6;1;1
+696;male;28;native;college/university;employed;democrat;5;4;6;4;4,75;I-SVO first;I-SVO neutral;1;9;6;4;5;9;40,548826;1;9;9;4;5;9;36,48241143;3;2;5;1;1
+698;female;40;native;Ph.D. or advanced professional degree;other;republican;7;6;7;7;6,75;G-SVO first;I-SVO in-group;1;9;9;9;5;9;23,83874018;1;9;9;9;5;9;22,83874018;3;3;6;1;1
+699;male;23;native;college/university;employed;democrat;5;6;6;5;5,5;G-SVO first;I-SVO neutral;1;9;9;1;5;9;45;5;1;9;9;5;9;6,125016349;3;4;7;1;1
+701;female;25;native;college/university;university student;democrat;5;5;6;4;5;I-SVO first;I-SVO in-group;1;9;1;1;5;9;53,36588612;1;9;9;1;1;9;36,0928373;4;4;8;1;1
+703;male;25;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+705;female;23;native;college/university;employed;democrat;6;7;7;7;6,75;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;4;1;5;1;1
+707;female;36;native;high school;employed;republican;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+709;male;24;good;college/university;unemployed;democrat;5;6;6;7;6;G-SVO first;I-SVO neutral;3;9;8;5;4;8;29,22290846;4;9;9;6;4;7;21,08044517;3;5;8;1;1
+711;male;53;native;Ph.D. or advanced professional degree;unemployed;republican;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;2;0
+713;female;23;native;college/university;school student;democrat;3;4;5;5;4,25;I-SVO first;I-SVO neutral;1;9;1;5;5;9;43,18744731;1;9;9;1;5;9;44;5;0;5;1;1
+715;male;21;native;NA;NA;republican;1;1;1;1;1;I-SVO first;I-SVO in-group;2;9;9;5;2;1;17,91476797;2;8;8;8;4;4;15,93787584;0;0;0;1;1
+718;male;22;good;college/university;university student;republican;5;6;4;5;5;G-SVO first;I-SVO in-group;3;8;8;5;4;7;27,24174152;5;8;8;5;3;7;19,94560257;3;3;6;1;1
+720;male;32;native;high school;other;democrat;5;6;5;5;5,25;G-SVO first;I-SVO in-group;1;9;9;5;1;9;26,87253899;1;9;9;5;1;9;25,87253899;2;2;4;2;0
+722;male;24;native;college/university;university student;democrat;5;4;4;5;4,5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;2;0
+724;male;41;native;college/university;employed;republican;5;6;6;6;5,75;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;1;4;5;1;1
+727;female;24;native;college/university;university student;democrat;5;6;6;5;5,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;2;2;4;1;1
+728;female;43;native;college/university;unemployed;democrat;5;5;5;5;5;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+730;female;21;native;high school;university student;democrat;7;7;6;7;6,75;G-SVO first;I-SVO neutral;9;1;9;9;1;1;-16,26020471;9;9;9;9;1;1;-8,815293547;1;1;2;1;1
+732;male;21;native;college/university;university student;democrat;2;2;5;4;3,25;I-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+734;female;26;native;college/university;unemployed;democrat;4;4;5;4;4,25;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;9;1;1;6,815293547;5;0;5;2;0
+736;female;29;native;college/university;employed;democrat;6;5;6;6;5,75;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;5;9;9;7;3;3;9,589570858;5;5;10;1;1
+738;male;20;very good;college/university;university student;democrat;5;7;6;6;6;G-SVO first;I-SVO neutral;9;8;9;9;4;1;-4,885202568;5;4;9;9;1;2;-5,219095349;4;3;7;2;0
+740;female;27;native;college/university;unemployed;democrat;6;6;5;5;5,5;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;8;9;8;5;9;25,0141472;5;2;7;1;1
+742;female;22;native;college/university;employed;democrat;6;7;6;7;6,5;G-SVO first;I-SVO in-group;9;1;9;9;1;1;-16,26020471;9;2;9;9;1;1;-16,2551187;0;0;0;1;1
+750;female;25;native;college/university;employed;democrat;7;7;7;7;7;G-SVO first;I-SVO neutral;3;9;9;6;1;1;11,67371031;6;1;9;9;1;1;-11,38885782;2;1;3;2;0
+754;male;33;native;Ph.D. or advanced professional degree;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO in-group;4;5;5;5;5;5;25,29202116;5;6;5;6;5;6;20,80140949;4;1;5;1;1
+755;male;21;native;high school;unemployed;republican;3;5;4;4;4;I-SVO first;I-SVO neutral;1;9;9;8;1;1;10,38517699;2;9;9;7;2;2;12,46841489;0;0;0;1;1
+756;male;19;native;high school;university student;democrat;6;5;4;5;5;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;3;2;5;1;1
+759;male;24;native;NA;NA;democrat;4;4;5;2;3,75;G-SVO first;I-SVO in-group;1;9;9;1;5;9;45;1;8;9;5;5;9;33,3593803;10;0;10;1;1
+761;female;22;native;college/university;unemployed;democrat;5;5;5;6;5,25;I-SVO first;I-SVO neutral;1;9;9;6;4;6;26,77884041;1;9;9;8;2;2;11,97739534;3;1;4;1;1
+763;female;36;native;college/university;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;2;2;4;1;1
+765;male;20;very good;college/university;employed;democrat;6;7;6;7;6,5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;3;3;6;1;1
+768;male;25;native;college/university;university student;democrat;5;5;6;5;5,25;G-SVO first;I-SVO neutral;3;7;9;6;3;2;14,51669996;5;7;9;6;3;3;10,45875235;3;2;5;1;1
+774;female;27;native;college/university;unemployed;democrat;1;3;4;3;2,75;I-SVO first;I-SVO in-group;1;9;9;9;1;9;16,26020471;1;9;9;9;5;9;22,83874018;10;0;10;1;1
+775;female;25;native;college/university;employed;democrat;5;5;6;5;5,25;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+776;male;26;native;college/university;employed;democrat;6;6;6;6;6;I-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;1;5;9;44;10;0;10;1;1
+779;female;34;native;Ph.D. or advanced professional degree;employed;democrat;4;4;4;4;4;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+780;male;32;native;college/university;employed;democrat;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;8;0;8;1;1
+782;male;40;native;college/university;unemployed;democrat;5;4;5;6;5;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;4;4;8;1;1
+785;female;29;native;college/university;employed;democrat;5;6;6;6;5,75;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+786;female;37;native;college/university;school student;democrat;5;4;5;4;4,5;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+789;male;36;native;high school;unemployed;democrat;6;6;5;6;5,75;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+790;male;22;native;college/university;school student;democrat;5;3;4;3;3,75;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;2;9;9;7;3;3;15,69924423;5;0;5;1;1
+793;male;20;native;high school;university student;democrat;6;5;5;6;5,5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;4;4;8;1;1
+795;male;18;native;high school;unemployed;republican;5;5;5;5;5;G-SVO first;I-SVO in-group;1;9;6;6;5;7;32,72021952;3;6;4;7;3;5;17,34852991;2;4;6;1;1
+797;female;27;native;college/university;university student;democrat;6;6;6;6;6;I-SVO first;I-SVO neutral;7;8;7;6;2;3;7,730455332;3;4;9;9;5;2;5,512423029;4;5;9;1;1
+799;male;31;native;Ph.D. or advanced professional degree;employed;republican;3;4;4;4;3,75;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+801;male;28;native;college/university;employed;democrat;5;5;7;6;5,75;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;7;1;9;20,50143432;0;0;0;1;1
+803;female;34;native;Ph.D. or advanced professional degree;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;9;9;9;9;1;1;-8,815293547;2;4;6;1;1
+805;male;21;native;high school;other;republican;4;3;5;6;4,5;G-SVO first;I-SVO neutral;2;9;8;9;3;7;16,37593412;5;7;4;9;3;7;9,720380246;4;5;9;2;0
+810;male;24;native;college/university;employed;democrat;5;4;5;3;4,25;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;5;29,42906629;2;2;4;1;1
+813;female;20;native;high school;school student;republican;5;6;6;5;5,5;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;5;9;9;6;2;2;9,175510843;3;3;6;2;0
+815;male;33;native;high school;employed;democrat;5;5;6;6;5,5;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+817;female;33;native;college/university;employed;republican;7;6;7;6;6,5;I-SVO first;I-SVO in-group;2;9;9;5;1;9;25,00282626;9;9;9;9;1;1;-8,815293547;2;3;5;1;1
+819;male;20;native;college/university;university student;republican;3;4;4;3;3,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+821;female;24;native;college/university;school student;democrat;6;6;7;7;6,5;I-SVO first;I-SVO in-group;1;9;9;1;5;9;45;1;9;9;9;1;1;6,815293547;5;0;5;1;1
+823;female;46;native;college/university;other;democrat;4;4;4;4;4;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;5;7;9;5;3;5;15,82140989;0;0;0;1;1
+824;male;23;native;high school;employed;democrat;6;6;7;6;6,25;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+826;male;27;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+831;male;25;native;college/university;employed;democrat;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;10;10;1;1
+832;male;20;native;college/university;school student;democrat;6;6;6;7;6,25;G-SVO first;I-SVO in-group;1;8;9;4;5;8;35,95670333;7;5;9;6;2;4;3,359407844;2;3;5;1;1
+835;male;41;native;college/university;employed;democrat;5;5;5;4;4,75;I-SVO first;I-SVO neutral;7;9;9;9;1;1;-3,814074834;9;1;1;9;1;1;-16,01836063;0;0;0;1;1
+837;female;55;native;high school;unemployed;democrat;5;5;6;5;5,25;G-SVO first;I-SVO neutral;5;9;9;6;2;5;13,74151469;5;9;9;5;5;1;16,70562186;5;0;5;1;1
+839;male;19;native;college/university;university student;democrat;6;7;7;7;6,75;I-SVO first;I-SVO in-group;1;9;9;1;5;9;45;1;9;9;1;5;9;44;5;0;5;1;1
+841;male;23;native;college/university;university student;democrat;3;4;6;4;4,25;G-SVO first;I-SVO in-group;9;9;9;9;1;1;-7,815293547;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+844;male;38;native;college/university;employed;republican;5;4;6;4;4,75;I-SVO first;I-SVO neutral;1;9;9;1;1;9;37,0928373;1;9;9;1;5;9;44;6;0;6;1;1
+845;female;34;native;high school;employed;democrat;4;4;4;4;4;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;1;1;2;1;1
+847;female;36;native;college/university;employed;democrat;4;5;6;2;4,25;G-SVO first;I-SVO neutral;9;1;9;9;1;1;-16,26020471;9;1;9;9;1;1;-17,26020471;3;2;5;1;1
+849;female;27;native;college/university;employed;republican;5;5;5;5;5;I-SVO first;I-SVO in-group;1;9;6;4;5;8;39,49452214;1;9;9;5;5;9;33,87532834;4;0;4;1;1
+851;female;21;native;college/university;university student;democrat;5;5;5;5;5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+853;female;51;native;college/university;employed;republican;6;3;7;6;5,5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;2;3;5;1;1
+857;male;21;native;high school;university student;democrat;4;7;6;6;5,75;I-SVO first;I-SVO neutral;1;9;9;9;1;9;16,26020471;1;9;9;4;5;9;36,48241143;0;0;0;1;1
+859;female;59;native;Ph.D. or advanced professional degree;employed;democrat;3;4;5;5;4,25;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+861;female;53;native;college/university;employed;republican;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;1;1;9;37,0928373;1;9;9;1;5;9;44;3;3;6;1;1
+865;female;23;native;college/university;university student;democrat;6;7;7;7;6,75;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;3;2;5;1;1
+867;male;30;native;high school;employed;republican;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;9;15,26020471;0;0;0;1;1
+869;male;37;native;college/university;employed;republican;5;5;5;5;5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;9;1;9;15,26020471;4;4;8;1;1
+871;female;18;native;college/university;university student;democrat;7;7;7;7;7;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;7;1;8;1;1
+874;male;18;native;high school;school student;democrat;5;5;6;6;5,5;I-SVO first;I-SVO in-group;1;9;9;5;4;8;31,85513238;2;9;9;6;1;7;18,98310652;3;3;6;1;1
+875;male;33;native;Ph.D. or advanced professional degree;employed;republican;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;6;5;9;32,15810372;1;9;9;1;1;9;36,0928373;5;0;5;1;1
+877;male;45;good;college/university;university student;republican;6;5;6;6;5,75;I-SVO first;I-SVO in-group;4;2;2;9;6;1;6,968256741;1;3;7;2;8;3;40,90594194;2;3;5;1;1
+879;female;22;native;high school;school student;democrat;4;4;5;4;4,25;G-SVO first;I-SVO neutral;1;9;9;5;4;9;32,90524292;2;9;9;5;4;9;30,08750532;10;0;10;1;1
+882;male;35;native;college/university;university student;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;3;1;8;9;1;1;-3,636788881;1;2;1;2;4;4;38,61845295;3;2;5;1;1
+884;male;32;native;college/university;employed;democrat;5;5;6;6;5,5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;6;5;6;27,72613067;3;4;7;1;1
+888;female;47;native;college/university;employed;democrat;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;6;0;6;1;1
+890;male;24;native;college/university;employed;democrat;6;6;5;5;5,5;G-SVO first;I-SVO in-group;1;9;9;1;1;1;28,61045967;7;9;9;9;1;1;-4,814074834;0;0;0;1;1
+892;male;30;native;college/university;employed;democrat;3;3;4;3;3,25;G-SVO first;I-SVO neutral;1;9;9;9;1;9;16,26020471;1;9;9;9;1;2;7,763179126;0;10;10;1;1
+893;male;41;native;high school;unemployed;democrat;6;7;7;7;6,75;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+895;male;18;very good;high school;school student;democrat;6;5;6;4;5,25;I-SVO first;I-SVO neutral;5;9;8;6;2;7;16,62786249;6;6;9;5;1;1;4,172160825;2;3;5;1;1
+897;male;24;native;college/university;employed;democrat;3;3;2;2;2,5;I-SVO first;I-SVO in-group;1;9;9;1;1;9;37,0928373;1;9;9;1;1;9;36,0928373;0;0;0;1;1
+899;female;21;native;high school;university student;democrat;4;5;5;4;4,5;I-SVO first;I-SVO neutral;1;9;9;5;1;4;21,41716635;5;9;9;9;1;1;-1;0;0;0;1;1
+901;female;24;native;high school;NA;democrat;6;5;5;6;5,5;G-SVO first;I-SVO in-group;4;3;7;6;3;4;12,43956202;3;8;6;6;3;5;20,75390056;3;2;5;1;1
+903;male;18;native;high school;school student;republican;2;4;5;5;4;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;9;1;9;9;1;1;-17,26020471;0;0;0;1;1
+906;male;57;very good;college/university;unemployed;republican;5;4;3;4;4;G-SVO first;I-SVO neutral;1;7;9;8;5;9;25,10774295;1;9;9;7;5;9;28,38415713;3;6;9;1;1
+909;male;22;native;college/university;university student;democrat;3;2;4;3;3;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+911;female;34;native;college/university;employed;democrat;5;5;5;7;5,5;I-SVO first;I-SVO neutral;1;9;9;8;2;9;20,71966909;9;9;9;9;1;1;-8,815293547;1;1;2;1;1
+914;male;23;native;college/university;employed;democrat;5;6;6;5;5,5;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;9;1;9;9;1;1;-17,26020471;3;3;6;1;1
+916;female;22;native;college/university;school student;democrat;5;5;5;5;5;G-SVO first;I-SVO in-group;1;9;9;6;3;6;24,77514057;1;9;9;5;5;9;33,87532834;2;0;2;1;1
+918;female;20;native;college/university;university student;democrat;5;6;5;7;5,75;I-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;4;5;9;36,48241143;2;1;3;1;1
+920;female;22;native;college/university;school student;democrat;4;4;5;6;4,75;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;7;0;7;1;1
+923;male;21;native;high school;school student;democrat;5;6;6;5;5,5;G-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;9;1;5;9;44;0;0;0;1;1
+925;male;36;native;college/university;employed;democrat;4;5;6;6;5,25;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+927;male;25;native;high school;employed;democrat;5;4;7;4;5;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;4;0;4;1;1
+929;female;39;native;Ph.D. or advanced professional degree;employed;democrat;5;3;5;4;4,25;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+931;male;27;native;college/university;employed;democrat;5;5;5;6;5,25;I-SVO first;I-SVO neutral;1;9;9;6;1;9;24,19625259;1;9;9;5;1;9;25,87253899;3;2;5;1;1
+933;male;18;native;high school;school student;democrat;6;7;6;7;6,5;G-SVO first;I-SVO neutral;2;9;9;4;3;7;29,33183958;7;2;9;8;2;1;-8,610819478;1;5;6;1;1
+935;male;29;native;high school;employed;democrat;5;5;4;5;4,75;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;6;5;9;31,15810372;0;0;0;1;1
+938;female;30;native;high school;employed;democrat;5;5;7;5;5,5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;9;9;9;9;1;1;-8,815293547;5;2;7;1;1
+939;female;24;native;high school;university student;democrat;7;7;7;7;7;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;6;5;9;31,15810372;6;2;8;1;1
+941;female;33;native;Ph.D. or advanced professional degree;unemployed;republican;4;2;5;5;4;G-SVO first;I-SVO neutral;1;9;9;6;4;8;29,12405349;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+943;male;28;native;high school;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;1;9;9;1;1;-1;0;0;0;1;1
+945;male;25;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;1;9;9;9;5;9;23,83874018;9;9;9;9;1;1;-8,815293547;3;0;3;1;1
+948;male;19;native;high school;university student;democrat;4;4;5;3;4;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;2;7;1;1
+949;male;22;native;college/university;employed;democrat;2;2;4;4;3;I-SVO first;I-SVO neutral;1;9;9;6;1;6;20,90556934;1;9;9;5;3;8;28,80278505;0;0;0;1;1
+951;male;18;native;high school;university student;democrat;4;3;7;5;4,75;G-SVO first;I-SVO neutral;1;9;9;6;1;9;24,19625259;4;9;9;8;1;2;4,505477858;3;0;3;1;1
+953;male;29;native;college/university;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+956;male;40;very good;high school;employed;republican;7;7;7;7;7;I-SVO first;I-SVO in-group;1;8;9;4;5;9;37,01361585;1;9;9;4;4;8;33,47221388;0;0;0;1;1
+958;male;31;native;college/university;employed;democrat;1;1;1;1;1;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+961;male;28;native;college/university;employed;republican;7;7;7;7;7;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;9;9;9;9;1;1;-8,815293547;0;7;7;1;1
+962;male;29;native;college/university;employed;democrat;4;5;5;5;4,75;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;5;0;5;1;1
+966;male;26;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;1;5;9;45;1;9;1;1;1;9;44;10;0;10;1;1
+969;male;19;native;college/university;university student;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;1;9;9;5;1;9;26,87253899;1;9;9;5;5;9;33,87532834;2;0;2;1;1
+973;male;20;native;college/university;university student;republican;4;4;5;5;4,5;I-SVO first;I-SVO in-group;1;9;1;1;9;1;53,88065915;1;9;9;1;5;9;44;10;0;10;1;1
+975;male;28;native;college/university;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;1;8;9;6;5;9;31,5915157;3;8;9;7;2;2;9,795453588;0;0;0;1;1
+977;male;22;native;high school;employed;republican;4;6;6;6;5,5;G-SVO first;I-SVO in-group;2;6;9;5;2;8;23,58703053;4;8;9;5;4;4;19,7640684;3;2;5;1;1
+979;female;34;native;college/university;employed;democrat;6;6;6;7;6,25;I-SVO first;I-SVO neutral;1;9;9;9;3;9;20,00328109;1;9;9;4;3;9;32,43256014;0;0;0;1;1
+981;male;23;very good;college/university;employed;democrat;4;4;6;5;4,75;G-SVO first;I-SVO in-group;9;1;9;1;4;6;17,55654744;5;8;1;8;7;4;22,11766433;3;2;5;1;1
+984;male;25;native;college/university;employed;democrat;4;6;5;4;4,75;G-SVO first;I-SVO neutral;1;9;1;1;9;9;61,38954033;5;1;9;9;1;1;-9,29714497;2;2;4;1;1
+986;male;24;native;college/university;employed;republican;5;6;5;6;5,5;I-SVO first;I-SVO in-group;5;5;8;7;3;3;7,285959126;5;4;8;5;1;2;5,90355392;2;1;3;1;1
+988;male;24;native;college/university;university student;democrat;6;5;4;4;4,75;I-SVO first;I-SVO neutral;6;9;9;7;1;3;4,959523934;1;9;9;5;5;8;32,82208522;3;3;6;1;1
+990;female;20;native;college/university;university student;democrat;6;3;3;3;3,75;G-SVO first;I-SVO neutral;1;9;9;9;1;9;16,26020471;1;9;9;9;1;9;15,26020471;4;2;6;1;1
+992;female;45;native;college/university;employed;democrat;4;4;4;4;4;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;8;4;5;9;37,43730149;4;0;4;1;1
+994;female;26;native;college/university;employed;democrat;6;5;5;5;5,25;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;4;4;8;1;1
+997;male;21;native;high school;university student;republican;3;4;6;5;4,5;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;5;0;5;1;1
+1000;female;22;native;high school;school student;democrat;5;4;4;5;4,5;G-SVO first;I-SVO in-group;9;1;9;9;1;1;-16,26020471;9;1;9;9;2;1;-16,29654731;1;5;6;1;1
+1002;male;18;native;high school;university student;republican;5;5;5;5;5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;0;2;2;1;1
+1008;male;39;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;5;5;1;1
+1009;female;68;native;high school;retiree;republican;7;7;7;7;7;G-SVO first;I-SVO neutral;3;3;9;8;1;1;0,716159945;5;4;9;8;2;1;-2,213712058;4;1;5;1;1
+1017;female;55;native;other;unemployed;republican;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;3;9;9;9;1;1;3,037710621;5;0;5;2;0
+1019;male;18;native;high school;school student;republican;4;2;4;5;3,75;G-SVO first;I-SVO in-group;9;1;9;9;1;1;-16,26020471;1;4;7;8;1;6;11,58296249;0;2;2;2;0
+1022;male;22;native;high school;unemployed;republican;6;4;5;6;5,25;I-SVO first;I-SVO neutral;4;9;1;1;9;9;58,2608592;1;9;1;9;9;9;40,05481377;6;3;9;1;1
+1025;female;30;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO in-group;5;9;9;9;1;1;0;1;9;9;9;1;1;6,815293547;1;1;2;1;1
+1027;male;21;native;high school;employed;republican;4;4;5;5;4,5;I-SVO first;I-SVO neutral;5;1;1;2;6;1;30,72748662;2;5;9;5;3;2;16,63922527;5;4;9;1;1
+1029;male;26;native;college/university;school student;democrat;4;4;5;4;4,25;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+1032;male;21;native;high school;employed;republican;4;4;5;5;4,5;G-SVO first;I-SVO neutral;2;3;9;9;4;4;8,31315534;4;3;9;5;2;2;8,334998463;4;1;5;1;1
+1034;female;28;native;college/university;unemployed;democrat;6;7;7;7;6,75;G-SVO first;I-SVO in-group;1;9;9;1;7;9;48,96152688;1;9;9;9;1;1;6,815293547;10;0;10;1;1
+1039;female;43;native;college/university;university student;democrat;7;7;4;7;6,25;I-SVO first;I-SVO neutral;1;9;6;4;5;5;36,08169933;9;1;1;9;1;1;-16,01836063;5;0;5;1;1
+1041;male;30;native;college/university;employed;democrat;5;5;5;5;5;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;6;0;6;1;1
+1043;male;33;native;college/university;school student;democrat;6;5;5;5;5,25;G-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+1045;female;18;native;high school;school student;democrat;4;3;5;3;3,75;G-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;8;0;8;1;1
+1047;female;23;native;college/university;school student;democrat;2;2;2;6;3;G-SVO first;I-SVO in-group;1;9;9;5;3;6;27,50767547;1;9;9;6;3;9;27,14160123;0;0;0;1;1
+1049;male;24;native;college/university;Ph.D. student;democrat;7;7;6;6;6,5;G-SVO first;I-SVO neutral;5;9;9;5;4;3;18,27490516;3;7;9;6;2;3;12,7994854;6;1;7;1;1
+1052;male;34;native;Ph.D. or advanced professional degree;unemployed;democrat;5;6;5;5;5,25;I-SVO first;I-SVO in-group;1;9;9;7;3;6;22,02059656;1;9;9;9;1;1;6,815293547;0;2;2;1;1
+1054;female;22;native;high school;university student;democrat;4;4;6;5;4,75;I-SVO first;I-SVO neutral;1;9;1;4;5;9;45,89238546;1;9;9;1;5;9;44;10;0;10;1;1
+1056;female;35;native;college/university;university student;democrat;4;3;5;4;4;G-SVO first;I-SVO in-group;1;4;9;4;5;9;34,40266485;1;4;9;9;5;9;18,51274517;4;5;9;2;0
+1058;female;25;native;college/university;employed;democrat;2;2;2;2;2;I-SVO first;I-SVO in-group;9;9;9;7;1;1;-3,257221941;9;2;9;9;1;1;-16,2551187;0;2;2;1;1
+1060;female;19;very good;high school;university student;republican;7;7;7;5;6,5;I-SVO first;I-SVO neutral;8;3;9;9;1;1;-12,0305961;1;2;9;5;1;1;10,79879245;3;2;5;1;1
+1062;male;28;very good;high school;employed;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;2;9;9;5;4;8;30,01373335;3;9;9;5;4;7;26,0040907;4;2;6;1;1
+1064;male;41;native;college/university;employed;democrat;5;6;6;6;5,75;I-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;0;5;1;1
+1066;male;25;native;college/university;university student;democrat;5;5;6;5;5,25;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;9;1;1;6,815293547;5;0;5;1;1
+1068;male;21;native;college/university;school student;republican;5;4;6;6;5,25;G-SVO first;I-SVO in-group;4;7;9;6;3;7;18,27490516;7;4;9;8;1;1;-7,599916982;3;3;6;1;1
+1070;female;32;native;Ph.D. or advanced professional degree;employed;democrat;4;5;4;4;4,25;G-SVO first;I-SVO neutral;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;0;0;0;1;1
+1074;female;42;native;college/university;employed;democrat;7;7;7;7;7;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;6;1;1;14,47525509;4;2;6;1;1
+1076;male;25;native;Ph.D. or advanced professional degree;employed;republican;6;6;6;6;6;I-SVO first;I-SVO in-group;1;9;7;5;4;9;34,89330255;6;9;9;9;1;1;-3,02136494;2;2;4;1;1
+1078;female;24;native;Ph.D. or advanced professional degree;unemployed;democrat;5;6;5;6;5,5;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;4;0;4;1;1
+1081;female;62;native;college/university;employed;democrat;7;7;6;7;6,75;G-SVO first;I-SVO in-group;6;6;6;6;4;6;16,29404746;7;3;9;7;7;4;7,589126455;5;0;5;1;1
+1085;male;27;native;college/university;school student;democrat;4;4;6;5;4,75;G-SVO first;I-SVO neutral;1;9;9;1;9;9;52,9071627;1;9;9;1;9;9;51,9071627;10;0;10;1;1
+1087;female;23;native;college/university;unemployed;democrat;5;5;5;5;5;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;8;9;4;5;9;36,01361585;7;2;9;1;1
+1089;female;36;native;high school;employed;democrat;6;5;5;4;5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;2;3;5;1;1
+1093;female;23;native;high school;employed;democrat;6;6;5;5;5,5;I-SVO first;I-SVO in-group;1;9;9;5;1;5;22,56700908;1;9;9;5;1;9;25,87253899;2;2;4;1;1
+1094;female;24;native;college/university;NA;democrat;3;3;3;4;3,25;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;6;0;6;1;1
+1096;female;50;native;college/university;employed;democrat;3;3;3;3;3;G-SVO first;I-SVO in-group;1;9;9;9;1;9;16,26020471;1;9;9;5;5;1;24,80692821;5;0;5;1;1
+1098;female;23;native;college/university;employed;democrat;6;6;6;6;6;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;10;0;10;1;1
+1100;female;50;native;college/university;employed;democrat;6;7;6;6;6,25;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;5;9;9;9;1;1;-1;5;0;5;1;1
+1102;male;22;native;college/university;university student;republican;5;3;5;6;4,75;I-SVO first;I-SVO neutral;3;9;9;5;1;9;23,29155276;4;9;8;4;3;6;24,45265156;2;1;3;1;1
+1105;female;32;native;high school;employed;republican;7;7;7;7;7;I-SVO first;I-SVO in-group;8;8;6;5;5;7;20,52246036;8;7;4;7;8;5;17,63812449;0;0;0;1;1
+1107;male;49;native;high school;employed;democrat;6;6;6;6;6;I-SVO first;I-SVO in-group;1;9;9;1;5;9;45;1;9;9;9;1;9;15,26020471;5;5;10;1;1
+1109;female;21;native;high school;unemployed;republican;3;7;7;4;5,25;G-SVO first;I-SVO in-group;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;3;2;5;1;1
+1111;male;26;native;college/university;employed;democrat;6;3;5;5;4,75;I-SVO first;I-SVO neutral;2;9;9;5;5;9;33,08485293;1;9;9;5;5;6;30,49768024;5;2;7;1;1
+1113;female;27;native;college/university;employed;democrat;7;7;7;7;7;G-SVO first;I-SVO neutral;1;9;9;5;5;8;33,82208522;9;1;9;5;4;9;7,130102354;5;2;7;1;1
+1115;male;29;native;college/university;employed;republican;3;1;6;2;3;G-SVO first;I-SVO in-group;2;8;5;6;4;6;27,84324391;7;3;6;2;7;5;29,80144598;1;7;8;1;1
+1117;male;29;native;college/university;employed;democrat;7;7;7;7;7;I-SVO first;I-SVO neutral;5;9;9;7;3;5;12,90241253;2;9;9;9;1;1;4,82180375;1;4;5;1;1
+1119;female;27;native;college/university;employed;democrat;6;5;5;5;5,25;G-SVO first;I-SVO neutral;5;9;9;8;1;1;2,50936474;5;9;9;8;1;1;1,50936474;2;1;3;1;1
+1121;male;44;native;college/university;employed;republican;5;6;6;5;5,5;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;9;9;9;9;1;9;-1;3;3;6;1;1
+1123;female;41;native;high school;employed;republican;4;4;4;4;4;I-SVO first;I-SVO neutral;1;9;9;1;1;9;37,0928373;1;9;9;1;1;9;36,0928373;3;4;7;1;1
+1127;female;49;native;college/university;unemployed;republican;6;6;6;6;6;G-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;3;2;5;1;1
+1129;female;38;native;high school;unemployed;democrat;5;7;6;6;6;G-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;0;0;1;1
+1133;male;20;native;high school;university student;democrat;5;6;6;6;5,75;I-SVO first;I-SVO in-group;3;9;6;1;5;5;40,97664768;2;9;9;1;5;9;42,53119929;3;2;5;1;1
+1135;female;42;native;high school;employed;republican;7;7;7;7;7;G-SVO first;I-SVO neutral;1;8;9;5;9;9;42,91743472;1;8;9;5;3;9;29,27347933;5;2;7;1;1
+1137;male;34;native;Ph.D. or advanced professional degree;employed;republican;3;4;5;4;4;I-SVO first;I-SVO neutral;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+1139;male;19;native;college/university;university student;democrat;6;5;6;4;5,25;G-SVO first;I-SVO in-group;1;9;9;9;1;1;7,815293547;7;5;9;8;2;2;-4,152937008;3;1;4;1;1
+1141;male;25;native;college/university;employed;democrat;2;2;5;2;2,75;I-SVO first;I-SVO in-group;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+1146;female;26;native;high school;unemployed;democrat;5;5;5;5;5;G-SVO first;I-SVO neutral;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;0;0;1;1
+1148;female;53;native;college/university;employed;democrat;4;5;5;5;4,75;G-SVO first;I-SVO in-group;1;9;9;8;5;9;26,67356578;1;9;9;5;1;9;25,87253899;5;0;5;1;1
+1150;male;39;native;high school;unemployed;republican;1;1;1;1;1;I-SVO first;I-SVO neutral;1;1;9;8;5;4;13,44286766;1;5;9;8;2;5;11,9221364;2;2;4;1;1
+1152;male;27;native;NA;NA;democrat;5;4;5;5;4,75;I-SVO first;I-SVO in-group;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;10;0;10;1;1
+1154;male;29;very good;college/university;unemployed;democrat;3;3;3;3;3;I-SVO first;I-SVO in-group;3;9;3;1;4;8;45,35150344;1;8;6;5;3;7;29,75264555;2;3;5;1;1
+1158;female;25;native;college/university;unemployed;democrat;6;6;6;6;6;G-SVO first;I-SVO neutral;1;9;9;9;1;9;16,26020471;1;9;9;5;1;9;25,87253899;0;0;0;1;1
+1160;male;49;native;college/university;employed;democrat;6;5;7;6;6;I-SVO first;I-SVO neutral;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;8;0;8;1;1

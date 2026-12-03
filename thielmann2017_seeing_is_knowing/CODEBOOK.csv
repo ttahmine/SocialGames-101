@@ -1,0 +1,12 @@
+Field,Meaning in this study,Source
+participant_id,"SK1_ (Study 1) or SK2_ (Study 2) followed by the row (3 digits) of the participant's first row in the authors' data file (the files have one row per informant). The authors' id is not used.",Row of data_study<k>.csv
+session_status,"complete for everyone: the shared files hold the final samples.",data_study<k>.csv
+treatment,"Study 2 only: dictator_first (order 1) or quiz_first (order 2: the cheating quiz came before the dictator game). Blank in Study 1.",order
+role,"dictator on the game row.",materials & instructions.pdf
+game,"1: the dictator game. Blank on the quiz row.",materials & instructions.pdf
+stage,"dictator: the allocation. quiz (Study 2): the reported number of quiz items solved (cheating paradigm; not a game, kept as a field, not in the text).",materials & instructions.pdf
+response_order,"0: the allocation. Blank on the quiz row.",
+question_id,"Source variable: dg or quiz.",coding sheet.pdf
+question,"The decision screen (or the quiz report sentence), German, typed from the authors' verbatim materials.",materials & instructions.pdf
+response_set,"Study 1: 0 to 10 €. Study 2: 0,00 to 5,00 € (the data hold steps of 0,50); quiz 0 to 15.",materials & instructions.pdf
+response,"Euros given (Study 1 whole euros; Study 2 with a decimal comma and two decimals, e.g. 2,50), or the reported number solved.","dg, quiz"

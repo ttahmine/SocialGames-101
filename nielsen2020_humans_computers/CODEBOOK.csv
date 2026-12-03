@@ -1,0 +1,14 @@
+Field,Meaning in this study,Source
+participant_id,"HC1_ (Study 1), HC2_ (Study 2) or HC3_ (Study 3) followed by the participant's row (3 digits) in the authors' data file. The authors' id is not used.",Row of data_<k>.csv
+session_status,"complete for everyone: only participants with response_type completed are kept.",response_type
+treatment,"hum_first (the game with a real person came first) or com_first (the game with the computer came first). The order was random.",order
+role,"dictator (Study 1, the allocator) or contributor (Studies 2 and 3).","Study Materials (Study <k>).pdf"
+game,"1: the first game played; 2: the second (same game, other partner).",order
+stage,"human: the game with a real person (or three real people in Study 3); computer: the game with a computer (or three computers).","Study Materials (Study <k>).pdf"
+response_order,"0: the first decision; 1: the second.",order
+question_id,"Source variable: hum (game with a person) or com (game with a computer).","hum, com"
+question,"The decision question on the screen, as in the authors' verbatim materials.","Study Materials (Study <k>).pdf"
+response_set,"0 to 10 MU (Study 1) or 0 to 20 MU (Studies 2 and 3).","Study Materials (Study <k>).pdf"
+response,"The amount transferred (Study 1) or contributed (Studies 2 and 3), in MU.","hum, com"
+age,"Age in years. Blank where Prolific reported none.",age
+gender,"female or male. Blank for Prefer not to say and where Prolific reported none (CONSENT REVOKED, DATA EXPIRED).",gender

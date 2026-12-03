@@ -1,0 +1,17 @@
+Field,Meaning in this study,Source
+participant_id,"Participant code: UG1_, UG2_ or UG3_ (Experiments 1–3) followed by the row number in the original data file.",Row number in the SPSS file
+participant_type,"Numbered dimensions. Experiment 1: type_1 is color, type_2 shape. Experiment 2: type_1 is ethnicity, type_2 politics. Experiment 3: type_1 is religion, type_2 politics; e.g. type_1=atheist; type_2=liberal. They preserve the authors' coded categories; Group is cross-checked with own-category codes, not overwritten by later self-reports. Missing categories remain blank.","own_color, own_shape (Exp. 1); Group and own_* category codes (Exp. 2-3)"
+session_status,complete or incomplete.,Finished
+duration,"Total survey duration, in seconds; original values retained without conversion.",Duration (in seconds)
+game,"1-4 for separate one-shot allocation matches, using recorded randomized display positions FL_12_DO_*. Preserve gaps when answers are missing. For the single observed Experiment 2 decision with no display position, use unknown, never 1. Blank outside allocation decisions; category-level questionnaires do not identify a realized match.",FL_12_DO_*_Decision and original experiment survey materials
+stage,"In order: comprehension; comprehension_retry if required; preferences (Experiment 1 only, two answers); decision (up to four matches). Later questionnaire stages: closeness (all experiments), expectations and group_closeness (Experiments 2-3). Questionnaire storage order is not a known presentation sequence.",Survey materials and source column labels
+response_order,"Position of the allocation decisions (from 0), in the recorded display order. Blank for comprehension, preference and questionnaire answers. UG2_423's single decision is 0 although its display position is unknown (game=unknown).",FL_12_DO_*
+partner_type,"The same numbered dimensions as participant_type, for the decision partner or the category a questionnaire asks about. Blank for questions without a specific category. These are category descriptions, not observed partner IDs; partner_id is omitted.","Decision and questionnaire column names, labels and survey blocks"
+question_id,"Column name in the original data, e.g. Q62 (comprehension), Contribution_BL_1 (decision), Closeness_BT (questionnaire).",SPSS variable names
+question,Wording the participant saw.,Survey prints; SPSS labels for closeness items
+response_set,"Options in the order shown, separated by |. Decisions: a slider from 0 to 50 cents.",Survey prints; recorded option order
+response,The participant's answer. Decisions: cents given to the partner (0–50; the amount given is doubled).,SPSS file
+age,Age.,age
+gender,Self-reported gender.,gender
+education,Education level.,Education
+country_of_residence,United States or Other.,Residency

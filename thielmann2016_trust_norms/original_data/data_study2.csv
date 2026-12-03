@@ -1,0 +1,118 @@
+id;order_games;consent;sex;age;language;status;education;studies;should_trust;want_trust;do_trust;dictator_game;time_welcome;time_consent;time_demo;time_tg_intro;time_tg_decision;time_dg
+188;2;2;male;18;native;school student;none;NA;3;3;2;1,5;58;49;29;79;77;63
+189;1;2;female;26;native;in employment;German Realschule;NA;1,5;3;2,5;2,5;20;33;63;90;97;72
+191;1;2;female;28;native;in employment;University;other;3;1,5;2;1,5;34;122;52;93;82;66
+192;2;2;male;19;native;university student;German Abitur;NA;0,5;0,5;0,5;1,5;1;15;20;43;15;49
+193;1;2;male;18;native;university student;German Abitur;NA;3;2;3;1;5;25;18;72;101;70
+194;1;2;male;61;native;unemployed;German Abitur;NA;1,5;2;2;1,5;7;6;34;69;53;21
+195;2;2;male;27;native;university student;German Abitur;other;1,5;1,5;1,5;1,5;39;21;28;29;13;38
+196;2;2;male;32;native;in employment;German Abitur;NA;3;3;1,5;0;21;32;20;106;42;77
+197;2;2;female;18;native;school student;German Realschule;NA;3;2;2,5;1,5;24;38;27;85;71;68
+199;1;2;female;36;native;in employment;German Abitur;mathematics;1,5;1,5;1,5;1;23;13;24;33;38;21
+200;1;2;male;57;very good;in employment;German Abitur;NA;1;1;1;1;10;5;23;23;35;9
+201;1;2;male;80;native;retiree;German Abitur;other;1,5;1,5;1,5;1,5;10;8;78;204;35;19
+202;1;2;female;71;native;retiree;University;other;1;1;1;1;15;23;46;92;72;29
+203;2;2;male;71;native;retiree;University;engineering;1,5;1,5;1,5;1,5;5;20;50;6;18;34
+204;2;2;male;84;native;retiree;University;law;0;1,5;1,5;1,5;53;16;54;90;38;78
+205;2;2;female;68;native;retiree;German Abitur;other;1;1;2;1;35;46;49;101;86;75
+206;2;2;male;74;native;retiree;University;natural sciences;1,5;1,5;1,5;1,5;65;52;39;76;57;45
+207;1;2;male;64;native;retiree;German Realschule;NA;2,5;2,5;2,5;2,5;49;65;71;72;77;37
+208;2;2;male;72;native;retiree;University;sociology/politics;1,5;2;2;1,5;7;25;66;64;66;42
+209;1;2;female;65;native;retiree;German Abitur;NA;1,5;1,5;1,5;1,5;251;8;27;68;29;10
+210;1;2;male;45;native;retiree;University;other;3;3;3;1,5;40;4;33;48;37;27
+211;2;2;male;37;native;in employment;German Abitur;NA;2,5;2;2;2,5;5;4;29;48;33;30
+212;2;2;female;56;native;in employment;German Realschule;NA;1;1;1;1;6;11;35;71;26;54
+213;1;2;male;48;native;in employment;German Abitur;NA;1,5;1;1;1;3;61;36;14;82;9
+214;1;2;male;31;native;unemployed;German Realschule;NA;3;2;1;0;24;11;21;32;44;22
+215;2;2;female;60;very good;unemployed;University;other;0;0;0;0;4;21;47;11;23;13
+216;1;2;female;84;native;retiree;German Abitur;NA;1,5;1;1,5;1,5;3;3;21;42;23;24
+217;2;2;female;46;native;in employment;German Abitur;NA;1,5;1;1;1;30;35;26;60;39;42
+219;2;2;male;26;native;in employment;German Realschule;NA;3;3;0,5;0,5;7;17;18;71;47;96
+220;2;2;male;55;good;in employment;German Realschule;NA;2;1;1;1;23;6;39;60;50;29
+221;1;2;male;46;native;in employment;German Abitur;NA;1,5;1;1;1;6;6;48;3;151;12
+222;2;2;female;65;very good;retiree;German Abitur;NA;3;1,5;1,5;1,5;22;61;46;108;218;38
+224;2;2;male;40;native;in employment;German Abitur;NA;2;1;2;1;8;4;27;45;54;77
+225;1;2;female;42;native;other;German Realschule;NA;2;1,5;2;1,5;2;6;30;56;35;28
+226;1;2;female;82;native;retiree;German Hauptschule;NA;2;1,5;1,5;1,5;26;24;37;41;48;20
+227;1;2;female;63;native;retiree;University;natural sciences;1,5;1,5;1,5;1,5;27;6;42;88;56;45
+228;2;2;female;49;very good;in employment;German Realschule;NA;2;1,5;1,5;1,5;5;19;41;57;66;39
+229;2;2;male;53;native;retiree;German Realschule;NA;1;1;1;1;3;4;28;72;85;89
+230;2;2;male;18;native;apprentice;German Realschule;NA;0,5;0,5;0;0;30;19;47;13;63;69
+231;2;2;female;39;native;NA;German Realschule;NA;0,5;1,5;1,5;1,5;21;17;23;16;31;36
+233;1;2;male;22;native;university student;German Abitur;NA;1;0,5;0,5;1,5;3;26;26;7;19;5
+235;1;2;female;24;native;in employment;German Abitur;NA;1;0;2;2;4;4;52;11;108;49
+236;2;2;male;37;native;in employment;German Realschule;NA;1,5;1,5;1,5;0;23;21;34;79;79;54
+237;2;2;male;26;native;in employment;German Realschule;NA;2;2;2;0;2;4;19;5;28;20
+238;2;2;male;86;native;retiree;University;natural sciences;2;2,5;2,5;1,5;70;54;66;259;133;78
+239;1;2;male;48;native;unemployed;German Realschule;NA;1,5;1;1,5;1,5;44;54;34;63;40;47
+240;2;2;male;82;native;retiree;German Abitur;NA;2;2;2;1,5;99;125;88;198;146;147
+241;1;2;female;22;native;university student;University;psychology;1,5;0;1;0;41;68;34;80;103;89
+242;1;2;female;45;native;housewife/-man;German Realschule;NA;1;1;1;1;7;9;59;104;59;11
+243;2;2;female;29;native;apprentice;German Realschule;NA;2;1,5;1,5;1,5;12;4;23;43;34;52
+245;2;2;female;47;native;in employment;German Realschule;NA;1,5;1,5;1,5;1,5;4;5;36;16;14;21
+246;1;2;female;45;native;in employment;German Realschule;NA;1;1;1;1;8;42;51;8;37;10
+247;1;2;male;51;good;in employment;German Realschule;NA;1,5;1,5;1,5;1,5;44;62;39;77;63;49
+250;1;2;female;61;very good;in employment;University;behavioral sciences;2;1,5;1,5;1,5;8;27;81;2;230;73
+252;1;2;male;28;native;Ph.D.student;University;natural sciences;3;3;3;2;40;7;26;54;14;59
+254;2;2;male;29;native;in employment;University;engineering;2;2;2;2;35;40;45;115;61;67
+255;2;2;female;20;native;university student;German Abitur;behavioral sciences;2;1,5;1,5;1;19;17;20;28;22;73
+256;1;2;female;80;native;retiree;German Realschule;other;1,5;1,5;1,5;1,5;6;32;89;56;47;27
+257;1;2;female;19;native;university student;German Abitur;NA;1,5;0,5;1;1;29;17;25;60;53;62
+258;1;2;male;32;native;Ph.D.student;University;other;3;3;3;3;3;4;38;60;36;28
+259;1;2;male;28;native;apprentice;University;law;2;1;1,5;1;14;7;19;50;34;29
+260;2;2;male;61;native;retiree;University;natural sciences;1;1;2;1,5;7;10;59;54;29;43
+261;2;2;male;63;native;retiree;German Realschule;NA;1,5;1;1;1,5;5;10;32;157;115;68
+262;2;2;female;55;native;housewife/-man;German Realschule;other;0,5;1;1;1;34;4;25;4;13;42
+263;2;2;male;59;native;in employment;University;engineering;1,5;1,5;1,5;1,5;6;23;39;66;44;44
+264;2;2;male;45;native;in employment;German Abitur;NA;3;1,5;1,5;1,5;4;20;26;58;36;56
+265;2;2;male;46;native;unemployed;German Realschule;NA;3;1,5;1,5;1,5;8;23;32;52;33;77
+266;2;2;male;24;native;university student;German Abitur;mathematics;2;2,5;2,5;1,5;118;12;23;106;66;73
+268;1;2;female;19;native;apprentice;German Realschule;NA;2,5;3;2;1;46;40;17;49;62;31
+269;2;2;female;18;native;school student;German Abitur;NA;3;1;1;0;45;100;31;111;123;213
+270;2;2;female;34;native;NA;German Abitur;NA;1,5;1,5;1,5;1,5;25;4;15;9;17;16
+271;2;2;female;23;native;university student;German Abitur;behavioral sciences;3;0,5;2;1;29;35;42;62;89;46
+272;2;2;male;18;native;apprentice;German Realschule;NA;1,5;1;0,5;3;41;109;41;15734;27;276
+273;2;2;male;38;native;in employment;German Abitur;mathematics;2;2;2;1,5;4;5;31;7;34;52
+274;2;2;female;40;native;unemployed;University;sociology/politics;1,5;0;1;1;2;5;22;7;18;22
+275;2;2;male;71;very good;retiree;German Abitur;NA;3;3;3;3;28;28;61;59;38;65
+276;2;2;female;18;native;school student;German Realschule;NA;1,5;2;2;1,5;30;32;42;77;111;62
+277;1;2;female;60;native;in employment;German Realschule;NA;1,5;1,5;1,5;1,5;8;45;43;48;40;38
+278;2;2;female;55;native;housewife/-man;German Realschule;NA;2;1;1;1;11;19;28;44;58;37
+280;2;2;female;48;very good;retiree;University;other;1;0;0;0;7;54;46;68;38;17
+281;2;2;female;25;native;university student;University;sociology/politics;2;2;1,5;1,5;8;10;25;54;70;32
+283;2;2;male;18;native;apprentice;German Realschule;NA;0;3;3;3;2;9;27;18;24;43
+284;2;2;female;46;very good;in employment;German Realschule;NA;1,5;1;1;1,5;21;10;116;52;45;83
+285;1;2;female;60;native;retiree;University;behavioral sciences;1,5;2;2;2;8;25;56;54;97;46
+286;2;2;female;33;native;in employment;German Abitur;NA;3;3;3;0;2;4;31;60;89;36
+287;1;2;female;26;native;in employment;University;economics/business;2;1;1;1;25;8;38;71;23;19
+288;1;2;male;19;very good;university student;German Abitur;mathematics;2;1;1,5;1,5;131;62;26;158;80;36
+289;2;2;female;44;native;unemployed;German Realschule;NA;2;2;2;1;4;22;31;59;64;55
+291;2;2;female;45;native;in employment;German Abitur;NA;1,5;1,5;1,5;1;111;27;25;43;34;49
+292;2;2;female;47;native;in employment;University;NA;3;2,5;2,5;1,5;2;25;34;55;114;56
+294;1;2;female;31;native;in employment;German Abitur;NA;1,5;0;1,5;1,5;31;56;34;66;69;48
+295;1;2;male;23;very good;in employment;German Abitur;engineering;1,5;2;0,5;1,5;3;39;63;12;73;97
+296;1;2;female;45;native;in employment;German Realschule;NA;2;2;2;2;14;4;92;5;103;7
+297;2;2;female;47;native;in employment;German Abitur;NA;3;2;2;1,5;21;29;22;43;42;42
+298;1;2;male;47;native;in employment;German Abitur;NA;3;3;3;3;62;41;33;41;25;10
+299;1;2;female;56;native;retiree;German Realschule;NA;3;3;3;3;47;53;36;69;57;67
+300;2;2;male;32;native;in employment;German Realschule;NA;3;1;1,5;1;50;13;13;43;56;24
+301;2;2;male;23;native;in employment;German Realschule;other;1,5;0,5;1;0,5;7;30;31;64;37;74
+302;1;2;male;56;native;in employment;University;economics/business;1;1;1;1;3;7;67;6;70;12
+303;2;2;male;18;native;school student;German Realschule;NA;1,5;1,5;1,5;1,5;16;29;26;72;55;55
+304;2;2;male;18;native;university student;German Abitur;NA;3;1;2;1,5;110;33;28;65;113;51
+305;2;2;male;64;native;retiree;German Realschule;engineering;2;0;0;0;38;37;66;110;100;152
+306;2;2;female;32;very good;in employment;German Abitur;mathematics;1;0,5;0,5;2;3;4;29;3;9;12
+307;2;2;female;70;good;NA;German Abitur;NA;2,5;2,5;2,5;1,5;4;7;39;96;95;46
+308;1;2;male;61;native;other;University;NA;0;0;3;3;2;7;32;9;19;8
+309;1;2;male;30;native;in employment;German Realschule;NA;2;2;3;3;4;26;25;94;50;6
+310;2;2;female;47;native;in employment;University;sociology/politics;0;0;0;0;14;5;58;55;25;59
+311;1;2;female;25;native;university student;German Abitur;sociology/politics;3;0;1,5;2;14;10;63;74;29;13
+312;2;2;female;32;native;in employment;German Realschule;NA;1,5;1,5;1,5;1,5;3;8;26;27;44;76
+313;2;2;male;35;native;in employment;University;sociology/politics;1,5;1,5;1,5;1,5;6;40;102;94;68;78
+315;1;2;male;68;native;in employment;University;NA;1,5;1;1;1,5;3;7;22;2;64;17
+317;2;2;male;19;native;apprentice;German Abitur;NA;3;3;3;1,5;3;4;16;51;12;49
+318;2;2;male;37;native;retiree;German Realschule;NA;0,5;0;0;0;2;4;39;59;54;55
+319;1;2;male;42;native;in employment;University;mathematics;2;1;1,5;1,5;5;18;32;95;110;71
+321;2;2;male;46;native;in employment;German Realschule;NA;1;1;1;1,5;37;5;28;40;21;42
+323;2;2;male;21;native;apprentice;University;NA;3;2;2,5;1;8;49;21;80;69;92
+324;2;2;male;57;native;in employment;German Realschule;NA;1,5;1,5;1,5;3;3;5;50;226;47;81

@@ -1,0 +1,14 @@
+Field,Meaning in this study,Source
+participant_id,"PR_ followed by the row (4 digits) of the person's kept attempt in the authors' data file. The Prolific id is not used.",Row of Data Clean.csv
+session_status,"complete for everyone: only Democrats who finished part 2 with all game answers are kept.",FinishedGame
+role,"allocator (SVO items); group member (intergroup game).",Survey 1.qsf / Survey 2.qsf
+game,"1: the SVO Slider Measure (part 1); 2: the intergroup game (part 2). Blank on the belief rows.",Survey 1.qsf / Survey 2.qsf
+stage,"svo, belief_other, belief_own, allocation.",Survey 1.qsf / Survey 2.qsf
+round,"SVO item 1-6 within each partner block; allocation 1 (other group's purple pool implemented) or 2 (not implemented).",
+response_order,"0-11: the SVO choices; 12-13: the two allocations. ORDER ASSUMED: block, item, belief and decision order were randomized and not recorded.",
+partner_type,"Democrat or Republican (the SVO partner); Republican (the other group in part 2).",SVO_DEM / SVO_REP
+question_id,"Source variable: SVO_DEM_1 ... SVO_REP_6, BELIEFS_OTHER, BELIEFS_OWN, DECISION_IMP, DECISION_NOTIMP.",Codebook.csv
+question,"The question on the screen, from the Qualtrics files with the HTML removed.",Survey 1.qsf / Survey 2.qsf
+response_set,"SVO: the nine allocations, each 'for you/for other' points. Sliders: 0 to 100 tokens per pool, sum 100.",Survey 1.qsf / Survey 2.qsf
+response,"SVO: the chosen allocation (e.g. 85/68). Sliders: account_1 (green pool), account_2 (orange pool), account_3 (purple pool) tokens, e.g. account_1=50; account_2=10; account_3=40.","SVO_*_1, BELIEFS_*, DECISION_*"
+political_party,"Democrat for everyone (AFFILIATION = 1).",AFFILIATION

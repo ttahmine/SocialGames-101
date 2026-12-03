@@ -1,0 +1,160 @@
+{
+  "labels": {
+    "Progress": "Progress",
+    "Duration (in seconds)": "Duration (in seconds)",
+    "Finished": "Finished",
+    "Q27": "General information\n\n \n\nThe purpose of this study is to explore resource allocation patterns in interpersonal interactions. Specifically, we will ask you to allocate certain payoffs between yourself and another person. After the resource allocation task, we will ask you to complete questionnaires that assess your thoughts and attitudes about the game and your counterpart. We will also ask you to provide demographic information. Overall, this survey will take approximately 8 minutes. For your participation in this study, you will receive a Prolific payment of £0.80. You will also receive a bonus payment based on your decision and the decision of one other participant who also participates in the study. \n\n\n\nYou must be at least 18 years old to participate in this study. There are no obvious risks to participating. The risks to participating are no greater than those encountered in everyday life. You will never be pressed for an answer, and your answers will never be judged. \n\n\n\nYour participation in this stud",
+    "Q62": "The question below aims to check whether you have understood the instructions.\n\n\n \nHow much will you earn if both of you choose to:\n\n \n(a) give away all of your 50 cents; \n\n(b) keep all of your 50 cents?\n\n \n\n \n\nPlease select the option that gives the correct answer both for (a) AND (b).",
+    "Q65": "The question below aims to check whether you have understood the instructions.\n\n\n \nHow much will you earn if both of you choose to:\n\n \n(a) give away all of your 50 cents; \n\n(b) keep all of your 50 cents?\n\n \n\n \n\nPlease select the option that gives the correct answer both for (a) AND (b).",
+    "Contribution_AL_1": "The allocation below is between you and your interaction partner \n\nwho is atheist and liberal. \n\n \n\nHow many cents do you wish to give the atheist and liberal interaction partner? - 1",
+    "Contribution_AC_1": "The allocation below is between you and your interaction partner \n\nwho is atheist and conservative. \n\n \n\nHow many cents do you wish to give to the atheist and conservative interaction partner? - 1",
+    "Contribution_CL_1": "The allocation below is between you and your interaction partner \n\nwho is Christian and liberal. \n\n \n\nHow many cents do you wish to give the Christian and liberal interaction partner? - 1",
+    "Contribution_CC_1": "The allocation below is between you and your interaction partner \n\nwho is Christian and conservative. \n\n \n\nHow many cents do you wish to give the Christian and conservative interaction partner? - 1",
+    "FL_12_DO_NL_Decision": "FL_12 - Block Randomizer - Display Order NL_Decision",
+    "FL_12_DO_NC_Decision": "FL_12 - Block Randomizer - Display Order NC_Decision",
+    "FL_12_DO_CL_Decision": "FL_12 - Block Randomizer - Display Order CL_Decision",
+    "FL_12_DO_CC_Decision": "FL_12 - Block Randomizer - Display Order CC_Decision",
+    "Belief_AL_1": "..............................................................................................\n\n \n\nHow many of his or her 50 cents do you think the atheist and liberal interaction partner has sent to you? - 1",
+    "Belief_AC_1": "..............................................................................................\n\n \n\nHow many of his or her 50 cents do you think the atheist and conservative interaction partner has sent to you? - 1",
+    "Belief_CL_1": ".............................................................................................\n\n \n\nHow many of his or her 50 cents do you think the Christian and liberal interaction partner has sent to you? - 1",
+    "Belief_CC_1": "..............................................................................................\n\n \n\nHow many of his or her 50 cents do you think the Christian and conservative interaction partner has sent to you? - 1",
+    "Closeness_AL": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is atheist and liberal:",
+    "Closeness_AC": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is atheist and conservative:",
+    "Closeness_CL": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is Christian and liberal:",
+    "Closeness_CC": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is Christian and conservative:",
+    "political_closeness": "Please select one of the seven pictures below that best describes the relationship between conservatives and liberals.",
+    "religious_closness": "Please select one of the seven pictures below that best describes the relationship between Christian and atheist people.",
+    "age": "How old are you?",
+    "gender": "What is your gender?",
+    "Education": "What is the highest educational level you have reached?",
+    "Residency": "What is your current country of residence?",
+    "Ethicity": "What is your religious affiliation?",
+    "politics": "What is your political view?",
+    "Group": null,
+    "own_political": null,
+    "own_religion": null,
+    "ingroup": null,
+    "outgroup": null,
+    "crossed_pol": null,
+    "crossed_rel": null
+  },
+  "value_labels": {
+    "Finished": {
+      "0": "False",
+      "1": "True"
+    },
+    "Q27": {
+      "1": "Yes, I am 18 or older and would like to take part in this study",
+      "2": "No, I would not like to participate"
+    },
+    "Q62": {
+      "1": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "2": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents.",
+      "4": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "5": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents."
+    },
+    "Q65": {
+      "1": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "2": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents.",
+      "4": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "5": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents."
+    },
+    "Closeness_AL": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_AC": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_CL": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_CC": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "political_closeness": {
+      "1": "IM_cUw7b1v1Py7eAqp",
+      "2": "IM_ac3dOo06dT5AA3r",
+      "3": "IM_3CcgidkAP1wDEsB",
+      "4": "IM_1IdXYVKwtDItwGh",
+      "5": "IM_3QM80TiURzLT9fn",
+      "6": "IM_6ncYYp2gspGKhM1",
+      "7": "IM_dpv8bLncGu85zKJ",
+      "8": "IM_cG5GqoaSZI7hqg5"
+    },
+    "religious_closness": {
+      "1": "IM_b8y5OyYPCm8GLMF",
+      "2": "IM_07XQd115ltcUbnn",
+      "3": "IM_0BZhh150XjSLSsd",
+      "4": "IM_7TKcqWDqz8lGR1z",
+      "5": "IM_4HZx3u3xWZtGKCF",
+      "6": "IM_e5UN5CckXBYSMct",
+      "7": "IM_8xqI3y7nfH4jAk5",
+      "8": "IM_3Ozdj6OJ2olwYE5"
+    },
+    "gender": {
+      "1": "Female",
+      "2": "Male",
+      "3": "Other"
+    },
+    "Education": {
+      "1": "Less than undergraduate degree",
+      "2": "Undergraduate degree",
+      "3": "Master's degree",
+      "4": "Doctorate",
+      "5": "Other"
+    },
+    "Residency": {
+      "1": "US",
+      "2": "Other"
+    },
+    "Ethicity": {
+      "1": "US",
+      "2": "Other",
+      "3": "Click to write Choice 3"
+    },
+    "politics": {
+      "1": "US",
+      "2": "Other",
+      "3": "Click to write Choice 3"
+    },
+    "Group": {
+      "1": "Chrsitian liberal",
+      "2": "Christian conservative",
+      "3": "Atheist liberal",
+      "4": "Atheist conservative"
+    },
+    "own_political": {
+      "1": "Liberal",
+      "2": "Conservative"
+    },
+    "own_religion": {
+      "1": "Christian",
+      "2": "Atheist"
+    }
+  },
+  "source_sha256": "a27d10b41b2967d1d999387ff8215acf6db8525c99600128bdc147f0d23364d9"
+}

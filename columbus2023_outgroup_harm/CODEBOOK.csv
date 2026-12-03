@@ -1,0 +1,11 @@
+Field,Meaning in this study,Source
+participant_id,"OH_ followed by the participant's row (3 digits) in the authors' data file. The Prolific id is not used.",Row of Data Study 2 Clean.csv
+session_status,"complete for everyone: only people who finished part 2 and passed the authors' attention, time and response checks are kept.","FinishedGame, failed_*"
+role,"group member.",materials_study_2_part_2.qsf
+game,"1: the intergroup game (IPD-MD).",materials_study_2_part_2.qsf
+stage,"allocation: the split of 100 tokens.",materials_study_2_part_2.qsf
+response_order,"0: the only decision.",
+question_id,"Source variable: DECISION.",materials_study_2_part_2.qsf
+question,"The decision screen, from the Qualtrics file with the HTML removed.",materials_study_2_part_2.qsf
+response_set,"0 to 100 tokens per pool, sum 100.",materials_study_2_part_2.qsf
+response,"account_1 (green pool: self), account_2 (orange pool: self and own group), account_3 (purple pool: self and own group, at the cost of the other group), in tokens.",DECISION_1..3

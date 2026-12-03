@@ -1,0 +1,381 @@
+Fragebogen
+1   Anfang
+Herzlich Willkommen zu dieser wissenschaftlichen Studie des Max- Planck-Instituts zur Erforschung von Gemeinschaftsgütern in Bon n in Kooperation
+mit der Universität Siegen und der Universität Göttingen.
+Bitte lesen Sie die Fragen sorgfältig durch und beantworten Sie diese ehrlich und so genau wie möglich.
+Die Anonymität aller Angaben wird gewährleistet und die Daten werden lediglich zu wissenschaftlichen Zwecken verwendet.
+Für Ihre Teilnahme erhalten Sie einen Basisbetrag von 1 US-Dollar*. Zusätzlich erhalten Sie einen variablen Betrag, der Ihnen als Bonus ausgezahlt
+wird. Die Höhe dieses Betrags hängt von Ihren Entscheidungen und den Entscheidungen anderer Teilnehmer während der Umfrage ab.
+Nach Abschluss der Studie wird Ihnen ein anderer Teilnehmer zufällig zugelost und die Höhe Ihres Bonusbetrags wird berechnet.
+Das Bearbeiten der Studie wird ca. 15 Minuten dauern. Der Basis- und Bonusbetrag kann Ihnen nur ausgezahlt werden, wenn Sie die Studie komplett
+und gründlich bearbeitet haben.
+Für unsere Studie und die wissenschaftlichen Erkenntnisse, die wir daraus gewinnen wollen, ist es sehr wichtig, dass Sie die Fr agen entsprechend
+Ihrer persönlichen Einstellungen und Überzeugungen beantworten. Dementsprechend sind während des Experiments keinerlei Hilfsmittel erlaubt. Bitte
+bearbeiten Sie die Studie alleine!
+Bitte klicken Sie auf "Weiter", um den ersten Teil der Studie zu starten.
+Vielen Dank im Voraus für Ihre Teilnahme!
+*Der ungefähre aktuelle Wechselkurs beträgt: 1 US-Dollar = 0,90 Euro
+2   Teilnehmerinformation
+Hiermit versichere ich, dass ich freiwillig an dieser Studie teilnehme.
+Ich bin mir bewusst, dass ich die Studie jederzeit ohne Nennung von Gründen beenden kann, indem ich mein Browserfenster schließe.
+Nach Beendigung der Studie bin ich dazu berechtigt, über Hintergrund, Ziele und Ergebnisse informiert zu werden. Ich bin mir bewusst, dass ich diese
+Rechte geltend machen kann, indem ich die relevanten Informationen erfrage. Die entsprechende Kontaktadresse wird am Ende der Studie
+angegeben.
+Meine Anonymität ist zu jedem Zeitpunkt gesichert. Die Daten werden ausschließlich für Forschungszwecke genutzt und nur für die
+Auswertung gespeichert. Es sind keine Rückschlüsse auf einzelne Teilnehmer ziehbar.
+Möchten Sie an dieser Studie nicht teilnehmen, schließen Sie bitte jetzt ihr Browserfenster. Damit verlieren Sie jedoch jeglichen
+Anspruch darauf, eine Bezahlung zu erhalten.
+Hiermit bestätige ich, dass ich obig stehenden Text gelesen und verstanden habe. 
+3   Demographisches
+Bitte machen Sie einige Angaben zu Ihrer Person
+Geschlecht
+männlich
+weiblich
+Alter
+Familienstand
+verheiratet
+dauerhaft zusammenlebend
+geschieden
+getrennt lebend
+verwitwet
+single
+Höchster Bildungsabschluss
+Beruf
+Wie viel Geld steht Ihnen monatlich vor allen Ausgaben zur Verfügung?
+Bitte beachten Sie wieder den ungefähren aktuellen Wechselkurs von 1 Euro = 1,10 US-Dollar
+<250 US-Dollar
+251-500 US-Dollar
+501-1000 US-Dollar
+1001-1500 US-Dollar
+1501-2000 US-Dollar
+2001-3000 US-Dollar
+>3001 US-Dollar
+In welcher Stadt leben Sie?
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+1 von 9 04.10.2016 16:53
+
+Leben Sie in einer Stadt mit mehr als 100.000 Einwohnern?
+ja
+nein
+In welchem Land haben Sie die meiste Zeit Ihres Lebens verbracht?
+Nationalität
+Australien
+Chile
+England
+Österreich
+Russland
+Venezuela
+3.1.1   Ende Quote
+Leider erfüllen Sie nicht alle notwendigen Voraussetzungen für eine Teilnahme an dieser Studie und können daher leider nicht fortfahren.
+4.1   Ende Demographisches
+Leider erfüllen Sie nicht alle notwendigen Voraussetzungen für eine Teilnahme an dieser Studie und können daher leider nicht fortfahren.
+5   Instruktionen
+Im folgenden Teil der Studie präsentieren wir Ihnen einige Situationen. Bitte bearbeiten Sie die Aufgaben sorgfältig und nehmen Sie sich genügend
+Zeit, um die Fragen zu beantworten.
+Sie spielen das folgende Spiel mit anderen Personen zusammen. Für Ihre Entscheidung erhalten Sie einige Informationen über Ihre jeweilige
+Interaktions-Person und diese Person erhält dieselben Informationen über Sie.
+Bitte lesen Sie sich die folgende Spielbeschreibung aufmerksam durch. Es werden im Anschluss Verständnisfragen gestellt, die Sie korrekt
+beantworten müssen, um an der Umfrage teilnehmen zu können.
+Spielbeschreibung:
+Sie handeln als Person A, während die andere Person als Person B handelt. Sie und Person B müssen eine gleich strukturierte Entscheidung treffen.
+Für jede Entscheidung erhalten Person A und Person B ein anfängliches Kapital von einem US-Dollar. Sie haben die Möglichkeit, einen beliebigen
+Betrag Ihres Kapitals an Person B zu transferieren. Sie können nur in 10-Cent-Schritten transferieren – Sie können also nur aus den folgenden
+Beträgen wählen [0, 10, 20, 30, 40, 50, 60, 70, 80, 90 und 100 Cent].
+Der Betrag, den Sie an Person B transferiert haben, wird verdoppelt. Das bedeutet, dass Person B doppelt so viel erhält, wie Sie an Person B
+transferiert haben. Die andere Person, Person B, hat genau die gleichen Alternativen, die Sie bekommen haben. Sie kann also einen beliebigen Betrag
+an Sie transferieren. Der Betrag, den Person B an Sie transferiert, wird ebenfalls verdoppelt. Das bedeutet, das Sie doppelt so viel erhalten, wie
+Person B an Sie transferiert hat.
+Von den 7 Entscheidungen, die Sie während des Spiels treffen müssen, wird am Ende eine Ihrer Entscheidungen und eine dazu passende Person
+zufällig ausgewählt. Die Höhe Ihres Bonusbetrags wird bedingt durch Ihre Entscheidung bei der zufällig ausgewählten Frage und die Entscheidung der
+zufällig ausgewählten Person.
+Ihr Bonusbetrag berechnet sich also wie folgt:
+Anfängliches Kapital
+- Betrag, den Sie an Person B transferieren
++ das Doppelte des Betrags, den Person B an Sie transferiert
+= Ihr persönlicher Bonusbetrag
+6   Verständnisfragen
+Im Folgenden werden wir Ihnen vier Verständnisfragen stellen, um sicherzustellen, dass Sie die Spielregeln verstanden haben. Sie haben für jede
+Frage drei Versuche, die Frage richtig zu beantworten.
+Gelingt es Ihnen nicht, alle Fragen mit je drei Versuchen richtig zu beantworten, können Sie an der Studie leider nicht teilnehmen.
+7   V1
+1) Wie hoch ist Ihr Bonusbetrag, wenn Sie 1 US-Dollar an Person B transferieren und Person B auch 1 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+8   V1.1
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+2 von 9 04.10.2016 16:53
+
+1) Wie hoch ist Ihr Bonusbetrag, wenn Sie 1 US-Dollar an Person B transferieren und Person B auch 1 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+9   V1.2
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+1) Wie hoch ist Ihr Bonusbetrag, wenn Sie 1 US-Dollar an Person B transferieren und Person B auch 1 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+10   Ende V1
+Sie haben zu viele falsche Antworten gegeben. Daher können Sie leider an der Umfrage nicht mehr teilnehmen.
+11   V2
+2) Wie hoch ist Ihr Bonusbetrag, wenn Sie 0 US-Dollar an Person B transferieren und Person B 1 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+12   V2.1
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+2) Wie hoch ist Ihr Bonusbetrag, wenn Sie 0 US-Dollar an Person B transferieren und Person B 1 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+13   V2.2
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+2) Wie hoch ist Ihr Bonusbetrag, wenn Sie 0 US-Dollar an Person B transferieren und Person B 1 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+14   Ende V2
+Sie haben zu viele falsche Antworten gegeben. Daher können Sie leider an der Umfrage nicht mehr teilnehmen.
+15   V3
+3) Wie hoch ist Ihr Bonusbetrag, wenn Sie 1 US-Dollar an Person B transferieren und Person B 0 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+16   V3.1
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+3 von 9 04.10.2016 16:53
+
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+3) Wie hoch ist Ihr Bonusbetrag, wenn Sie 1 US-Dollar an Person B transferieren und Person B 0 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+17   V3.2
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+3) Wie hoch ist Ihr Bonusbetrag, wenn Sie 1 US-Dollar an Person B transferieren und Person B 0 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+18   Ende V3
+Sie haben zu viele falsche Antworten gegeben. Daher können Sie leider an der Umfrage nicht mehr teilnehmen.
+19   V4
+4) Wie hoch ist Ihr Bonusbetrag, wenn Sie 0 US-Dollar an Person B transferieren und Person B auch 0 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+20   V4.1
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+4) Wie hoch ist Ihr Bonusbetrag, wenn Sie 0 US-Dollar an Person B transferieren und Person B auch 0 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+21   V4.2
+Ihre Antwort war nicht korrekt. Überdenken Sie Ihre Antwort erneut.
+4) Wie hoch ist Ihr Bonusbetrag, wenn Sie 0 US-Dollar an Person B transferieren und Person B auch 0 US-Dollar an Sie transferiert?
+0 US-Dollar
+1 US-Dollar
+2 US-Dollar
+3 US-Dollar
+22   Ende V4
+Sie haben zu viele falsche Antworten gegeben. Daher können Sie leider an der Umfrage nicht mehr teilnehmen.
+23   Prisoner's Dilemma
+Auf den folgenden Seiten werden Sie das zuvor beschriebene Spiel mit anderen Personen spielen. Jede Person wird zufällig ausgewählt. Des Weiteren
+werden Sie gebeten, das Verhalten dieser Person einzuschätzen.
+24   Zufällig a
+Sie spielen das Spiel mit einer zufällig ausgewählten Person aus einem anderen Land.
+a) Welchen Betrag wollen Sie an diese zufällig ausgewählte Person transferieren?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+4 von 9 04.10.2016 16:53
+
+25   Zufällig b
+b) Was glauben Sie, welchen Betrag diese zufällig ausgewählte Person an Sie transferiert?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.1   Österreich
+Sie spielen das Spiel mit einer zufällig ausgewählten Person aus Österreich.
+a) Welchen Betrag wollen Sie an diese Person aus Österreich transferieren?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.1.1   Filler1-Fragen
+b) Was glauben Sie, welchen Betrag diese Person aus Österreich an Sie transferiert?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.2   Venezuela
+Sie spielen das Spiel mit einer zufällig ausgewählten Person aus Venezuela.
+a) Welchen Betrag wollen Sie an diese Person aus Venezuela transferieren?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.2.1   Filler1-Fragen
+b) Was glauben Sie, welchen Betrag diese Person aus Venezuela an Sie transferiert?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.3   Chile
+Sie spielen das Spiel mit einer zufällig ausgewählten Person aus Chile.
+a) Welchen Betrag wollen Sie an diese Person aus Chile transferieren?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.3.1   Filler1-Fragen
+b) Was glauben Sie, welchen Betrag diese Person aus Chile an Sie transferiert?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.4   Australien
+Sie spielen das Spiel mit einer zufällig ausgewählten Person aus Australien.
+a) Welchen Betrag wollen Sie an diese Person aus Australien transferieren?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.4.1   Filler1-Fragen
+b) Was glauben Sie, welchen Betrag diese Person aus Australien an Sie transferiert?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.5   England
+Sie spielen das Spiel mit einer zufällig ausgewählten Person aus England.
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+5 von 9 04.10.2016 16:53
+
+a) Welchen Betrag wollen Sie an diese Person aus England transferieren?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.5.1   Filler1-Fragen
+b) Was glauben Sie, welchen Betrag diese Person aus England an Sie transferiert?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.6   Russland
+Sie spielen das Spiel mit einer zufällig ausgewählten Person aus Russland.
+a) Welchen Betrag wollen Sie an diese Person aus Russland transferieren?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25.1.6.1   Filler1-Fragen
+b) Was glauben Sie, welchen Betrag diese Person aus Russland an Sie transferiert?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+26   Lieblingspartner
+Wenn Sie noch einmal an die gerade durchgeführten Spiele denken - mit wem würden Sie am liebsten interagieren?
+Mit einer zufällig ausgewählten Person aus Österreich
+Mit einer zufällig ausgewählten Person aus Venezuela
+Mit einer zufällig ausgewählten Person aus Chile
+Mit einer zufällig ausgewählten Person aus Australien
+Mit einer zufällig ausgewählten Person aus England
+Mit einer zufällig ausgewählten Person aus Russland
+27   Einschätzen
+Nun bitten wir Sie abschließend einzuschätzen, zu welchem Grad bestimmte Eigenschaften auf verschiedene Personen zutreffen.
+28.1   Österreich
+Wie schätzen Sie eine durchschnittliche Person aus Österreich in Bezug auf die folgenden Eigenschaften ein?
+vertrauenswürdig nicht vertrauenswürdig
+unfreundlich freundlich
+sportlich unsportlich
+introvertiert extravertiert
+großzügig geizig
+unattraktiv attraktiv
+temperamentvoll temperamentlos
+unsympathisch sympathisch
+wohlhabend nicht wohlhabend
+28.2   Venezuela
+Wie schätzen Sie eine durchschnittliche Person aus Venezuela in Bezug auf die folgenden Eigenschaften ein?
+vertrauenswürdig nicht vertrauenswürdig
+unfreundlich freundlich
+sportlich unsportlich
+introvertiert extravertiert
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+6 von 9 04.10.2016 16:53
+
+großzügig geizig
+unattraktiv attraktiv
+temperamentvoll temperamentlos
+unsympathisch sympathisch
+wohlhabend nicht wohlhabend
+28.3   Chile
+Wie schätzen Sie eine durchschnittliche Person aus Chile in Bezug auf die folgenden Eigenschaften ein?
+vertrauenswürdig nicht vertrauenswürdig
+unfreundlich freundlich
+sportlich unsportlich
+introvertiert extravertiert
+großzügig geizig
+unattraktiv attraktiv
+temperamentvoll temperamentlos
+unsympathisch sympathisch
+wohlhabend nicht wohlhabend
+28.4   Australien
+Wie schätzen Sie eine durchschnittliche Person aus Australien in Bezug auf die folgenden Eigenschaften ein?
+vertrauenswürdig nicht vertrauenswürdig
+unfreundlich freundlich
+sportlich unsportlich
+introvertiert extravertiert
+großzügig geizig
+unattraktiv attraktiv
+temperamentvoll temperamentlos
+unsympathisch sympathisch
+wohlhabend nicht wohlhabend
+28.5   England
+Wie schätzen Sie eine durchschnittliche Person aus England in Bezug auf die folgenden Eigenschaften ein?
+vertrauenswürdig nicht vertrauenswürdig
+unfreundlich freundlich
+sportlich unsportlich
+introvertiert extravertiert
+großzügig geizig
+unattraktiv attraktiv
+temperamentvoll temperamentlos
+unsympathisch sympathisch
+wohlhabend nicht wohlhabend
+28.6   Russland
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+7 von 9 04.10.2016 16:53
+
+Wie schätzen Sie eine durchschnittliche Person aus Russland in Bezug auf die folgenden Eigenschaften ein?
+vertrauenswürdig nicht vertrauenswürdig
+unfreundlich freundlich
+sportlich unsportlich
+introvertiert extravertiert
+großzügig geizig
+unattraktiv attraktiv
+temperamentvoll temperamentlos
+unsympathisch sympathisch
+wohlhabend nicht wohlhabend
+29   Signalling
+Stellen Sie sich nun vor, Sie würden das vorangegangene Spiel nochmals spielen und hätten für jeden Interaktionspartner die Wahl,
+diesem eine Information über Ihre eigene Nationalität zu geben, bevor dieser seine Entscheidung trifft. Bitte geben Sie für die
+jeweiligen Interaktionspartner an, ob Sie diesen diese Information zukommen lassen wollen würden. Falls Sie sich für nein
+entscheiden, würde der jeweilige Interaktionspartner lediglich erfahren, dass Sie aus einem anderen Land kommen.
+Würden Sie den jeweiligen Interaktionspartnern eine Information bezüglich Ihrer Nationalität zukommen lassen?
+Ja Nein
+Einer zufällig ausgewählten Person aus
+Österreich
+Einer zufällig ausgewählten Person aus
+Venezuela
+Einer zufällig ausgewählten Person aus
+Chile
+Einer zufällig ausgewählten Person aus
+Australien
+Einer zufällig ausgewählten Person aus
+England
+Einer zufällig ausgewählten Person aus
+Russland
+30   Anmerkungen
+Zum Abschluss haben Sie hier die Möglichkeit, Ihren Gedanken zu unserer Studie Ausdruck zu verleihen oder sonstige Anmerkungen zu machen.
+Außerdem würde uns interessieren, ob Sie eine Idee haben was der Zweck dieser Studie war.
+Klicken Sie auf den “Weiter” Button, um auf die nächste Seite zu gelangen.
+31   Ende
+Sie haben alle Fragen der Studie beantwortet.
+Der Basisbetrag von 1 US-Dollar wird Ihrem Konto gutgeschrieben. Ihr Bonusbetrag folgt in den nächsten Wochen.
+Bei Fragen zur Umfrage wenden Sie sich bitte an:
+Angela Dorrough
+Universität Siegen
+Adolf-Reichwein-Str. 2
+57068 Siegen
+Vielen Dank für Ihre Teilnahme!
+Bitte klicken Sie auf "weiter" um die Studie zu beenden!
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+8 von 9 04.10.2016 16:53
+
+32   Endseite
+33   Endseite
+Sie haben alle Fragen der Studie beantwortet.
+Der Basisbetrag von 1 US-Dollar wird Ihrem Konto gutgeschrieben. Ihr Bonusbetrag folgt in den nächsten Wochen.
+Bei Fragen zur Umfrage wenden Sie sich bitte an:
+Angela Dorrough
+Universität Siegen
+Adolf-Reichwein-Str. 2
+57068 Siegen
+Vielen Dank für Ihre Teilnahme!
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=524691&__menu...
+9 von 9 04.10.2016 16:53

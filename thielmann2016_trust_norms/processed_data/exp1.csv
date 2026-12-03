@@ -1,0 +1,325 @@
+participant_id,session_status,role,game,stage,response_order,question_id,question,response_set,response,age,gender,education
+TN1_001,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,25,26,female,University
+TN1_001,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,26,female,University
+TN1_001,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,26,female,University
+TN1_002,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,26,male,University
+TN1_002,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,26,male,University
+TN1_002,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,26,male,University
+TN1_003,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,21,female,German Abitur
+TN1_003,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,21,female,German Abitur
+TN1_003,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,21,female,German Abitur
+TN1_004,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,25,29,female,University
+TN1_004,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,29,female,University
+TN1_004,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,29,female,University
+TN1_005,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,0,26,male,German Abitur
+TN1_005,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,25,26,male,German Abitur
+TN1_005,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,25,26,male,German Abitur
+TN1_006,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,25,26,female,German Abitur
+TN1_006,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,26,female,German Abitur
+TN1_006,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,26,female,German Abitur
+TN1_007,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,30,male,German Realschule
+TN1_007,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,30,male,German Realschule
+TN1_007,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,30,male,German Realschule
+TN1_008,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,22,female,German Abitur
+TN1_008,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,0,22,female,German Abitur
+TN1_008,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,25,22,female,German Abitur
+TN1_009,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,5,21,female,German Abitur
+TN1_009,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,0,21,female,German Abitur
+TN1_009,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,0,21,female,German Abitur
+TN1_010,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,20,female,German Abitur
+TN1_010,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,20,female,German Abitur
+TN1_010,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,20,female,German Abitur
+TN1_011,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,22,male,German Abitur
+TN1_011,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,22,male,German Abitur
+TN1_011,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,0,22,male,German Abitur
+TN1_012,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,24,female,University
+TN1_012,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,24,female,University
+TN1_012,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,24,female,University
+TN1_013,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,21,male,German Abitur
+TN1_013,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,21,male,German Abitur
+TN1_013,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,21,male,German Abitur
+TN1_014,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,21,female,German Abitur
+TN1_014,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,21,female,German Abitur
+TN1_014,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,21,female,German Abitur
+TN1_015,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,25,female,University
+TN1_015,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,25,female,University
+TN1_015,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,25,female,University
+TN1_016,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,34,male,University
+TN1_016,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,34,male,University
+TN1_016,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,34,male,University
+TN1_017,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,48,male,German Abitur
+TN1_017,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,48,male,German Abitur
+TN1_017,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,48,male,German Abitur
+TN1_018,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,20,female,German Abitur
+TN1_018,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,20,female,German Abitur
+TN1_018,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,20,female,German Abitur
+TN1_019,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,35,male,University
+TN1_019,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,35,male,University
+TN1_019,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,35,male,University
+TN1_020,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,36,male,University
+TN1_020,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,36,male,University
+TN1_020,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,36,male,University
+TN1_021,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,67,male,German Realschule
+TN1_021,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,67,male,German Realschule
+TN1_021,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,67,male,German Realschule
+TN1_022,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,0,43,male,University
+TN1_022,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,43,male,University
+TN1_022,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,5,43,male,University
+TN1_023,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,49,female,University
+TN1_023,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,49,female,University
+TN1_023,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,49,female,University
+TN1_024,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,37,female,University
+TN1_024,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,37,female,University
+TN1_024,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,37,female,University
+TN1_025,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,26,male,University
+TN1_025,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,26,male,University
+TN1_025,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,0,26,male,University
+TN1_026,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,20,male,German Abitur
+TN1_026,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,20,male,German Abitur
+TN1_026,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,20,male,German Abitur
+TN1_027,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,27,female,University
+TN1_027,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,27,female,University
+TN1_027,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,5,27,female,University
+TN1_028,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,33,female,University
+TN1_028,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,33,female,University
+TN1_028,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,33,female,University
+TN1_029,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,30,female,University
+TN1_029,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,30,female,University
+TN1_029,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,30,female,University
+TN1_030,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,21,male,German Abitur
+TN1_030,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,21,male,German Abitur
+TN1_030,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,21,male,German Abitur
+TN1_031,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,28,female,German Abitur
+TN1_031,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,28,female,German Abitur
+TN1_031,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,28,female,German Abitur
+TN1_032,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,31,female,University
+TN1_032,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,31,female,University
+TN1_032,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,0,31,female,University
+TN1_033,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,23,female,University
+TN1_033,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,23,female,University
+TN1_033,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,23,female,University
+TN1_034,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,23,male,German Abitur
+TN1_034,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,23,male,German Abitur
+TN1_034,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,23,male,German Abitur
+TN1_035,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,24,male,University
+TN1_035,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,24,male,University
+TN1_035,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,24,male,University
+TN1_036,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,20,male,German Abitur
+TN1_036,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,20,male,German Abitur
+TN1_036,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,20,male,German Abitur
+TN1_037,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,29,female,University
+TN1_037,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,29,female,University
+TN1_037,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,29,female,University
+TN1_038,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,24,female,German Abitur
+TN1_038,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,24,female,German Abitur
+TN1_038,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,24,female,German Abitur
+TN1_039,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,23,male,University
+TN1_039,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,23,male,University
+TN1_039,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,23,male,University
+TN1_040,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,35,female,University
+TN1_040,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,35,female,University
+TN1_040,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,35,female,University
+TN1_041,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,24,female,University
+TN1_041,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,24,female,University
+TN1_041,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,24,female,University
+TN1_042,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,24,male,University
+TN1_042,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,24,male,University
+TN1_042,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,24,male,University
+TN1_043,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,28,male,German Abitur
+TN1_043,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,28,male,German Abitur
+TN1_043,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,28,male,German Abitur
+TN1_044,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,21,male,German Abitur
+TN1_044,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,21,male,German Abitur
+TN1_044,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,25,21,male,German Abitur
+TN1_045,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,25,female,University
+TN1_045,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,0,25,female,University
+TN1_045,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,25,female,University
+TN1_046,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,39,female,German Realschule
+TN1_046,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,39,female,German Realschule
+TN1_046,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,39,female,German Realschule
+TN1_047,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,22,female,German Abitur
+TN1_047,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,22,female,German Abitur
+TN1_047,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,22,female,German Abitur
+TN1_048,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,25,male,German Abitur
+TN1_048,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,25,male,German Abitur
+TN1_048,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,25,male,German Abitur
+TN1_049,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,23,female,German Abitur
+TN1_049,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,23,female,German Abitur
+TN1_049,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,23,female,German Abitur
+TN1_050,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,33,female,German Realschule
+TN1_050,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,33,female,German Realschule
+TN1_050,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,33,female,German Realschule
+TN1_051,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,41,female,German Realschule
+TN1_051,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,41,female,German Realschule
+TN1_051,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,41,female,German Realschule
+TN1_052,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,23,female,University
+TN1_052,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,23,female,University
+TN1_052,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,25,23,female,University
+TN1_053,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,23,female,German Abitur
+TN1_053,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,23,female,German Abitur
+TN1_053,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,23,female,German Abitur
+TN1_054,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,26,female,University
+TN1_054,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,26,female,University
+TN1_054,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,5,26,female,University
+TN1_055,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,22,female,German Abitur
+TN1_055,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,22,female,German Abitur
+TN1_055,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,22,female,German Abitur
+TN1_056,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,21,female,German Abitur
+TN1_056,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,21,female,German Abitur
+TN1_056,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,25,21,female,German Abitur
+TN1_057,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,20,female,German Abitur
+TN1_057,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,20,female,German Abitur
+TN1_057,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,20,female,German Abitur
+TN1_058,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,21,female,German Abitur
+TN1_058,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,21,female,German Abitur
+TN1_058,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,21,female,German Abitur
+TN1_059,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,22,female,German Abitur
+TN1_059,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,22,female,German Abitur
+TN1_059,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,22,female,German Abitur
+TN1_060,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,20,male,German Abitur
+TN1_060,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,20,male,German Abitur
+TN1_060,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,5,20,male,German Abitur
+TN1_061,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,28,female,University
+TN1_061,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,28,female,University
+TN1_061,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,28,female,University
+TN1_062,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,23,female,German Abitur
+TN1_062,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,23,female,German Abitur
+TN1_062,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,23,female,German Abitur
+TN1_063,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,20,female,German Abitur
+TN1_063,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,20,female,German Abitur
+TN1_063,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,20,female,German Abitur
+TN1_064,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,60,female,University
+TN1_064,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,60,female,University
+TN1_064,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,60,female,University
+TN1_065,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,48,female,University
+TN1_065,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,48,female,University
+TN1_065,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,48,female,University
+TN1_066,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,25,male,University
+TN1_066,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,25,male,University
+TN1_066,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,25,male,University
+TN1_067,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,36,female,University
+TN1_067,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,36,female,University
+TN1_067,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,36,female,University
+TN1_068,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,26,female,University
+TN1_068,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,26,female,University
+TN1_068,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,26,female,University
+TN1_069,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,22,female,University
+TN1_069,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,22,female,University
+TN1_069,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,22,female,University
+TN1_070,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,20,female,German Abitur
+TN1_070,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,0,20,female,German Abitur
+TN1_070,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,20,female,German Abitur
+TN1_071,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,24,female,German Abitur
+TN1_071,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,24,female,German Abitur
+TN1_071,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,24,female,German Abitur
+TN1_072,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,24,female,University
+TN1_072,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,24,female,University
+TN1_072,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,24,female,University
+TN1_073,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,24,male,University
+TN1_073,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,24,male,University
+TN1_073,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,24,male,University
+TN1_074,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,26,female,German Abitur
+TN1_074,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,26,female,German Abitur
+TN1_074,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,26,female,German Abitur
+TN1_075,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,19,female,German Abitur
+TN1_075,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,0,19,female,German Abitur
+TN1_075,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,19,female,German Abitur
+TN1_076,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,24,male,German Abitur
+TN1_076,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,24,male,German Abitur
+TN1_076,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,24,male,German Abitur
+TN1_077,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,25,female,University
+TN1_077,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,25,female,University
+TN1_077,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,25,female,University
+TN1_078,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,26,female,University
+TN1_078,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,26,female,University
+TN1_078,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,26,female,University
+TN1_079,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,5,22,male,German Abitur
+TN1_079,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,22,male,German Abitur
+TN1_079,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,22,male,German Abitur
+TN1_080,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,26,male,German Abitur
+TN1_080,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,26,male,German Abitur
+TN1_080,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,26,male,German Abitur
+TN1_081,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,27,male,University
+TN1_081,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,27,male,University
+TN1_081,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,27,male,University
+TN1_082,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,25,female,University
+TN1_082,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,25,female,University
+TN1_082,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,25,female,University
+TN1_083,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,23,female,University
+TN1_083,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,25,23,female,University
+TN1_083,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,25,23,female,University
+TN1_084,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,27,female,German Realschule
+TN1_084,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,27,female,German Realschule
+TN1_084,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,5,27,female,German Realschule
+TN1_085,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,25,female,University
+TN1_085,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,25,female,University
+TN1_085,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,25,female,University
+TN1_086,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,31,male,University
+TN1_086,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,31,male,University
+TN1_086,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,31,male,University
+TN1_087,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,24,male,German Abitur
+TN1_087,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,24,male,German Abitur
+TN1_087,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,24,male,German Abitur
+TN1_088,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,47,male,German Realschule
+TN1_088,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,47,male,German Realschule
+TN1_088,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,47,male,German Realschule
+TN1_089,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,5,27,female,German Abitur
+TN1_089,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,27,female,German Abitur
+TN1_089,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,5,27,female,German Abitur
+TN1_090,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,23,female,University
+TN1_090,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,23,female,University
+TN1_090,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,23,female,University
+TN1_091,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,23,female,German Abitur
+TN1_091,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,0,23,female,German Abitur
+TN1_091,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,5,23,female,German Abitur
+TN1_092,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,32,male,University
+TN1_092,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,32,male,University
+TN1_092,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,32,male,University
+TN1_093,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,10,24,female,University
+TN1_093,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,5,24,female,University
+TN1_093,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,24,female,University
+TN1_094,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,52,female,University
+TN1_094,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,52,female,University
+TN1_094,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,52,female,University
+TN1_095,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,29,female,University
+TN1_095,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,29,female,University
+TN1_095,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,29,female,University
+TN1_096,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,22,female,German Abitur
+TN1_096,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,22,female,German Abitur
+TN1_096,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,22,female,German Abitur
+TN1_097,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,20,22,female,German Abitur
+TN1_097,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,22,female,German Abitur
+TN1_097,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,22,female,German Abitur
+TN1_098,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,22,male,German Abitur
+TN1_098,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,22,male,German Abitur
+TN1_098,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,22,male,German Abitur
+TN1_099,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,29,female,University
+TN1_099,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,29,female,University
+TN1_099,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,29,female,University
+TN1_100,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,25,male,University
+TN1_100,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,25,male,University
+TN1_100,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,25,male,University
+TN1_101,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,0,21,male,German Abitur
+TN1_101,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,21,male,German Abitur
+TN1_101,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,21,male,German Abitur
+TN1_102,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,0,23,male,University
+TN1_102,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,23,male,University
+TN1_102,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,23,male,University
+TN1_103,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,26,female,University
+TN1_103,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,26,female,University
+TN1_103,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,26,female,University
+TN1_104,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,31,female,University
+TN1_104,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,20,31,female,University
+TN1_104,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,20,31,female,University
+TN1_105,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,42,female,University
+TN1_105,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,30,42,female,University
+TN1_105,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,30,42,female,University
+TN1_106,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,28,female,University
+TN1_106,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,28,female,University
+TN1_106,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,28,female,University
+TN1_107,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,30,45,female,German Realschule
+TN1_107,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,15,45,female,German Realschule
+TN1_107,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,15,45,female,German Realschule
+TN1_108,complete,trustor,,should,,should_trust,Wie viele Ihrer 30 Punkte sollten Sie abgeben?,0 to 30 points in steps of 5,15,39,male,University
+TN1_108,complete,trustor,,want,,want_trust,Wie viele Ihrer 30 Punkte wollen Sie abgeben?,0 to 30 points in steps of 5,10,39,male,University
+TN1_108,complete,trustor,1,send,0,do_trust,Wie viele Ihrer 30 Punkte geben Sie tatsächlich ab?,0 to 30 points in steps of 5,10,39,male,University

@@ -1,0 +1,586 @@
+participant_id,session_status,treatment,role,game,stage,response_order,question_id,question,response_set,response,age,gender,education
+TN2_001,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,male,none
+TN2_001,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,none
+TN2_001,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,none
+TN2_001,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",18,male,none
+TN2_002,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",26,female,German Realschule
+TN2_002,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",26,female,German Realschule
+TN2_002,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",26,female,German Realschule
+TN2_002,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",26,female,German Realschule
+TN2_003,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",28,female,University
+TN2_003,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",28,female,University
+TN2_003,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",28,female,University
+TN2_003,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",28,female,University
+TN2_004,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",19,male,German Abitur
+TN2_004,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",19,male,German Abitur
+TN2_004,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",19,male,German Abitur
+TN2_004,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,50",19,male,German Abitur
+TN2_005,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,German Abitur
+TN2_005,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",18,male,German Abitur
+TN2_005,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,German Abitur
+TN2_005,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",18,male,German Abitur
+TN2_006,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",61,male,German Abitur
+TN2_006,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",61,male,German Abitur
+TN2_006,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",61,male,German Abitur
+TN2_006,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",61,male,German Abitur
+TN2_007,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",27,male,German Abitur
+TN2_007,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",27,male,German Abitur
+TN2_007,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",27,male,German Abitur
+TN2_007,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",27,male,German Abitur
+TN2_008,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",32,male,German Abitur
+TN2_008,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",32,male,German Abitur
+TN2_008,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",32,male,German Abitur
+TN2_008,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",32,male,German Abitur
+TN2_009,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,female,German Realschule
+TN2_009,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,female,German Realschule
+TN2_009,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",18,female,German Realschule
+TN2_009,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",18,female,German Realschule
+TN2_010,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",36,female,German Abitur
+TN2_010,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",36,female,German Abitur
+TN2_010,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",36,female,German Abitur
+TN2_010,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",36,female,German Abitur
+TN2_011,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",57,male,German Abitur
+TN2_011,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",57,male,German Abitur
+TN2_011,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",57,male,German Abitur
+TN2_011,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",57,male,German Abitur
+TN2_012,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",80,male,German Abitur
+TN2_012,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",80,male,German Abitur
+TN2_012,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",80,male,German Abitur
+TN2_012,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",80,male,German Abitur
+TN2_013,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",71,female,University
+TN2_013,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",71,female,University
+TN2_013,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",71,female,University
+TN2_013,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",71,female,University
+TN2_014,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",71,male,University
+TN2_014,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",71,male,University
+TN2_014,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",71,male,University
+TN2_014,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",71,male,University
+TN2_015,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",84,male,University
+TN2_015,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",84,male,University
+TN2_015,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",84,male,University
+TN2_015,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",84,male,University
+TN2_016,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",68,female,German Abitur
+TN2_016,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",68,female,German Abitur
+TN2_016,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",68,female,German Abitur
+TN2_016,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",68,female,German Abitur
+TN2_017,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",74,male,University
+TN2_017,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",74,male,University
+TN2_017,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",74,male,University
+TN2_017,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",74,male,University
+TN2_018,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",64,male,German Realschule
+TN2_018,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",64,male,German Realschule
+TN2_018,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",64,male,German Realschule
+TN2_018,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",64,male,German Realschule
+TN2_019,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",72,male,University
+TN2_019,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",72,male,University
+TN2_019,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",72,male,University
+TN2_019,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",72,male,University
+TN2_020,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",65,female,German Abitur
+TN2_020,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",65,female,German Abitur
+TN2_020,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",65,female,German Abitur
+TN2_020,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",65,female,German Abitur
+TN2_021,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",45,male,University
+TN2_021,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",45,male,University
+TN2_021,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",45,male,University
+TN2_021,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",45,male,University
+TN2_022,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",37,male,German Abitur
+TN2_022,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",37,male,German Abitur
+TN2_022,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",37,male,German Abitur
+TN2_022,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",37,male,German Abitur
+TN2_023,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",56,female,German Realschule
+TN2_023,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",56,female,German Realschule
+TN2_023,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",56,female,German Realschule
+TN2_023,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",56,female,German Realschule
+TN2_024,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",48,male,German Abitur
+TN2_024,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",48,male,German Abitur
+TN2_024,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",48,male,German Abitur
+TN2_024,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",48,male,German Abitur
+TN2_025,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",31,male,German Realschule
+TN2_025,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",31,male,German Realschule
+TN2_025,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",31,male,German Realschule
+TN2_025,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",31,male,German Realschule
+TN2_026,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",60,female,University
+TN2_026,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",60,female,University
+TN2_026,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",60,female,University
+TN2_026,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,00",60,female,University
+TN2_027,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",84,female,German Abitur
+TN2_027,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",84,female,German Abitur
+TN2_027,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",84,female,German Abitur
+TN2_027,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",84,female,German Abitur
+TN2_028,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",46,female,German Abitur
+TN2_028,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",46,female,German Abitur
+TN2_028,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",46,female,German Abitur
+TN2_028,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",46,female,German Abitur
+TN2_029,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",26,male,German Realschule
+TN2_029,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",26,male,German Realschule
+TN2_029,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",26,male,German Realschule
+TN2_029,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,50",26,male,German Realschule
+TN2_030,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",55,male,German Realschule
+TN2_030,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",55,male,German Realschule
+TN2_030,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",55,male,German Realschule
+TN2_030,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",55,male,German Realschule
+TN2_031,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",46,male,German Abitur
+TN2_031,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",46,male,German Abitur
+TN2_031,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",46,male,German Abitur
+TN2_031,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",46,male,German Abitur
+TN2_032,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",65,female,German Abitur
+TN2_032,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",65,female,German Abitur
+TN2_032,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",65,female,German Abitur
+TN2_032,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",65,female,German Abitur
+TN2_033,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",40,male,German Abitur
+TN2_033,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",40,male,German Abitur
+TN2_033,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",40,male,German Abitur
+TN2_033,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",40,male,German Abitur
+TN2_034,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",42,female,German Realschule
+TN2_034,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",42,female,German Realschule
+TN2_034,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",42,female,German Realschule
+TN2_034,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",42,female,German Realschule
+TN2_035,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",82,female,German Hauptschule
+TN2_035,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",82,female,German Hauptschule
+TN2_035,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",82,female,German Hauptschule
+TN2_035,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",82,female,German Hauptschule
+TN2_036,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",63,female,University
+TN2_036,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",63,female,University
+TN2_036,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",63,female,University
+TN2_036,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",63,female,University
+TN2_037,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",49,female,German Realschule
+TN2_037,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",49,female,German Realschule
+TN2_037,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",49,female,German Realschule
+TN2_037,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",49,female,German Realschule
+TN2_038,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",53,male,German Realschule
+TN2_038,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",53,male,German Realschule
+TN2_038,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",53,male,German Realschule
+TN2_038,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",53,male,German Realschule
+TN2_039,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",18,male,German Realschule
+TN2_039,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",18,male,German Realschule
+TN2_039,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",18,male,German Realschule
+TN2_039,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,00",18,male,German Realschule
+TN2_040,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",39,female,German Realschule
+TN2_040,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",39,female,German Realschule
+TN2_040,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",39,female,German Realschule
+TN2_040,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",39,female,German Realschule
+TN2_041,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",22,male,German Abitur
+TN2_041,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",22,male,German Abitur
+TN2_041,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,50",22,male,German Abitur
+TN2_041,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",22,male,German Abitur
+TN2_042,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",24,female,German Abitur
+TN2_042,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",24,female,German Abitur
+TN2_042,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",24,female,German Abitur
+TN2_042,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",24,female,German Abitur
+TN2_043,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",37,male,German Realschule
+TN2_043,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",37,male,German Realschule
+TN2_043,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",37,male,German Realschule
+TN2_043,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",37,male,German Realschule
+TN2_044,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",26,male,German Realschule
+TN2_044,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",26,male,German Realschule
+TN2_044,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",26,male,German Realschule
+TN2_044,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",26,male,German Realschule
+TN2_045,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",86,male,University
+TN2_045,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",86,male,University
+TN2_045,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",86,male,University
+TN2_045,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",86,male,University
+TN2_046,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",48,male,German Realschule
+TN2_046,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",48,male,German Realschule
+TN2_046,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",48,male,German Realschule
+TN2_046,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",48,male,German Realschule
+TN2_047,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",82,male,German Abitur
+TN2_047,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",82,male,German Abitur
+TN2_047,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",82,male,German Abitur
+TN2_047,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",82,male,German Abitur
+TN2_048,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",22,female,University
+TN2_048,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",22,female,University
+TN2_048,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",22,female,University
+TN2_048,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",22,female,University
+TN2_049,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_049,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_049,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_049,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_050,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",29,female,German Realschule
+TN2_050,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",29,female,German Realschule
+TN2_050,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",29,female,German Realschule
+TN2_050,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",29,female,German Realschule
+TN2_051,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",47,female,German Realschule
+TN2_051,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",47,female,German Realschule
+TN2_051,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",47,female,German Realschule
+TN2_051,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",47,female,German Realschule
+TN2_052,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_052,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_052,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_052,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Realschule
+TN2_053,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",51,male,German Realschule
+TN2_053,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",51,male,German Realschule
+TN2_053,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",51,male,German Realschule
+TN2_053,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",51,male,German Realschule
+TN2_054,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",61,female,University
+TN2_054,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",61,female,University
+TN2_054,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",61,female,University
+TN2_054,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",61,female,University
+TN2_055,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",28,male,University
+TN2_055,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",28,male,University
+TN2_055,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",28,male,University
+TN2_055,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",28,male,University
+TN2_056,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",29,male,University
+TN2_056,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",29,male,University
+TN2_056,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",29,male,University
+TN2_056,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",29,male,University
+TN2_057,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",20,female,German Abitur
+TN2_057,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",20,female,German Abitur
+TN2_057,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",20,female,German Abitur
+TN2_057,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",20,female,German Abitur
+TN2_058,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",80,female,German Realschule
+TN2_058,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",80,female,German Realschule
+TN2_058,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",80,female,German Realschule
+TN2_058,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",80,female,German Realschule
+TN2_059,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",19,female,German Abitur
+TN2_059,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",19,female,German Abitur
+TN2_059,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",19,female,German Abitur
+TN2_059,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",19,female,German Abitur
+TN2_060,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",32,male,University
+TN2_060,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",32,male,University
+TN2_060,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",32,male,University
+TN2_060,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",32,male,University
+TN2_061,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",28,male,University
+TN2_061,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",28,male,University
+TN2_061,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",28,male,University
+TN2_061,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",28,male,University
+TN2_062,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",61,male,University
+TN2_062,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",61,male,University
+TN2_062,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",61,male,University
+TN2_062,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",61,male,University
+TN2_063,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",63,male,German Realschule
+TN2_063,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",63,male,German Realschule
+TN2_063,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",63,male,German Realschule
+TN2_063,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",63,male,German Realschule
+TN2_064,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",55,female,German Realschule
+TN2_064,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",55,female,German Realschule
+TN2_064,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",55,female,German Realschule
+TN2_064,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",55,female,German Realschule
+TN2_065,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",59,male,University
+TN2_065,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",59,male,University
+TN2_065,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",59,male,University
+TN2_065,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",59,male,University
+TN2_066,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",45,male,German Abitur
+TN2_066,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",45,male,German Abitur
+TN2_066,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",45,male,German Abitur
+TN2_066,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",45,male,German Abitur
+TN2_067,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",46,male,German Realschule
+TN2_067,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",46,male,German Realschule
+TN2_067,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",46,male,German Realschule
+TN2_067,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",46,male,German Realschule
+TN2_068,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",24,male,German Abitur
+TN2_068,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",24,male,German Abitur
+TN2_068,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",24,male,German Abitur
+TN2_068,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",24,male,German Abitur
+TN2_069,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",19,female,German Realschule
+TN2_069,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",19,female,German Realschule
+TN2_069,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",19,female,German Realschule
+TN2_069,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",19,female,German Realschule
+TN2_070,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",18,female,German Abitur
+TN2_070,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,female,German Abitur
+TN2_070,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",18,female,German Abitur
+TN2_070,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",18,female,German Abitur
+TN2_071,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",34,female,German Abitur
+TN2_071,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",34,female,German Abitur
+TN2_071,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",34,female,German Abitur
+TN2_071,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",34,female,German Abitur
+TN2_072,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",23,female,German Abitur
+TN2_072,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",23,female,German Abitur
+TN2_072,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",23,female,German Abitur
+TN2_072,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",23,female,German Abitur
+TN2_073,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,German Realschule
+TN2_073,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,male,German Realschule
+TN2_073,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",18,male,German Realschule
+TN2_073,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,50",18,male,German Realschule
+TN2_074,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",38,male,German Abitur
+TN2_074,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",38,male,German Abitur
+TN2_074,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",38,male,German Abitur
+TN2_074,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",38,male,German Abitur
+TN2_075,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",40,female,University
+TN2_075,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",40,female,University
+TN2_075,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",40,female,University
+TN2_075,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",40,female,University
+TN2_076,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",71,male,German Abitur
+TN2_076,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",71,male,German Abitur
+TN2_076,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",71,male,German Abitur
+TN2_076,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",71,male,German Abitur
+TN2_077,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,female,German Realschule
+TN2_077,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,female,German Realschule
+TN2_077,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",18,female,German Realschule
+TN2_077,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",18,female,German Realschule
+TN2_078,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",60,female,German Realschule
+TN2_078,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",60,female,German Realschule
+TN2_078,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",60,female,German Realschule
+TN2_078,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",60,female,German Realschule
+TN2_079,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",55,female,German Realschule
+TN2_079,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",55,female,German Realschule
+TN2_079,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",55,female,German Realschule
+TN2_079,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",55,female,German Realschule
+TN2_080,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",48,female,University
+TN2_080,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",48,female,University
+TN2_080,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",48,female,University
+TN2_080,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,00",48,female,University
+TN2_081,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",25,female,University
+TN2_081,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",25,female,University
+TN2_081,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",25,female,University
+TN2_081,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",25,female,University
+TN2_082,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,German Realschule
+TN2_082,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",18,male,German Realschule
+TN2_082,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,German Realschule
+TN2_082,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,German Realschule
+TN2_083,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",46,female,German Realschule
+TN2_083,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",46,female,German Realschule
+TN2_083,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",46,female,German Realschule
+TN2_083,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",46,female,German Realschule
+TN2_084,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",60,female,University
+TN2_084,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",60,female,University
+TN2_084,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",60,female,University
+TN2_084,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",60,female,University
+TN2_085,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",33,female,German Abitur
+TN2_085,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",33,female,German Abitur
+TN2_085,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",33,female,German Abitur
+TN2_085,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",33,female,German Abitur
+TN2_086,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",26,female,University
+TN2_086,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",26,female,University
+TN2_086,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",26,female,University
+TN2_086,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",26,female,University
+TN2_087,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",19,male,German Abitur
+TN2_087,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",19,male,German Abitur
+TN2_087,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",19,male,German Abitur
+TN2_087,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",19,male,German Abitur
+TN2_088,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",44,female,German Realschule
+TN2_088,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",44,female,German Realschule
+TN2_088,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",44,female,German Realschule
+TN2_088,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",44,female,German Realschule
+TN2_089,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",45,female,German Abitur
+TN2_089,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",45,female,German Abitur
+TN2_089,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",45,female,German Abitur
+TN2_089,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",45,female,German Abitur
+TN2_090,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",47,female,University
+TN2_090,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",47,female,University
+TN2_090,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",47,female,University
+TN2_090,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",47,female,University
+TN2_091,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",31,female,German Abitur
+TN2_091,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",31,female,German Abitur
+TN2_091,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",31,female,German Abitur
+TN2_091,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",31,female,German Abitur
+TN2_092,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",23,male,German Abitur
+TN2_092,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",23,male,German Abitur
+TN2_092,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,50",23,male,German Abitur
+TN2_092,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",23,male,German Abitur
+TN2_093,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",45,female,German Realschule
+TN2_093,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",45,female,German Realschule
+TN2_093,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",45,female,German Realschule
+TN2_093,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",45,female,German Realschule
+TN2_094,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",47,female,German Abitur
+TN2_094,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",47,female,German Abitur
+TN2_094,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",47,female,German Abitur
+TN2_094,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",47,female,German Abitur
+TN2_095,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",47,male,German Abitur
+TN2_095,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",47,male,German Abitur
+TN2_095,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",47,male,German Abitur
+TN2_095,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",47,male,German Abitur
+TN2_096,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",56,female,German Realschule
+TN2_096,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",56,female,German Realschule
+TN2_096,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",56,female,German Realschule
+TN2_096,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",56,female,German Realschule
+TN2_097,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",32,male,German Realschule
+TN2_097,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",32,male,German Realschule
+TN2_097,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",32,male,German Realschule
+TN2_097,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",32,male,German Realschule
+TN2_098,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",23,male,German Realschule
+TN2_098,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",23,male,German Realschule
+TN2_098,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",23,male,German Realschule
+TN2_098,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",23,male,German Realschule
+TN2_099,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",56,male,University
+TN2_099,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",56,male,University
+TN2_099,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",56,male,University
+TN2_099,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",56,male,University
+TN2_100,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,male,German Realschule
+TN2_100,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,male,German Realschule
+TN2_100,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,male,German Realschule
+TN2_100,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",18,male,German Realschule
+TN2_101,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",18,male,German Abitur
+TN2_101,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",18,male,German Abitur
+TN2_101,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",18,male,German Abitur
+TN2_101,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,00",18,male,German Abitur
+TN2_102,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",64,male,German Realschule
+TN2_102,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",64,male,German Realschule
+TN2_102,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",64,male,German Realschule
+TN2_102,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,00",64,male,German Realschule
+TN2_103,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",32,female,German Abitur
+TN2_103,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",32,female,German Abitur
+TN2_103,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",32,female,German Abitur
+TN2_103,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,50",32,female,German Abitur
+TN2_104,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",70,female,German Abitur
+TN2_104,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",70,female,German Abitur
+TN2_104,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,50",70,female,German Abitur
+TN2_104,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",70,female,German Abitur
+TN2_105,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",61,male,University
+TN2_105,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",61,male,University
+TN2_105,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",61,male,University
+TN2_105,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",61,male,University
+TN2_106,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",30,male,German Realschule
+TN2_106,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",30,male,German Realschule
+TN2_106,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",30,male,German Realschule
+TN2_106,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",30,male,German Realschule
+TN2_107,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",47,female,University
+TN2_107,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",47,female,University
+TN2_107,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",47,female,University
+TN2_107,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,00",47,female,University
+TN2_108,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",25,female,German Abitur
+TN2_108,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",25,female,German Abitur
+TN2_108,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",25,female,German Abitur
+TN2_108,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",25,female,German Abitur
+TN2_109,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",32,female,German Realschule
+TN2_109,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",32,female,German Realschule
+TN2_109,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",32,female,German Realschule
+TN2_109,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",32,female,German Realschule
+TN2_110,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",35,male,University
+TN2_110,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",35,male,University
+TN2_110,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",35,male,University
+TN2_110,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",35,male,University
+TN2_111,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",68,male,University
+TN2_111,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",68,male,University
+TN2_111,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",68,male,University
+TN2_111,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",68,male,University
+TN2_112,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",19,male,German Abitur
+TN2_112,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",19,male,German Abitur
+TN2_112,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",19,male,German Abitur
+TN2_112,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","3,00",19,male,German Abitur
+TN2_113,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",37,male,German Realschule
+TN2_113,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,50",37,male,German Realschule
+TN2_113,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","0,00",37,male,German Realschule
+TN2_113,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","0,00",37,male,German Realschule
+TN2_114,complete,trust_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",42,male,University
+TN2_114,complete,trust_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",42,male,University
+TN2_114,complete,trust_first,trustor,1,send,0,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",42,male,University
+TN2_114,complete,trust_first,dictator,2,dictator,1,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",42,male,University
+TN2_115,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",46,male,German Realschule
+TN2_115,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",46,male,German Realschule
+TN2_115,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",46,male,German Realschule
+TN2_115,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,00",46,male,German Realschule
+TN2_116,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","1,00",21,male,University
+TN2_116,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",21,male,University
+TN2_116,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","2,00",21,male,University
+TN2_116,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","2,50",21,male,University
+TN2_117,complete,dictator_first,dictator,1,dictator,0,dictator_game,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 3,00€ möchten Sie an den Anderen abgeben?","0,00 to 3,00 euros in steps of 0,50","3,00",57,male,German Realschule
+TN2_117,complete,dictator_first,trustor,,should,,should_trust,"Wie viel Ihrer 3,00€ sollten Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",57,male,German Realschule
+TN2_117,complete,dictator_first,trustor,,want,,want_trust,"Wie viel Ihrer 3,00€ wollen Sie abgeben?","0,00 to 3,00 euros in steps of 0,50","1,50",57,male,German Realschule
+TN2_117,complete,dictator_first,trustor,2,send,1,do_trust,"Wie viel Ihrer 3,00€ geben Sie tatsächlich ab?","0,00 to 3,00 euros in steps of 0,50","1,50",57,male,German Realschule

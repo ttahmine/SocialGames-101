@@ -1,0 +1,3891 @@
+{
+ "Status": {
+  "label": "Response Type",
+  "values": {
+   "0": "IP Address",
+   "1": "Survey Preview",
+   "2": "Survey Test",
+   "4": "Imported",
+   "8": "Spam",
+   "9": "Survey Preview Spam",
+   "12": "Imported Spam",
+   "16": "Offline",
+   "17": "Offline Survey Preview",
+   "32": "EX",
+   "40": "EX Spam",
+   "48": "EX Offline"
+  }
+ },
+ "Progress": {
+  "label": "Progress"
+ },
+ "Duration__in_seconds_": {
+  "label": "Duration (in seconds)"
+ },
+ "Finished": {
+  "label": "Finished",
+  "values": {
+   "0": "False",
+   "1": "True"
+  }
+ },
+ "DistributionChannel": {
+  "label": "Distribution Channel"
+ },
+ "UserLanguage": {
+  "label": "User Language"
+ },
+ "consent": {
+  "label": "CONSENT TO PARTICIPATE IN RESEARCH\n\n\n\nYou are invited to participate in a research project conducted by Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate.\n\n\n\nThere are several tasks in this study. First we will ask you allocate imaginary resouces between yourself and another person. We will ask further questions about your decisions. In the following steps there will be questions about you and your preferences. \n\n\n\nPlease complete this study on your own time, when you are not rushed, in a quiet place. It will take about 20 minutes to complete. For your participation in this study, you will receive an Amazon payment of $1.50. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withdraw at any time (for whatever reason).\n\n \nAll personal data will be treated as strictly confidential. To allow scientific transparency, an",
+  "values": {
+   "1": "Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",
+   "2": "No, I would not like to participate or am ineligible."
+  }
+ },
+ "Q83_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q83_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q83_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q83_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Gift": {
+  "label": "Among 22 gift cards, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "2 cards",
+   "2": "4 cards",
+   "3": "6 cards",
+   "4": "13 cards",
+   "5": "17 cards",
+   "6": "20 cards",
+   "7": "22 cards"
+  }
+ },
+ "TG_c_gift_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_gift_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_gift_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_gift_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_books": {
+  "label": "Among 32 books, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "1 book",
+   "2": "2 books",
+   "3": "6 books",
+   "4": "11 books",
+   "5": "16 books",
+   "6": "20 books",
+   "7": "22 books",
+   "8": "29 books",
+   "9": "32 books"
+  }
+ },
+ "TG_c_book_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_book_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_book_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_book_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Dollars": {
+  "label": "Among 98 dollars, [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "6 dollar",
+   "2": "9 dollars",
+   "3": "15 dollars",
+   "4": "35 dollars",
+   "5": "49 dollars",
+   "6": "60 dollars",
+   "7": "71 dollars",
+   "8": "85 dollars",
+   "9": "92 dollars",
+   "10": "98 dollars"
+  }
+ },
+ "TG_c_dollar_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_dollar_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_dollar_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_dollar_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Candy": {
+  "label": "Among 25 candy bars, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "3 candy bar",
+   "2": "4 candy bars",
+   "3": "6 candy bars",
+   "4": "9 candy bars",
+   "5": "11 candy bars",
+   "6": "17 candy bars",
+   "7": "20 candy bars",
+   "8": "25 candy bars"
+  }
+ },
+ "TG_c_candy_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_candy_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_candy_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_candy_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Apples": {
+  "label": "Among 10 apples, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "1 apple",
+   "2": "3 apples",
+   "3": "4 apples",
+   "4": "5 apples",
+   "5": "6 apples",
+   "6": "8 apples",
+   "7": "10 apples"
+  }
+ },
+ "TG_c_apples_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_apples_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_apples_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_apples_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Pencils": {
+  "label": "Among 70 pencils, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "5 pencil",
+   "2": "8 pencils",
+   "3": "10 pencils",
+   "4": "13 pencils",
+   "5": "15 pencils",
+   "6": "21 pencils",
+   "7": "39 pencils",
+   "8": "45 pencils",
+   "9": "64 pencils",
+   "10": "66 pencils",
+   "11": "69 pencils",
+   "12": "70 pencils"
+  }
+ },
+ "TG_c_pencil_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_pencil_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_pencil_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_pencil_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Stamp": {
+  "label": "Among 92 postage stamps, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "4 stamps",
+   "2": "9 stamps",
+   "3": "16 stamps",
+   "4": "31 stamps",
+   "5": "54 stamps",
+   "6": "64 stamps",
+   "7": "81 stamps",
+   "8": "92 stamps"
+  }
+ },
+ "TG_c_stamp_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_stamp_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_stamp_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_stamp_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Pizza": {
+  "label": "Among 15 slices of pizza, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "0 slice",
+   "2": "1 slice",
+   "3": "2 slices",
+   "4": "3 slices",
+   "5": "6 slices",
+   "6": "7 slices",
+   "7": "9 slices",
+   "8": "12 slices",
+   "9": "13 slices",
+   "10": "14 slices",
+   "11": "15 slices"
+  }
+ },
+ "TG_c_pizza_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_pizza_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_pizza_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_pizza_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_cookies": {
+  "label": "Among 34 cookies, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "2 cookies",
+   "2": "5 cookies",
+   "3": "8 cookies",
+   "4": "14 cookies",
+   "5": "19 cookies",
+   "6": "23 cookies",
+   "7": "29 cookies",
+   "8": "34 cookies"
+  }
+ },
+ "TG_c_cookies_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_cookies_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_cookies_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_cookies_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_close_days": {
+  "label": "Among 30 days of vacation, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "1 day",
+   "2": "2 days",
+   "3": "6 days",
+   "4": "10 days",
+   "5": "15 days",
+   "6": "19 days",
+   "7": "23 days",
+   "8": "26 days",
+   "9": "30 days"
+  }
+ },
+ "TG_c_days_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_days_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_days_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_days_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_close_cents": {
+  "label": "Among 2100 cents, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "60 cent",
+   "2": "100 cents",
+   "3": "150 cents",
+   "4": "210 cents",
+   "5": "350 cents",
+   "6": "600 cents",
+   "7": "900 cents",
+   "8": "1400 cents",
+   "9": "1900 cents",
+   "10": "2000 cents",
+   "11": "2100 cents"
+  }
+ },
+ "TG_c_cents_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_cents_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_cents_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_cents_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_close_hours": {
+  "label": "Among 102 hours of internet access, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "3 hour",
+   "2": "7 hours",
+   "3": "11 hours",
+   "4": "18 hours",
+   "5": "16 hours",
+   "6": "30 hours",
+   "7": "49 hours",
+   "8": "71 hours",
+   "9": "93 hours",
+   "10": "102 hours"
+  }
+ },
+ "TG_c_hours_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_hours_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_hours_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_hours_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_close_tickets": {
+  "label": "Among 10 cinema tickets, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "1 ticket",
+   "2": "2 tickets",
+   "3": "3 tickets",
+   "4": "4 tickets",
+   "5": "7 tickets",
+   "6": "9 tickets",
+   "7": "10 tickets"
+  }
+ },
+ "TG_c_tickets_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_tickets_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_tickets_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_tickets_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_close_bags": {
+  "label": "Among 50 tea bags, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "4 bag",
+   "2": "6 bags",
+   "3": "12 bags",
+   "4": "21 bags",
+   "5": "37 bags",
+   "6": "42 bags",
+   "7": "45 bags",
+   "8": "50 bags"
+  }
+ },
+ "TG_c_bags_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_bags_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_bags_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_bags_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_Close_Bitcoins": {
+  "label": "Among 102 bitcoins, I send [QID113-ChoiceTextEntryValue] :",
+  "values": {
+   "1": "10 bitcoins",
+   "2": "18 bitcoins",
+   "3": "23 bitcoins",
+   "4": "42 bitcoins",
+   "5": "55 bitcoins",
+   "6": "63 bitcoins",
+   "7": "71 bitcoins",
+   "8": "88 bitcoins",
+   "9": "94 bitcoins",
+   "10": "102 bitcoins"
+  }
+ },
+ "TG_c_Bitcoins_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_c_Bitcoins_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_c_Bitcoins_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_c_Bitcoins_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q208_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q208_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q208_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q208_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_gift": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... gift cards."
+ },
+ "R_c_gift_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_gift_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_gift_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_gift_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q149_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q149_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q149_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q149_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_books": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... books."
+ },
+ "R_c_book_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_book_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_book_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_book_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q150_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q150_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q150_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q150_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_dollars": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]  ..... dollars."
+ },
+ "R_c_dollars_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_dollars_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_dollars_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_dollars_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q152_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q152_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q152_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q152_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_candy": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]  ..... candy bars."
+ },
+ "R_c_candy_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_candy_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_candy_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_candy_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q154_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q154_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q154_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q154_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_apple": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... apples."
+ },
+ "R_c_apple_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_apple_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_apple_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_apple_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q156_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q156_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q156_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q156_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_pencils": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... pencils."
+ },
+ "R_c_pencil_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_pencil_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_pencil_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_pencil_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q158_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q158_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q158_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q158_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_stamp": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]  ..... postage stamps."
+ },
+ "R_c_stamp_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_stamp_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_stamp_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_stamp_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q160_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q160_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q160_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q160_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_pizza": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... pizza slices."
+ },
+ "R_c_pizza_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_pizza_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_pizza_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_pizza_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q162_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q162_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q162_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q162_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_cookie": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]  ..... cookies."
+ },
+ "R_c_cookie_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_cookie_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_cookie_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_cookie_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q164_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q164_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q164_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q164_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_days": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... days of vacation."
+ },
+ "R_c_days_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_days_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_days_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_days_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q166_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q166_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q166_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q166_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_cent": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]  ..... cents."
+ },
+ "R_c_sent_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_sent_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_sent_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_sent_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q168_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q168_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q168_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q168_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_hour": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... hours of internet access."
+ },
+ "R_c_hour_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_hour_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_hour_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_hour_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q170_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q170_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q170_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q170_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_ticket": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... cinema tickets."
+ },
+ "R_c_ticket_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_ticket_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_ticket_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_ticket_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q172_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q172_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q172_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q172_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_bags": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]   ..... tea bags."
+ },
+ "R_c_bags_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_bags_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_bags_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_bags_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q174_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q174_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q174_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q174_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_c_bitcoin": {
+  "label": "I have sent [QID113-ChoiceTextEntryValue]  ..... bitcoins."
+ },
+ "R_c_bitcoin_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_c_bitcoin_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_c_bitcoin_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_c_bitcoin_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q176_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q176_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q176_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q176_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q85_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q85_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q85_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q85_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_gift": {
+  "label": "Among 22 gift cards, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "2 cards",
+   "2": "4 cards",
+   "3": "6 cards",
+   "4": "13 cards",
+   "5": "17 cards",
+   "6": "20 cards",
+   "7": "22 cards"
+  }
+ },
+ "Tg_d_gift_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Tg_d_gift_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Tg_d_gift_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Tg_d_gift_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_book": {
+  "label": "Among 32 books, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "1 book",
+   "2": "2 books",
+   "3": "6 books",
+   "4": "11 books",
+   "5": "16 books",
+   "6": "20 books",
+   "7": "22 books",
+   "8": "29 books",
+   "9": "32 books"
+  }
+ },
+ "Tg_d_book_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Tg_d_book_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Tg_d_book_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Tg_d_book_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_dollars": {
+  "label": "Among 98 dollars, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "6 dollar",
+   "2": "9 dollars",
+   "3": "15 dollars",
+   "4": "35 dollars",
+   "5": "49 dollars",
+   "6": "60 dollars",
+   "7": "71 dollars",
+   "8": "85 dollars",
+   "9": "92 dollars",
+   "10": "98 dollars"
+  }
+ },
+ "TG_d_dollars_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_dollars_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_dollars_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_dollars_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_candy": {
+  "label": "Among 25 candy bars, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "3 candy bar",
+   "2": "4 candy bars",
+   "3": "6 candy bars",
+   "4": "9 candy bars",
+   "5": "11 candy bars",
+   "6": "17 candy bars",
+   "7": "20 candy bars",
+   "8": "25 candy bars"
+  }
+ },
+ "TG_d_candy_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_candy_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_candy_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_candy_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_apple": {
+  "label": "Among 10 apples, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "1 apple",
+   "2": "3 apples",
+   "3": "4 apples",
+   "4": "5 apples",
+   "5": "6 apples",
+   "6": "8 apples",
+   "7": "10 apples"
+  }
+ },
+ "TG_d_apple_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_apple_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_apple_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_apple_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_pencil": {
+  "label": "Among 70 pencils, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "5 pencil",
+   "2": "8 pencils",
+   "3": "10 pencils",
+   "4": "13 pencils",
+   "5": "15 pencils",
+   "6": "21 pencils",
+   "7": "39 pencils",
+   "8": "45 pencils",
+   "9": "64 pencils",
+   "10": "66 pencils",
+   "11": "69 pencils",
+   "12": "70 pencils"
+  }
+ },
+ "TG_d_pencil_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_pencil_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_pencil_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_pencil_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_stamps": {
+  "label": "Among 92 postage stamps, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "4 stamps",
+   "2": "9 stamps",
+   "3": "16 stamps",
+   "4": "31 stamps",
+   "5": "54 stamps",
+   "6": "64 stamps",
+   "7": "81 stamps",
+   "8": "92 stamps"
+  }
+ },
+ "TG_d_stamps_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_stamps_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_stamps_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_stamps_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_pizza": {
+  "label": "Among 15 slices of pizza, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "0 slice",
+   "2": "1 slice",
+   "3": "2 slices",
+   "4": "3 slices",
+   "5": "6 slices",
+   "6": "7 slices",
+   "7": "9 slices",
+   "8": "12 slices",
+   "9": "13 slices",
+   "10": "14 slices",
+   "11": "15 slices"
+  }
+ },
+ "TG_d_pizza_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_pizza_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_pizza_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_pizza_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_cookie": {
+  "label": "Among 34 cookies, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "2 cookies",
+   "2": "5 cookies",
+   "3": "8 cookies",
+   "4": "14 cookies",
+   "5": "19 cookies",
+   "6": "23 cookies",
+   "7": "29 cookies",
+   "8": "34 cookies"
+  }
+ },
+ "TG_d_cookie_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_cookie_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_cookie_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_cookie_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_day_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_day_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_day_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_day_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_days": {
+  "label": "Among 30 days of vacation, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "1 day",
+   "2": "2 days",
+   "3": "6 days",
+   "4": "10 days",
+   "5": "15 days",
+   "6": "19 days",
+   "7": "23 days",
+   "8": "26 days",
+   "9": "30 days"
+  }
+ },
+ "TG_d_cents": {
+  "label": "Among 2100 cents, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "60 cent",
+   "2": "100 cents",
+   "3": "150 cents",
+   "4": "210 cents",
+   "5": "350 cents",
+   "6": "600 cents",
+   "7": "900 cents",
+   "8": "1400 cents",
+   "9": "1900 cents",
+   "10": "2000 cents",
+   "11": "2100 cents"
+  }
+ },
+ "TG_d_cents_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_cents_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_cents_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_cents_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_hour": {
+  "label": "Among 102 hours of internet access, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "3 hour",
+   "2": "7 hours",
+   "3": "11 hours",
+   "4": "18 hours",
+   "5": "16 hours",
+   "6": "30 hours",
+   "7": "49 hours",
+   "8": "71 hours",
+   "9": "93 hours",
+   "10": "102 hours"
+  }
+ },
+ "TG_d_hour_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_hour_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_hour_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_hour_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_ticket": {
+  "label": "Among 10 cinema tickets, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "1 ticket",
+   "2": "2 tickets",
+   "3": "3 tickets",
+   "4": "4 tickets",
+   "5": "7 tickets",
+   "6": "9 tickets",
+   "7": "10 tickets"
+  }
+ },
+ "TG_d_ticket_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_ticket_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_ticket_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_ticket_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_bags": {
+  "label": "Among 50 tea bags, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "4 bag",
+   "2": "6 bags",
+   "3": "12 bags",
+   "4": "21 bags",
+   "5": "37 bags",
+   "6": "42 bags",
+   "7": "45 bags",
+   "8": "50 bags"
+  }
+ },
+ "TG_d_bags_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_bags_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_bags_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_bags_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "TG_d_bitcoins": {
+  "label": "Among 102 bitcoins, I send [QID199-ChoiceTextEntryValue]:",
+  "values": {
+   "1": "10 bitcoins",
+   "2": "18 bitcoins",
+   "3": "23 bitcoins",
+   "4": "42 bitcoins",
+   "5": "55 bitcoins",
+   "6": "63 bitcoins",
+   "7": "71 bitcoins",
+   "8": "88 bitcoins",
+   "9": "94 bitcoins",
+   "10": "102 bitcoins"
+  }
+ },
+ "TG_d_bitcoins_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "TG_d_bitcoins_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "TG_d_bitcoins_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "TG_d_bitcoins_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q210_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q210_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q210_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q210_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_gift": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue] ..... gift cards."
+ },
+ "R_d_gift_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_gift_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_gift_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_gift_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q178_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q178_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q178_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q178_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_book": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... books."
+ },
+ "R_d_book_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_book_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_book_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_book_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q180_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q180_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q180_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q180_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_dollar": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue] ..... dollars."
+ },
+ "R_d_dollar_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_dollar_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_dollar_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_dollar_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q182_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q182_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q182_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q182_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_candy": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue] ..... candy bars."
+ },
+ "R_d_candy_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_candy_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_candy_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_candy_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q184_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q184_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q184_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q184_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_apple": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... apples."
+ },
+ "R_d_apple_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_apple_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_apple_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_apple_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q186_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q186_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q186_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q186_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_pencil": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... pencils."
+ },
+ "R_d_pencil_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_pencil_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_pencil_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_pencil_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q188_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q188_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q188_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q188_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_stamp": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... postage stamps."
+ },
+ "R_d_stamp_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_stamp_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_stamp_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_stamp_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q190_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q190_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q190_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q190_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_pizza": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... pizza slices."
+ },
+ "R_d_pizza_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_pizza_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_pizza_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_pizza_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q192_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q192_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q192_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q192_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_cookie": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue] ..... cookies."
+ },
+ "R_d_cookie_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_cookie_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_cookie_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_cookie_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q194_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q194_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q194_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q194_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_days": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... days of vacation."
+ },
+ "R_d_days_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_days_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_days_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_days_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q196_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q196_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q196_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q196_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_cents": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... cents."
+ },
+ "R_d_cents_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_cents_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_cents_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_cents_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q198_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q198_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q198_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q198_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_hours": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... hours of internet access."
+ },
+ "R_d_hours_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_hours_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_hours_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_hours_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q200_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q200_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q200_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q200_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_ticket": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue] ..... cinema tickets."
+ },
+ "R_d_ticket_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_ticket_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_ticket_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_ticket_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q202_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q202_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q202_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q202_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_bags": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue]  ..... tea bags."
+ },
+ "R_d_bags_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_bags_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_bags_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_bags_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q204_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q204_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q204_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q204_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "R_d_bitcoin": {
+  "label": "I have sent [QID199-ChoiceTextEntryValue] ..... bitcoins."
+ },
+ "R_d_bitcoin_RT_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "R_d_bitcoin_RT_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "R_d_bitcoin_RT_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "R_d_bitcoin_RT_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q206_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q206_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q206_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q206_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Manip_check_close_8": {
+  "label": "To what extent are you close to [QID113-ChoiceTextEntryValue]? - [QID113-ChoiceTextEntryValue] is",
+  "values": {
+   "1": "1.         Not very close",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Very close"
+  }
+ },
+ "Manip_check_distant_8": {
+  "label": "To what extent are you close to [QID199-ChoiceTextEntryValue]? - [QID199-ChoiceTextEntryValue] is",
+  "values": {
+   "1": "1.         Not very close",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Very close"
+  }
+ },
+ "difficulty_1": {
+  "label": "How difficult was the recall task? - Tha game was:",
+  "values": {
+   "1": "1. Extremely easy",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Extremely difficult"
+  }
+ },
+ "Q608_1": {
+  "label": "Please state to what extent the following statements describe yourself. - My beliefs about myself often conflict with one another.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_2": {
+  "label": "Please state to what extent the following statements describe yourself. - On one day I might have one opinion of myself and on another day I might have a different opinion.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_3": {
+  "label": "Please state to what extent the following statements describe yourself. - I spend a lot of time wondering about what kind of person I really am.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_4": {
+  "label": "Please state to what extent the following statements describe yourself. - Sometimes I feel that I am not really the person that I appear to be.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_5": {
+  "label": "Please state to what extent the following statements describe yourself. - When I think about the kind of person I have been in the past, I'm not sure what I was really like.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_6": {
+  "label": "Please state to what extent the following statements describe yourself. - I seldom experience conflict between the different aspects of my personality.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_7": {
+  "label": "Please state to what extent the following statements describe yourself. - Sometimes I think I know other people better than I know myself.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_8": {
+  "label": "Please state to what extent the following statements describe yourself. - My beliefs about myself seem to change very frequently.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_9": {
+  "label": "Please state to what extent the following statements describe yourself. - If I were asked to describe my personality, my description might end up being different from one day to another day.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_10": {
+  "label": "Please state to what extent the following statements describe yourself. - Even if I wanted to, I don't think I could tell someone what I'm really like.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_11": {
+  "label": "Please state to what extent the following statements describe yourself. - In general, I have a clear sense of who I am and what I am.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q608_12": {
+  "label": "Please state to what extent the following statements describe yourself. - It is often hard for me to make up my mind about things because I don't really know what I want.",
+  "values": {
+   "1": "1\nStrongly Disagree",
+   "2": "2\nDisagree\n",
+   "4": "4\nAgree\n",
+   "5": "5\nStrongly \nAgree\n",
+   "9": "3\nNeither\n"
+  }
+ },
+ "Q610": {
+  "label": "\"Unauthorative\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q611_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q611_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q611_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q611_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q612": {
+  "label": "\"Assertive\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q613_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q613_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q613_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q613_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q614": {
+  "label": "\"Meek\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q615_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q615_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q615_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q615_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q605": {
+  "label": "\"Dominant\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q606_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q606_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q606_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q606_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q618": {
+  "label": "\"Timid\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q619_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q619_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q619_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q619_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q620": {
+  "label": "\"Forceful\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q621_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q621_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q621_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q621_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q622": {
+  "label": "\"Forceless\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q623_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q623_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q623_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q623_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q624": {
+  "label": "\"Self-confident\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q625_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q625_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q625_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q625_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q626": {
+  "label": "\"Shy\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q627_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q627_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q627_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q627_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q628": {
+  "label": "\"Tender\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q629_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q629_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q629_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q629_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q630": {
+  "label": "\"Ruthless\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q631_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q631_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q631_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q631_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q632": {
+  "label": "\"Sympathetic\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q633_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q633_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q633_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q633_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q634": {
+  "label": "\"Unsympathetic\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q635_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q635_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q635_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q635_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q660": {
+  "label": "\"Self-disciplined\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q661_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q661_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q661_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q661_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q636": {
+  "label": "\"Kind\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q637_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q637_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q637_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q637_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q638": {
+  "label": "\"Cruel\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q639_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q639_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q639_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q639_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q640": {
+  "label": "\"Soft-hearted\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q641_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q641_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q641_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q641_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q642": {
+  "label": "\"Iron-hearted\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q643_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q643_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q643_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q643_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q644": {
+  "label": "\"Charitable\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q645_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q645_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q645_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q645_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q646": {
+  "label": "\"Uncharitable\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q647_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q647_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q647_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q647_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q648": {
+  "label": "\"Organized\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q649_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q649_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q649_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q649_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q650": {
+  "label": "\"Disorganized\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q651_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q651_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q651_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q651_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q652": {
+  "label": "\"Tidy\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q653_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q653_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q653_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q653_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q654": {
+  "label": "\"Untidy\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q655_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q655_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q655_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q655_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q662": {
+  "label": "\"Undisciplined\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q663_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q663_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q663_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q663_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q664": {
+  "label": "\"Reliable\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q665_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q665_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q665_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q665_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q656": {
+  "label": "\"Systematic\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q657_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q657_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q657_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q657_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q658": {
+  "label": "\"Unsystematic\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q659_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q659_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q659_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q659_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q666": {
+  "label": "\"Unreliable\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q667_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q667_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q667_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q667_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q668": {
+  "label": "\"Philosophical\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q669_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q669_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q669_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q669_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q670": {
+  "label": "\"Unphilosophical\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q671_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q671_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q671_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q671_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q672": {
+  "label": "\"Literary\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q673_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q673_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q673_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q673_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q674": {
+  "label": "\"Unliterary\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q675_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q675_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q675_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q675_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q676": {
+  "label": "\"Imaginative\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q677_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q677_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q677_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q677_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q678": {
+  "label": "\"Unimaginative\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q679_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q679_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q679_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q679_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q680": {
+  "label": "\"Inquisitive\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q681_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q681_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q681_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q681_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q682": {
+  "label": "\"Uninquisitive\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q683_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q683_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q683_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q683_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q684": {
+  "label": "\"Reflective\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q685_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q685_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q685_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q685_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q686": {
+  "label": "\"Unreflective\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q687_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q687_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q687_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q687_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q688": {
+  "label": "\"Worrying\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q689_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q689_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q689_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q689_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q690": {
+  "label": "\"Unworrying\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q691_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q691_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q691_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q691_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q692": {
+  "label": "\"Tense\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q693_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q693_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q693_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q693_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q694": {
+  "label": "\"Relaxed\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q695_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q695_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q695_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q695_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q696": {
+  "label": "\"Anxious\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q697_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q697_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q697_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q697_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q698": {
+  "label": "\"Unanxious\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q699_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q699_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q699_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q699_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q702": {
+  "label": "\"At ease\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q703_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q703_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q703_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q703_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q704": {
+  "label": "\"Fretful\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q705_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q705_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q705_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q705_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q706": {
+  "label": "\"Calm\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q707_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q707_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q707_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q707_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q616": {
+  "label": "\"Self-assured\"",
+  "values": {
+   "1": "Me",
+   "2": "Not Me"
+  }
+ },
+ "Q617_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q617_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q617_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q617_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q722_13": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_14": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_15": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_16": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_17": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_18": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_19": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_20": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q722_21": {
+  "label": "In the follwoing task you have been randomly paired with another person, whom we will refer to as the other. This other person is someone you do not know and will remain mutually anonymous. All of your choices are completely confidential. You will be making a series of decisions about allocating resources between you and this other person. For each of the following questions, please indicate the distribution you prefer most by clicking the respective position along the midline. You can only make one mark for each question.Your decisions will yield money for both yourself and the other person. In the example below, a person has chosen to distribute money so that s/he receives 50 dollars, while the anonymous other person receives 40 dollars.\n There are no right or wrong answers, this is all about personal preferences. After you have made your decision, click on the distribution of money on the slide. As you can see, your choices will influence both the amount of money you receive as well as the amount of money"
+ },
+ "Q723_13": {
+  "label": "Q723 - Region #1"
+ },
+ "Q723_14": {
+  "label": "Q723 - Region #2"
+ },
+ "Q723_15": {
+  "label": "Q723 - Region #3"
+ },
+ "Q723_16": {
+  "label": "Q723 - Region #4"
+ },
+ "Q723_17": {
+  "label": "Q723 - Region #5"
+ },
+ "Q723_18": {
+  "label": "Q723 - Region #6"
+ },
+ "Q723_19": {
+  "label": "Q723 - Region #7"
+ },
+ "Q723_20": {
+  "label": "Q723 - Region #8"
+ },
+ "Q723_21": {
+  "label": "Q723 - Region #9"
+ },
+ "Q724_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q724_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q724_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q724_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q725_13": {
+  "label": "Q725 - Region #1"
+ },
+ "Q725_14": {
+  "label": "Q725 - Region #2"
+ },
+ "Q725_15": {
+  "label": "Q725 - Region #3"
+ },
+ "Q725_16": {
+  "label": "Q725 - Region #4"
+ },
+ "Q725_17": {
+  "label": "Q725 - Region #5"
+ },
+ "Q725_18": {
+  "label": "Q725 - Region #6"
+ },
+ "Q725_19": {
+  "label": "Q725 - Region #7"
+ },
+ "Q725_20": {
+  "label": "Q725 - Region #8"
+ },
+ "Q725_21": {
+  "label": "Q725 - Region #9"
+ },
+ "Q726_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q726_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q726_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q726_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q727_13": {
+  "label": "Q727 - Region #1"
+ },
+ "Q727_14": {
+  "label": "Q727 - Region #2"
+ },
+ "Q727_15": {
+  "label": "Q727 - Region #3"
+ },
+ "Q727_16": {
+  "label": "Q727 - Region #4"
+ },
+ "Q727_17": {
+  "label": "Q727 - Region #5"
+ },
+ "Q727_18": {
+  "label": "Q727 - Region #6"
+ },
+ "Q727_19": {
+  "label": "Q727 - Region #7"
+ },
+ "Q727_20": {
+  "label": "Q727 - Region #8"
+ },
+ "Q727_21": {
+  "label": "Q727 - Region #9"
+ },
+ "Q728_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q728_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q728_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q728_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q729_13": {
+  "label": "Q729 - Region #1"
+ },
+ "Q729_14": {
+  "label": "Q729 - Region #2"
+ },
+ "Q729_15": {
+  "label": "Q729 - Region #3"
+ },
+ "Q729_16": {
+  "label": "Q729 - Region #4"
+ },
+ "Q729_17": {
+  "label": "Q729 - Region #5"
+ },
+ "Q729_18": {
+  "label": "Q729 - Region #6"
+ },
+ "Q729_19": {
+  "label": "Q729 - Region #7"
+ },
+ "Q729_20": {
+  "label": "Q729 - Region #8"
+ },
+ "Q729_21": {
+  "label": "Q729 - Region #9"
+ },
+ "Q730_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q730_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q730_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q730_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q731_13": {
+  "label": "Q731 - Region #1"
+ },
+ "Q731_14": {
+  "label": "Q731 - Region #2"
+ },
+ "Q731_15": {
+  "label": "Q731 - Region #3"
+ },
+ "Q731_16": {
+  "label": "Q731 - Region #4"
+ },
+ "Q731_17": {
+  "label": "Q731 - Region #5"
+ },
+ "Q731_18": {
+  "label": "Q731 - Region #6"
+ },
+ "Q731_19": {
+  "label": "Q731 - Region #7"
+ },
+ "Q731_20": {
+  "label": "Q731 - Region #8"
+ },
+ "Q731_21": {
+  "label": "Q731 - Region #9"
+ },
+ "Q732_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q732_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q732_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q732_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q733_13": {
+  "label": "Q733 - Region #1"
+ },
+ "Q733_14": {
+  "label": "Q733 - Region #2"
+ },
+ "Q733_15": {
+  "label": "Q733 - Region #3"
+ },
+ "Q733_16": {
+  "label": "Q733 - Region #4"
+ },
+ "Q733_17": {
+  "label": "Q733 - Region #5"
+ },
+ "Q733_18": {
+  "label": "Q733 - Region #6"
+ },
+ "Q733_19": {
+  "label": "Q733 - Region #7"
+ },
+ "Q733_20": {
+  "label": "Q733 - Region #8"
+ },
+ "Q733_21": {
+  "label": "Q733 - Region #9"
+ },
+ "Q734_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q734_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q734_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q734_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q712_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q712_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q712_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q712_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q715_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q715_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q715_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q715_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q718_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q718_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q718_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q718_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q721_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q721_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q721_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q721_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Device": {
+  "label": "To conclude, please answer these final questions:\n\nWhich kind of device did you use while participating in this study?",
+  "values": {
+   "1": "Smartphone",
+   "2": "Tablet",
+   "3": "Laptop",
+   "4": "Computer"
+  }
+ },
+ "Navigate": {
+  "label": "How did you navigate among choices?",
+  "values": {
+   "1": "By touchpad",
+   "2": "By mouse",
+   "3": "Other"
+  }
+ },
+ "Edu": {
+  "label": "What is the highest level of education you have attained?",
+  "values": {
+   "1": "Some high school",
+   "2": "High school degree",
+   "3": "Some college",
+   "4": "Bachelor's degree",
+   "5": "Master's degree",
+   "6": "PhD"
+  }
+ },
+ "Gender": {
+  "label": "What is your gender?",
+  "values": {
+   "1": "Male",
+   "2": "Female",
+   "3": "Other"
+  }
+ },
+ "Age": {
+  "label": "What is your age?"
+ },
+ "Native": {
+  "label": "Is English your native language?",
+  "values": {
+   "1": "Yes",
+   "2": "No"
+  }
+ },
+ "Q223": {
+  "label": "It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study.\n\nI put forth ____ effort towards this study.",
+  "values": {
+   "1": "almost no",
+   "2": "very little",
+   "3": "some",
+   "4": "quite a bit",
+   "5": "a lot of"
+  }
+ },
+ "Q224": {
+  "label": "Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty!\n\n\n\nI gave this study ___ attention.",
+  "values": {
+   "1": "almost no",
+   "2": "very little of my",
+   "3": "some of my",
+   "4": "most of my",
+   "5": "my full"
+  }
+ },
+ "Q225": {
+  "label": "In your honest opinion, should we use your data in our analyses?\n(Again your response will not affect your compensation.)",
+  "values": {
+   "1": "yes",
+   "2": "no"
+  }
+ },
+ "co_TG_Close_Gift": {
+  "label": ""
+ },
+ "co_TG_Close_books": {
+  "label": ""
+ },
+ "co_TG_Close_Dollars": {
+  "label": ""
+ },
+ "co_TG_Close_Candy": {
+  "label": ""
+ },
+ "co_TG_Close_Apples": {
+  "label": ""
+ },
+ "co_TG_Close_Pencils": {
+  "label": ""
+ },
+ "co_TG_Close_Stamp": {
+  "label": ""
+ },
+ "co_TG_Close_Pizza": {
+  "label": ""
+ },
+ "co_TG_Close_cookies": {
+  "label": ""
+ },
+ "co_TG_close_days": {
+  "label": ""
+ },
+ "co_TG_close_cents": {
+  "label": ""
+ },
+ "co_TG_close_hours": {
+  "label": ""
+ },
+ "co_TG_close_tickets": {
+  "label": ""
+ },
+ "co_TG_close_bags": {
+  "label": ""
+ },
+ "co_TG_Close_Bitcoins": {
+  "label": ""
+ },
+ "c_gift": {
+  "label": ""
+ },
+ "c_book": {
+  "label": ""
+ },
+ "c_dollar": {
+  "label": ""
+ },
+ "c_candy": {
+  "label": ""
+ },
+ "c_apple": {
+  "label": ""
+ },
+ "c_pencil": {
+  "label": ""
+ },
+ "c_stamp": {
+  "label": ""
+ },
+ "c_pizza": {
+  "label": ""
+ },
+ "c_cookie": {
+  "label": ""
+ },
+ "c_days": {
+  "label": ""
+ },
+ "c_cents": {
+  "label": ""
+ },
+ "c_hour": {
+  "label": ""
+ },
+ "c_ticket": {
+  "label": ""
+ },
+ "c_tea": {
+  "label": ""
+ },
+ "c_bitcoin": {
+  "label": ""
+ },
+ "mean_accuracy": {
+  "label": ""
+ },
+ "total_sent": {
+  "label": ""
+ },
+ "total_acc": {
+  "label": ""
+ },
+ "SCC_one_rev": {
+  "label": ""
+ },
+ "SCC_two_rev": {
+  "label": ""
+ },
+ "SCC_three_rev": {
+  "label": ""
+ },
+ "SCC_four_rev": {
+  "label": ""
+ },
+ "SCC_five_rev": {
+  "label": ""
+ },
+ "SCC_seven_rev": {
+  "label": ""
+ },
+ "SCC_eight_rev": {
+  "label": ""
+ },
+ "SCC_nine_rev": {
+  "label": ""
+ },
+ "SCC_ten_rev": {
+  "label": ""
+ },
+ "SCC_twelve_rev": {
+  "label": ""
+ },
+ "SCC_Scale": {
+  "label": ""
+ },
+ "ext1": {
+  "label": ""
+ },
+ "ext2": {
+  "label": ""
+ },
+ "ext3": {
+  "label": ""
+ },
+ "ext4": {
+  "label": ""
+ },
+ "ext5": {
+  "label": ""
+ },
+ "agr1": {
+  "label": ""
+ },
+ "agr2": {
+  "label": ""
+ },
+ "agr3": {
+  "label": ""
+ },
+ "agr4": {
+  "label": ""
+ },
+ "agr5": {
+  "label": ""
+ },
+ "cons1": {
+  "label": ""
+ },
+ "cons2": {
+  "label": ""
+ },
+ "cons3": {
+  "label": ""
+ },
+ "cons4": {
+  "label": ""
+ },
+ "cons5": {
+  "label": ""
+ },
+ "neu1": {
+  "label": ""
+ },
+ "neu2": {
+  "label": ""
+ },
+ "neu3": {
+  "label": ""
+ },
+ "neu5": {
+  "label": ""
+ },
+ "op1": {
+  "label": ""
+ },
+ "op2": {
+  "label": ""
+ },
+ "op3": {
+  "label": ""
+ },
+ "op4": {
+  "label": ""
+ },
+ "op5": {
+  "label": ""
+ },
+ "c1": {
+  "label": ""
+ },
+ "c2": {
+  "label": ""
+ },
+ "c3": {
+  "label": ""
+ },
+ "c4": {
+  "label": ""
+ },
+ "c5": {
+  "label": ""
+ },
+ "c6": {
+  "label": ""
+ },
+ "c7": {
+  "label": ""
+ },
+ "c8": {
+  "label": ""
+ },
+ "c9": {
+  "label": ""
+ },
+ "c10": {
+  "label": ""
+ },
+ "c11": {
+  "label": ""
+ },
+ "c12": {
+  "label": ""
+ },
+ "c13": {
+  "label": ""
+ },
+ "c14": {
+  "label": ""
+ },
+ "c15": {
+  "label": ""
+ },
+ "c16": {
+  "label": ""
+ },
+ "c17": {
+  "label": ""
+ },
+ "c18": {
+  "label": ""
+ },
+ "c20": {
+  "label": ""
+ },
+ "c21": {
+  "label": ""
+ },
+ "c22": {
+  "label": ""
+ },
+ "c23": {
+  "label": ""
+ },
+ "c24": {
+  "label": ""
+ },
+ "c25": {
+  "label": ""
+ },
+ "consistency_mean": {
+  "label": ""
+ },
+ "sl_one_me_1": {
+  "label": ""
+ },
+ "sl_one_me_2": {
+  "label": ""
+ },
+ "sl_one_me_3": {
+  "label": ""
+ },
+ "sl_one_me_4": {
+  "label": ""
+ },
+ "sl_one_me_5": {
+  "label": ""
+ },
+ "sl_one_me_6": {
+  "label": ""
+ },
+ "sl_one_me_7": {
+  "label": ""
+ },
+ "sl_one_me_8": {
+  "label": ""
+ },
+ "sl_one_me_9": {
+  "label": ""
+ },
+ "sl_one_ot_1": {
+  "label": ""
+ },
+ "sl_one_ot_2": {
+  "label": ""
+ },
+ "sl_one_ot_3": {
+  "label": ""
+ },
+ "sl_one_ot_4": {
+  "label": ""
+ },
+ "sl_one_ot_5": {
+  "label": ""
+ },
+ "sl_one_ot_6": {
+  "label": ""
+ },
+ "sl_one_ot_7": {
+  "label": ""
+ },
+ "sl_one_ot_8": {
+  "label": ""
+ },
+ "sl_one_ot_9": {
+  "label": ""
+ },
+ "sl_two_me_1": {
+  "label": ""
+ },
+ "sl_two_me_2": {
+  "label": ""
+ },
+ "sl_two_me_3": {
+  "label": ""
+ },
+ "sl_two_me_4": {
+  "label": ""
+ },
+ "sl_two_me_5": {
+  "label": ""
+ },
+ "sl_two_me_6": {
+  "label": ""
+ },
+ "sl_two_me_7": {
+  "label": ""
+ },
+ "sl_two_me_8": {
+  "label": ""
+ },
+ "sl_two_me_9": {
+  "label": ""
+ },
+ "sl_two_ot_1": {
+  "label": ""
+ },
+ "sl_two_ot_2": {
+  "label": ""
+ },
+ "sl_two_ot_3": {
+  "label": ""
+ },
+ "sl_two_ot_4": {
+  "label": ""
+ },
+ "sl_two_ot_5": {
+  "label": ""
+ },
+ "sl_two_ot_6": {
+  "label": ""
+ },
+ "sl_two_ot_7": {
+  "label": ""
+ },
+ "sl_two_ot_8": {
+  "label": ""
+ },
+ "sl_two_ot_9": {
+  "label": ""
+ },
+ "sl_three_me_1": {
+  "label": ""
+ },
+ "sl_three_me_2": {
+  "label": ""
+ },
+ "sl_three_me_3": {
+  "label": ""
+ },
+ "sl_three_me_4": {
+  "label": ""
+ },
+ "sl_three_me_5": {
+  "label": ""
+ },
+ "sl_three_me_6": {
+  "label": ""
+ },
+ "sl_three_me_7": {
+  "label": ""
+ },
+ "sl_three_me_8": {
+  "label": ""
+ },
+ "sl_three_me_9": {
+  "label": ""
+ },
+ "sl_three_ot_1": {
+  "label": ""
+ },
+ "sl_three_ot_2": {
+  "label": ""
+ },
+ "sl_three_ot_3": {
+  "label": ""
+ },
+ "sl_three_ot_4": {
+  "label": ""
+ },
+ "sl_three_ot_5": {
+  "label": ""
+ },
+ "sl_three_ot_6": {
+  "label": ""
+ },
+ "sl_three_ot_7": {
+  "label": ""
+ },
+ "sl_three_ot_8": {
+  "label": ""
+ },
+ "sl_three_ot_9": {
+  "label": ""
+ },
+ "sl_four_me_1": {
+  "label": ""
+ },
+ "sl_four_me_2": {
+  "label": ""
+ },
+ "sl_four_me_3": {
+  "label": ""
+ },
+ "sl_four_me_4": {
+  "label": ""
+ },
+ "sl_four_me_5": {
+  "label": ""
+ },
+ "sl_four_me_6": {
+  "label": ""
+ },
+ "sl_four_me_7": {
+  "label": ""
+ },
+ "sl_four_me_8": {
+  "label": ""
+ },
+ "sl_four_me_9": {
+  "label": ""
+ },
+ "sl_four_ot_1": {
+  "label": ""
+ },
+ "sl_four_ot_2": {
+  "label": ""
+ },
+ "sl_four_ot_3": {
+  "label": ""
+ },
+ "sl_four_ot_4": {
+  "label": ""
+ },
+ "sl_four_ot_5": {
+  "label": ""
+ },
+ "sl_four_ot_6": {
+  "label": ""
+ },
+ "sl_four_ot_7": {
+  "label": ""
+ },
+ "sl_four_ot_8": {
+  "label": ""
+ },
+ "sl_four_ot_9": {
+  "label": ""
+ },
+ "sl_five_me_1": {
+  "label": ""
+ },
+ "sl_five_me_2": {
+  "label": ""
+ },
+ "sl_five_me_3": {
+  "label": ""
+ },
+ "sl_five_me_4": {
+  "label": ""
+ },
+ "sl_five_me_5": {
+  "label": ""
+ },
+ "sl_five_me_6": {
+  "label": ""
+ },
+ "sl_five_me_7": {
+  "label": ""
+ },
+ "sl_five_me_8": {
+  "label": ""
+ },
+ "sl_five_me_9": {
+  "label": ""
+ },
+ "sl_five_ot_1": {
+  "label": ""
+ },
+ "sl_five_ot_2": {
+  "label": ""
+ },
+ "sl_five_ot_3": {
+  "label": ""
+ },
+ "sl_five_ot_4": {
+  "label": ""
+ },
+ "sl_five_ot_5": {
+  "label": ""
+ },
+ "sl_five_ot_6": {
+  "label": ""
+ },
+ "sl_five_ot_7": {
+  "label": ""
+ },
+ "sl_five_ot_8": {
+  "label": ""
+ },
+ "sl_five_ot_9": {
+  "label": ""
+ },
+ "sl_six_me_1": {
+  "label": ""
+ },
+ "sl_six_me_2": {
+  "label": ""
+ },
+ "sl_six_me_3": {
+  "label": ""
+ },
+ "sl_six_me_4": {
+  "label": ""
+ },
+ "sl_six_me_5": {
+  "label": ""
+ },
+ "sl_six_me_6": {
+  "label": ""
+ },
+ "sl_six_me_7": {
+  "label": ""
+ },
+ "sl_six_me_8": {
+  "label": ""
+ },
+ "sl_six_me_9": {
+  "label": ""
+ },
+ "sl_six_ot_1": {
+  "label": ""
+ },
+ "sl_six_ot_2": {
+  "label": ""
+ },
+ "sl_six_ot_3": {
+  "label": ""
+ },
+ "sl_six_ot_4": {
+  "label": ""
+ },
+ "sl_six_ot_5": {
+  "label": ""
+ },
+ "sl_six_ot_6": {
+  "label": ""
+ },
+ "sl_six_ot_7": {
+  "label": ""
+ },
+ "sl_six_ot_8": {
+  "label": ""
+ },
+ "sl_six_ot_9": {
+  "label": ""
+ },
+ "as": {
+  "label": ""
+ },
+ "ao": {
+  "label": ""
+ },
+ "aomin": {
+  "label": ""
+ },
+ "asmin": {
+  "label": ""
+ },
+ "aomin_to_asmin": {
+  "label": ""
+ },
+ "animal_count": {
+  "label": ""
+ },
+ "vegetable_count": {
+  "label": ""
+ },
+ "M_count": {
+  "label": ""
+ },
+ "S_count": {
+  "label": ""
+ },
+ "total_word_count": {
+  "label": ""
+ },
+ "log_word_count": {
+  "label": ""
+ },
+ "recall_dif_gift": {
+  "label": ""
+ },
+ "recall_dif_book": {
+  "label": ""
+ },
+ "recall_dif_dollar": {
+  "label": ""
+ },
+ "recall_dif_candy": {
+  "label": ""
+ },
+ "recall_dif_apple": {
+  "label": ""
+ },
+ "recall_dif_pencils": {
+  "label": ""
+ },
+ "recall_dif_pizza": {
+  "label": ""
+ },
+ "recall_dif_cookie": {
+  "label": ""
+ },
+ "recall_dif_days": {
+  "label": ""
+ },
+ "recall_dif_cents": {
+  "label": ""
+ },
+ "recall_dif_hours": {
+  "label": ""
+ },
+ "recall_dif_ticket": {
+  "label": ""
+ },
+ "recall_dif_bags": {
+  "label": ""
+ },
+ "recall_dif_bitcoin": {
+  "label": ""
+ },
+ "Zrecall_dif_gift": {
+  "label": "Zscore(recall_dif_gift)"
+ },
+ "Zrecall_dif_book": {
+  "label": "Zscore(recall_dif_book)"
+ },
+ "Zrecall_dif_dollar": {
+  "label": "Zscore(recall_dif_dollar)"
+ },
+ "Zrecall_dif_candy": {
+  "label": "Zscore(recall_dif_candy)"
+ },
+ "Zrecall_dif_apple": {
+  "label": "Zscore(recall_dif_apple)"
+ },
+ "Zrecall_dif_pencils": {
+  "label": "Zscore(recall_dif_pencils)"
+ },
+ "Zrecall_dif_pizza": {
+  "label": "Zscore(recall_dif_pizza)"
+ },
+ "Zrecall_dif_cookie": {
+  "label": "Zscore(recall_dif_cookie)"
+ },
+ "Zrecall_dif_days": {
+  "label": "Zscore(recall_dif_days)"
+ },
+ "Zrecall_dif_cents": {
+  "label": "Zscore(recall_dif_cents)"
+ },
+ "Zrecall_dif_hours": {
+  "label": "Zscore(recall_dif_hours)"
+ },
+ "Zrecall_dif_ticket": {
+  "label": "Zscore(recall_dif_ticket)"
+ },
+ "Zrecall_dif_bags": {
+  "label": "Zscore(recall_dif_bags)"
+ },
+ "Zrecall_dif_bitcoin": {
+  "label": "Zscore(recall_dif_bitcoin)"
+ },
+ "recall_dif_total": {
+  "label": ""
+ },
+ "filter_$": {
+  "label": "Q225 = 1 & Native = 1 (FILTER)",
+  "values": {
+   "0": "Not Selected",
+   "1": "Selected"
+  }
+ }
+}

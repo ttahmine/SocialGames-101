@@ -1,0 +1,475 @@
+{
+ "Status": {
+  "label": "Response Type",
+  "values": {
+   "0": "IP Address",
+   "1": "Survey Preview",
+   "2": "Survey Test",
+   "4": "Imported",
+   "8": "Spam",
+   "9": "Survey Preview Spam",
+   "12": "Imported Spam",
+   "16": "Offline",
+   "17": "Offline Survey Preview",
+   "32": "EX",
+   "40": "EX Spam",
+   "48": "EX Offline"
+  }
+ },
+ "Progress": {
+  "label": "Progress"
+ },
+ "Duration__in_seconds_": {
+  "label": "Duration (in seconds)"
+ },
+ "Finished": {
+  "label": "Finished",
+  "values": {
+   "0": "False",
+   "1": "True"
+  }
+ },
+ "DistributionChannel": {
+  "label": "Distribution Channel"
+ },
+ "UserLanguage": {
+  "label": "User Language"
+ },
+ "Q27": {
+  "label": "Çalışma Hakkında Bilgilendirme\n\n \n\nAraştırmanın amacı: Bu çalışma, kişiler arası etkileşimlerde kaynak paylaşma biçimlerini incelemektedir. Bu çalışmada sizden varsayımsal olarak bazı kaynaklara sahip olduğunuzu düşünmenizi ve bu kaynakları kendiniz ve başka bir kişi arasında bölüştürmenizi isteyeceğiz. Kaynak paylaşma görevinden sonra, sizden gerçekleştirdiğiniz görev ve paylaştırma yaptığınız kişi ile ilgili düşüncelerinizi ve tutumlarınızı değerlendiren soruları yanıtlamanızı isteyeceğiz. Bu çalışma yaklaşık olarak 5-7 dakika sürecektir. \n\n \n\nSüreç: Çalışmaya katılımı onayladığınız durumda öncelikle kaynak paylaşımı görevi ile ilgili bilgilendirileceksiniz. Daha sonra katılımcıları gruplara ayırmak için size renk ve şekil tercihleri ile ilgili iki soru yöneltilecektir. Bu sorulara verdiğiniz cevaplara göre sizinle aynı gruba ve sizden farklı gruplara atanan kişilerle kaynak dağılımı görevini tamamlamanız i",
+  "values": {
+   "1": "Evet, 18 yaşında veya daha büyüğüm ve bu araştırmanın bir parçası olmak istiyorum.",
+   "2": "Hayır, bu araştırmaya katılmak istemiyorum."
+  }
+ },
+ "Overview_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Overview_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Overview_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Overview_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "PD_ID_Inst_T_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "PD_ID_Inst_T_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "PD_ID_Inst_T_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "PD_ID_Inst_T_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q62": {
+  "label": "Aşağıdaki soru kaynak paylaşımı görevini ne derece anladığınızı ölçmek için sorulmuştur.\nŞu iki durumda sizin kazancınız ne olur:\n\na) ikiniz de 1000 liranın tamamını diğerinize vermeyi seçerseniz\n\nb) ikiniz de 1000 liranın tamamını kendinizde tutmaya karar verirseniz\n\n\nLütfen hem (a) hem de (b) şıkkı için doğru olan cevabı seçiniz:",
+  "values": {
+   "1": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.",
+   "2": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım.",
+   "4": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.",
+   "5": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım."
+  }
+ },
+ "Q64_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q64_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q64_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q64_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q65": {
+  "label": "Aşağıdaki soru kaynak paylaşımı görevini ne derece anladığınızı ölçmek için sorulmuştur.\r\n\r\nŞu iki durumda sizin kazancınız ne olur:\na) ikiniz de 1000 liranın tamamını diğerinize vermeyi seçerseniz b) ikiniz de 1000 liranın tamamını kendinizde tutmaya karar verirseniz \n Lütfen hem (a) hem de (b) şıkkı için doğru olan cevabı seçiniz:",
+  "values": {
+   "1": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.",
+   "2": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım.",
+   "4": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.",
+   "5": "(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım.\n(b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım."
+  }
+ },
+ "Q86_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q86_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q86_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q86_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "own_shape": {
+  "label": "Aşağıdaki şekillerden hangisini tercih edersiniz?",
+  "values": {
+   "1": "a",
+   "2": "b"
+  }
+ },
+ "own_color": {
+  "label": "Aşağıdaki renklerden hangisini tercih edersiniz?",
+  "values": {
+   "1": "Yeşil",
+   "2": "Mavi"
+  }
+ },
+ "Q87_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q87_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q87_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q87_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Contribution_BT_1": {
+  "label": "Aşağıdaki paylaşım sizinle \"Mavi Üçgenler\" grubundan bir kişi arasındadır.  \n\n \n\n\"Mavi Üçgenler\" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1"
+ },
+ "Contribution_BC_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Contribution_BC_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Contribution_BC_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Contribution_BC_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q60_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q60_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q60_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q60_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Contribution_GT_1": {
+  "label": "Aşağıdaki paylaşım sizinle \"Yeşil Üçgenler\" grubundaki bir kişi arasındadır. \n\n\n\"Yeşil Üçgenler\" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1"
+ },
+ "ContributionT_BC_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "ContributionT_BC_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "ContributionT_BC_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "ContributionT_BC_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q62_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q62_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q62_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q62_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Contribution_GS_1": {
+  "label": "Aşağıdaki paylaşım sizinle \"Yeşil Kareler\" grubundaki bir kişi arasındadır. \n\n \n\n\"Yeşil Kareler\" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1"
+ },
+ "ContributionT_WL_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "ContributionT_WL_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "ContributionT_WL_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "ContributionT_WL_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q64_First_Click.0": {
+  "label": "Timing - First Click"
+ },
+ "Q64_Last_Click.0": {
+  "label": "Timing - Last Click"
+ },
+ "Q64_Page_Submit.0": {
+  "label": "Timing - Page Submit"
+ },
+ "Q64_Click_Count.0": {
+  "label": "Timing - Click Count"
+ },
+ "Contribution_BS_1": {
+  "label": "Aşağıdaki paylaşım sizinle \"Mavi Kareler\" grubundaki bir kişi arasındadır . \n\n \n\n\"Mavi Kareler\" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1"
+ },
+ "ContributionT_WC_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "ContributionT_WC_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "ContributionT_WC_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "ContributionT_WC_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Q66_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q66_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q66_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q66_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Closeness_GS": {
+  "label": "Lütfen aşağıdaki çember çiftleri arasında sizinle \"Yeşil Kareler\" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",
+  "values": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7"
+  }
+ },
+ "Closeness_T_NL_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Closeness_T_NL_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Closeness_T_NL_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Closeness_T_NL_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Closeness_GT": {
+  "label": "Lütfen aşağıdaki çember çiftleri arasında sizinle \"Yeşil Üçgenler\" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",
+  "values": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7"
+  }
+ },
+ "Closeness_T_BL_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Closeness_T_BL_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Closeness_T_BL_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Closeness_T_BL_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Closeness_BS": {
+  "label": "Lütfen aşağıdaki çember çiftleri arasında sizinle \"Mavi Kareler\" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",
+  "values": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7"
+  }
+ },
+ "Closeness_T_WL_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Closeness_T_WL_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Closeness_T_WL_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Closeness_T_WL_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "Closeness_BT": {
+  "label": "Lütfen aşağıdaki çember çiftleri arasında sizinle \"Mavi Üçgenler\" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",
+  "values": {
+   "1": "1",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7"
+  }
+ },
+ "Closeness_T_WC_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Closeness_T_WC_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Closeness_T_WC_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Closeness_T_WC_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "SCC_1": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kendime ilişkin inançlarım sıklıkla birbiriyle çatışır.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_2": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kendim hakkında bir gün bir görüş, başka bir gün ise farklı bir görüşüm olabilir.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_3": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Nasıl bir kişi olduğumu merak etmekle çok zaman geçiririm.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_4": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Bazen, gerçekten göründüğüm gibi birisi olmadığımı hissediyorum.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_5": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Geçmişte nasıl bir kişi olduğumu düşündüğümde, gerçekte nasıl biri olduğumdan emin değilim.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_6": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kişiliğimin farklı yönleri arasında pek çelişki yoktur.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_7": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Bazen başkalarını kendimi tanıdığımdan daha iyi tanıdığımı düşünüyorum",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_8": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kendim hakkındaki görüşlerim çok sık değişiyor gibi.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_9": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kişiliğimi nasıl tanımladığım sorulsa, yapacağım tanım bir günden diğerine değişebilir.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_10": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - İstesem bile başka birine, gerçekten nasıl biri olduğumu anlatabileceğimi sanmıyorum.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_11": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Genelde, kim ve nasıl bir kişi olduğum konusundaki görüşlerim açıktır.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "SCC_12": {
+  "label": "Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Benim için, bir konu hakkında karara varmak oldukça güç, çünkü ne istediğimi gerçekten bilmiyorum.",
+  "values": {
+   "1": "1\nKesinlikle Katılmıyorum",
+   "2": "2\nKatılmıyorum\n",
+   "9": "3\nNe Katılıyorum Ne Katılmıyorum\n",
+   "4": "4\nKatılıyorum\n",
+   "5": "5\nKesinlikle \nKatılıyorum"
+  }
+ },
+ "age": {
+  "label": "Kaç yaşındasınız?"
+ },
+ "gender": {
+  "label": "Cinsiyetinizi işaretleyiniz. - Selected Choice",
+  "values": {
+   "1": "Female",
+   "2": "Male",
+   "3": "Other"
+  }
+ },
+ "gender_3_TEXT": {
+  "label": "Cinsiyetinizi işaretleyiniz. - Diğer - Text"
+ }
+}

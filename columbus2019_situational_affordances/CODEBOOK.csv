@@ -1,0 +1,15 @@
+Field,Meaning in this study,Source
+participant_id,"SA_ followed by the participant's row (4 digits) in the authors' data file.",Row of data_study2.csv
+session_status,"complete for everyone: only people with the transfer, both belief bounds and all eleven conditional transfers are kept.",
+treatment,"The version of the game: stock_high, stock_low, stock_unframed (stock market game) or community_high, community_low, community_unframed (community game), with a sentence that stresses conflict, no conflict, or neither.",Decision_1 to Decision_1_5 (the one that is filled)
+role,"player.",Qualtrics File.qsf
+game,"1: the one transfer. 2: the conditional transfers (strategy method).",Qualtrics File.qsf
+stage,"transfer: the transfer. belief: the belief interval about the other person's transfer (not a game decision). conditional: the transfer for one possible transfer of the other person.",Qualtrics File.qsf
+round,"For conditional rows: 1 to 11, for an other-person transfer of 0 to 10 €.",Preferences_1..11 or Preferences_1_1..11_1
+response_order,"0: the transfer. 1 to 11: the conditional transfers. Empty for the belief row.",
+question_id,"Source variable: Decision_1..Decision_1_5, Q7_Q8 (belief) or Preferences_k / Preferences_k_1.",Codebook Study 2.xlsx
+question,"The screen text, from the Qualtrics file with the HTML removed. For conditional rows: the slider label.",Qualtrics File.qsf
+response_set,"0 to 10 €.",Qualtrics File.qsf
+response,"Euros transferred; for the belief row bound_1 (minimum) and bound_2 (maximum).","Decision_*, Q7, Q8, Preferences_*"
+age,"Age in years; empty when not a number.",Age
+gender,"male, female or other.",Gender (1 man, 2 woman, 3 other)

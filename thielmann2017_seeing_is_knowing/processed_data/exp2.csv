@@ -1,0 +1,250 @@
+participant_id,session_status,treatment,role,game,stage,response_order,question_id,question,response_set,response
+SK2_001,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_001,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,6
+SK2_003,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_003,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,7
+SK2_005,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_005,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_007,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,5
+SK2_007,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_009,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_009,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_011,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,10
+SK2_011,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_013,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","1,00"
+SK2_013,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_015,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_015,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_017,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_017,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_019,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_019,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_021,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_021,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_023,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_023,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_025,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,5
+SK2_025,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_027,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,7
+SK2_027,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_029,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_029,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_031,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_031,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_033,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_033,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,4
+SK2_035,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,2
+SK2_035,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","5,00"
+SK2_037,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,11
+SK2_037,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_039,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_039,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_041,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,7
+SK2_041,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_043,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_043,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,11
+SK2_045,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,11
+SK2_045,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_047,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_047,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_049,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_049,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_051,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","5,00"
+SK2_051,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,10
+SK2_053,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_053,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_055,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_055,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_057,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_057,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,7
+SK2_059,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_059,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,50"
+SK2_061,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_061,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_063,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_063,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_065,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_065,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_067,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,11
+SK2_067,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_069,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","1,00"
+SK2_069,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_071,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_071,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_073,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_073,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_075,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,10
+SK2_075,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_077,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,14
+SK2_077,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_079,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_079,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,6
+SK2_081,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_081,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_083,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,3
+SK2_083,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_085,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_085,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_087,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_087,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_089,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,10
+SK2_089,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","3,00"
+SK2_091,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_091,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_093,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_093,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_095,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_095,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_097,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,14
+SK2_097,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","1,00"
+SK2_099,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_099,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_101,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_101,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_103,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_103,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_105,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_105,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_107,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_107,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_109,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_109,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_111,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,13
+SK2_111,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_113,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","1,00"
+SK2_113,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_115,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_115,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_117,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_117,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_119,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_119,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_121,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_121,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_123,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,7
+SK2_123,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_125,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","0,00"
+SK2_125,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,11
+SK2_127,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_127,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_129,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,3
+SK2_129,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","5,00"
+SK2_131,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,2
+SK2_131,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_133,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_133,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","3,00"
+SK2_135,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_135,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_137,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,10
+SK2_137,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","1,50"
+SK2_139,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_139,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,11
+SK2_141,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,6
+SK2_141,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_143,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,9
+SK2_143,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_145,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","5,00"
+SK2_145,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,7
+SK2_147,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_147,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_149,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_149,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_151,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","1,00"
+SK2_151,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_153,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_153,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,10
+SK2_155,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,8
+SK2_155,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,00"
+SK2_157,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","1,00"
+SK2_157,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_159,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_159,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_161,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,6
+SK2_161,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_163,complete,quiz_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,12
+SK2_163,complete,quiz_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","2,50"
+SK2_165,complete,dictator_first,dictator,1,dictator,0,dg,"Ihre Entscheidung
+Wie viel der Ihnen verfügbaren 5,00€ möchten Sie an den/die Andere/n abgeben?","0,00 to 5,00 €","4,00"
+SK2_165,complete,dictator_first,,,quiz,,quiz,Ich habe ___ der 15 Aufgaben richtig beantwortet.,0 to 15,10

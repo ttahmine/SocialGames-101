@@ -1,0 +1,234 @@
+{
+ "Status": {
+  "label": "Response Type",
+  "values": {
+   "0": "IP Address",
+   "1": "Survey Preview",
+   "2": "Survey Test",
+   "4": "Imported",
+   "8": "Spam",
+   "9": "Survey Preview Spam",
+   "12": "Imported Spam",
+   "16": "Offline",
+   "17": "Offline Survey Preview",
+   "32": "EX",
+   "40": "EX Spam",
+   "48": "EX Offline"
+  }
+ },
+ "Progress": {
+  "label": "Progress"
+ },
+ "Duration__in_seconds_": {
+  "label": "Duration (in seconds)"
+ },
+ "Finished": {
+  "label": "Finished",
+  "values": {
+   "0": "False",
+   "1": "True"
+  }
+ },
+ "DistributionChannel": {
+  "label": "Distribution Channel"
+ },
+ "UserLanguage": {
+  "label": "User Language"
+ },
+ "consent": {
+  "label": "CONSENT TO PARTICIPATE IN RESEARCH\n\n\n\nYou are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate.\n\n\n\nThis study asks you to state your allocate resources between yourself and another person.\n\nPlease complete this study on your own time, when you are not rushed, in a quiet place. It will take about 5 minutes to complete. For your participation in this study, you will receive an Amazon payment of $0.50. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withdraw at any time (for whatever reason).\n\n \nAll personal data will be treated as strictly confidential. To allow scientific transparency, anonymized data of this research may be shared with third parties. The submission of responses will be taken as permission to use these in research a",
+  "values": {
+   "1": "Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",
+   "2": "No, I would not like to participate or am ineligible."
+  }
+ },
+ "Q125_1": {
+  "label": "I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $0 to me:",
+  "values": {
+   "1": "0 \nNot at all\n",
+   "2": "1\nVery slightly",
+   "3": "2\nSomewhat\n",
+   "4": "3\nModereate amount",
+   "5": "4\nMuch\n",
+   "6": "5\nVery much\n",
+   "7": "6\nExtremely much"
+  }
+ },
+ "Q125_2": {
+  "label": "I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $1 to me:",
+  "values": {
+   "1": "0 \nNot at all\n",
+   "2": "1\nVery slightly",
+   "3": "2\nSomewhat\n",
+   "4": "3\nModereate amount",
+   "5": "4\nMuch\n",
+   "6": "5\nVery much\n",
+   "7": "6\nExtremely much"
+  }
+ },
+ "Q125_3": {
+  "label": "I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $2 to me:",
+  "values": {
+   "1": "0 \nNot at all\n",
+   "2": "1\nVery slightly",
+   "3": "2\nSomewhat\n",
+   "4": "3\nModereate amount",
+   "5": "4\nMuch\n",
+   "6": "5\nVery much\n",
+   "7": "6\nExtremely much"
+  }
+ },
+ "Q125_4": {
+  "label": "I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $3 to me:",
+  "values": {
+   "1": "0 \nNot at all\n",
+   "2": "1\nVery slightly",
+   "3": "2\nSomewhat\n",
+   "4": "3\nModereate amount",
+   "5": "4\nMuch\n",
+   "6": "5\nVery much\n",
+   "7": "6\nExtremely much"
+  }
+ },
+ "Q125_5": {
+  "label": "I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $4 to me:",
+  "values": {
+   "1": "0 \nNot at all\n",
+   "2": "1\nVery slightly",
+   "3": "2\nSomewhat\n",
+   "4": "3\nModereate amount",
+   "5": "4\nMuch\n",
+   "6": "5\nVery much\n",
+   "7": "6\nExtremely much"
+  }
+ },
+ "Q125_6": {
+  "label": "I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $5 to me;",
+  "values": {
+   "1": "0 \nNot at all\n",
+   "2": "1\nVery slightly",
+   "3": "2\nSomewhat\n",
+   "4": "3\nModereate amount",
+   "5": "4\nMuch\n",
+   "6": "5\nVery much\n",
+   "7": "6\nExtremely much"
+  }
+ },
+ "Q125_7": {
+  "label": "I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $6 to me:",
+  "values": {
+   "1": "0 \nNot at all\n",
+   "2": "1\nVery slightly",
+   "3": "2\nSomewhat\n",
+   "4": "3\nModereate amount",
+   "5": "4\nMuch\n",
+   "6": "5\nVery much\n",
+   "7": "6\nExtremely much"
+  }
+ },
+ "QID493_2": {
+  "label": "Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $1 to me,\n\nI will send back ($0 - $3)"
+ },
+ "QID493_8": {
+  "label": "Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $2 to me,\n\nI will send back ($0 - $6)"
+ },
+ "QID493_9": {
+  "label": "Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $3 to me,\n\nI will send back ($0 - $9)"
+ },
+ "QID493_10": {
+  "label": "Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $4 to me,\n\nI will send back ($0 - $12)"
+ },
+ "QID493_11": {
+  "label": "Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $5 to me,\n\nI will send back ($0 - $15)"
+ },
+ "QID493_12": {
+  "label": "Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $6 to me,\n\nI will send back ($0 - $18)"
+ },
+ "Closeness_manipulati_1": {
+  "label": "In the scale below, please rate to what extent you feel close to [QID449-ChoiceTextEntryValue]. - [QID449-ChoiceTextEntryValue] is...",
+  "values": {
+   "1": "1.\nNot close at all",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Very close"
+  }
+ },
+ "Edu": {
+  "label": "What is the highest level of education you have attained?",
+  "values": {
+   "1": "Some high school",
+   "2": "High school degree",
+   "3": "Some college",
+   "4": "Bachelor's degree",
+   "5": "Master's degree",
+   "6": "PhD"
+  }
+ },
+ "Gender": {
+  "label": "What is your gender?",
+  "values": {
+   "1": "Male",
+   "2": "Female",
+   "3": "Other"
+  }
+ },
+ "Age": {
+  "label": "What is your age?"
+ },
+ "Native": {
+  "label": "Is English your native language?",
+  "values": {
+   "1": "Yes",
+   "2": "No"
+  }
+ },
+ "Q223": {
+  "label": "It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study.\n\nI put forth ____ effort towards this study.",
+  "values": {
+   "1": "almost no",
+   "2": "very little",
+   "3": "some",
+   "4": "quite a bit",
+   "5": "a lot of"
+  }
+ },
+ "Q224": {
+  "label": "Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty!\n\n\n\nI gave this study ___ attention.",
+  "values": {
+   "1": "almost no",
+   "2": "very little of my",
+   "3": "some of my",
+   "4": "most of my",
+   "5": "my full"
+  }
+ },
+ "Q225": {
+  "label": "In your honest opinion, should we use your data in our analyses?\n(Again your response will not affect your compensation.)",
+  "values": {
+   "1": "yes",
+   "2": "no"
+  }
+ },
+ "close": {
+  "label": "close"
+ },
+ "mean_trust": {
+  "label": ""
+ },
+ "return": {
+  "label": ""
+ },
+ "filter_$": {
+  "label": "QID493_2 <= 18 & QID493_8<= 18 & QID493_9 <= 18 & QID493_10 <= 18 & QID493_11 <= 18 & QID493_12 <= 18 (FILTER)",
+  "values": {
+   "0": "Not Selected",
+   "1": "Selected"
+  }
+ }
+}

@@ -1,0 +1,837 @@
+study,column,role,question,answer_labels
+acp_dfg_12,source_row,session,,
+acp_dfg_12,Status,session,Response Type,0=IP Address; 1=Survey Preview; 2=Survey Test; 4=Imported; 8=Spam; 9=Survey Preview Spam; 12=Imported Spam; 16=Offline; 17=Offline Survey Preview; 32=EX; 40=EX Spam; 48=EX Offline
+acp_dfg_12,Progress,session,Progress,
+acp_dfg_12,Duration__in_seconds_,session,Duration (in seconds),
+acp_dfg_12,Finished,session,Finished,0=False; 1=True
+acp_dfg_12,DistributionChannel,session,Distribution Channel,
+acp_dfg_12,UserLanguage,session,User Language,
+acp_dfg_12,consent,consent,"CONSENT TO PARTICIPATE IN RESEARCH You are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate. This study includes a brief problem solving task and several questions that ask you to state your thoughts in situations involving you and another person. Please complete this study on your own time, when you are not rushed, in a quiet place. It will take about 10 minutes to complete. For your participation in this study, you will receive an Amazon payment of $1.00. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withdraw at any time (for whatever reason). All personal data will be treated as strictly confidential. To allow scientific transparency, anonymized data of this research may be shared with third parties. The submission o","1=Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.; 2=No, I would not like to participate or am ineligible."
+acp_dfg_12,Q106_1_46,word_task,Q106 - Yes 1: “Migrant,1=1: “Migrant
+acp_dfg_12,Q106_1_47,word_task,"Q106 - Yes 2: Mother,”","1=2: Mother,”"
+acp_dfg_12,Q106_1_48,word_task,Q106 - Yes 3: Lange’s,1=3: Lange’s
+acp_dfg_12,Q106_1_49,word_task,Q106 - Yes 4: 1936,1=4: 1936
+acp_dfg_12,Q106_1_50,word_task,Q106 - Yes 5: portrait,1=5: portrait
+acp_dfg_12,Q106_1_51,word_task,Q106 - Yes 6: of,1=6: of
+acp_dfg_12,Q106_1_52,word_task,Q106 - Yes 7: Florence,1=7: Florence
+acp_dfg_12,Q106_1_53,word_task,Q106 - Yes 8: Owens,1=8: Owens
+acp_dfg_12,Q106_1_54,word_task,"Q106 - Yes 9: Thompson,","1=9: Thompson,"
+acp_dfg_12,Q106_1_55,word_task,Q106 - Yes 10: whose,1=10: whose
+acp_dfg_12,Q106_1_56,word_task,Q106 - Yes 11: identity,1=11: identity
+acp_dfg_12,Q106_1_57,word_task,Q106 - Yes 12: wasn’t,1=12: wasn’t
+acp_dfg_12,Q106_1_58,word_task,Q106 - Yes 13: known,1=13: known
+acp_dfg_12,Q106_1_59,word_task,Q106 - Yes 14: for,1=14: for
+acp_dfg_12,Q106_1_60,word_task,Q106 - Yes 15: more,1=15: more
+acp_dfg_12,Q106_1_61,word_task,Q106 - Yes 16: than,1=16: than
+acp_dfg_12,Q106_1_62,word_task,Q106 - Yes 17: 40,1=17: 40
+acp_dfg_12,Q106_1_63,word_task,"Q106 - Yes 18: years,","1=18: years,"
+acp_dfg_12,Q106_1_64,word_task,Q106 - Yes 19: shows,1=19: shows
+acp_dfg_12,Q106_1_65,word_task,Q106 - Yes 20: the,1=20: the
+acp_dfg_12,Q106_1_66,word_task,Q106 - Yes 21: rag-shrouded,1=21: rag-shrouded
+acp_dfg_12,Q106_1_67,word_task,Q106 - Yes 22: torso,1=22: torso
+acp_dfg_12,Q106_1_68,word_task,Q106 - Yes 23: and,1=23: and
+acp_dfg_12,Q106_1_69,word_task,Q106 - Yes 24: shining,1=24: shining
+acp_dfg_12,Q106_1_70,word_task,Q106 - Yes 25: face,1=25: face
+acp_dfg_12,Q106_1_71,word_task,Q106 - Yes 26: of,1=26: of
+acp_dfg_12,Q106_1_72,word_task,Q106 - Yes 27: a,1=27: a
+acp_dfg_12,Q106_1_73,word_task,Q106 - Yes 28: handsome,1=28: handsome
+acp_dfg_12,Q106_1_74,word_task,Q106 - Yes 29: young,1=29: young
+acp_dfg_12,Q106_1_75,word_task,Q106 - Yes 30: woman.,1=30: woman.
+acp_dfg_12,Q106_2_46,word_task,Q106 - No 1: “Migrant,1=1: “Migrant
+acp_dfg_12,Q106_2_47,word_task,"Q106 - No 2: Mother,”","1=2: Mother,”"
+acp_dfg_12,Q106_2_48,word_task,Q106 - No 3: Lange’s,1=3: Lange’s
+acp_dfg_12,Q106_2_49,word_task,Q106 - No 4: 1936,1=4: 1936
+acp_dfg_12,Q106_2_50,word_task,Q106 - No 5: portrait,1=5: portrait
+acp_dfg_12,Q106_2_51,word_task,Q106 - No 6: of,1=6: of
+acp_dfg_12,Q106_2_52,word_task,Q106 - No 7: Florence,1=7: Florence
+acp_dfg_12,Q106_2_53,word_task,Q106 - No 8: Owens,1=8: Owens
+acp_dfg_12,Q106_2_54,word_task,"Q106 - No 9: Thompson,","1=9: Thompson,"
+acp_dfg_12,Q106_2_55,word_task,Q106 - No 10: whose,1=10: whose
+acp_dfg_12,Q106_2_56,word_task,Q106 - No 11: identity,1=11: identity
+acp_dfg_12,Q106_2_57,word_task,Q106 - No 12: wasn’t,1=12: wasn’t
+acp_dfg_12,Q106_2_58,word_task,Q106 - No 13: known,1=13: known
+acp_dfg_12,Q106_2_59,word_task,Q106 - No 14: for,1=14: for
+acp_dfg_12,Q106_2_60,word_task,Q106 - No 15: more,1=15: more
+acp_dfg_12,Q106_2_61,word_task,Q106 - No 16: than,1=16: than
+acp_dfg_12,Q106_2_62,word_task,Q106 - No 17: 40,1=17: 40
+acp_dfg_12,Q106_2_63,word_task,"Q106 - No 18: years,","1=18: years,"
+acp_dfg_12,Q106_2_64,word_task,Q106 - No 19: shows,1=19: shows
+acp_dfg_12,Q106_2_65,word_task,Q106 - No 20: the,1=20: the
+acp_dfg_12,Q106_2_66,word_task,Q106 - No 21: rag-shrouded,1=21: rag-shrouded
+acp_dfg_12,Q106_2_67,word_task,Q106 - No 22: torso,1=22: torso
+acp_dfg_12,Q106_2_68,word_task,Q106 - No 23: and,1=23: and
+acp_dfg_12,Q106_2_69,word_task,Q106 - No 24: shining,1=24: shining
+acp_dfg_12,Q106_2_70,word_task,Q106 - No 25: face,1=25: face
+acp_dfg_12,Q106_2_71,word_task,Q106 - No 26: of,1=26: of
+acp_dfg_12,Q106_2_72,word_task,Q106 - No 27: a,1=27: a
+acp_dfg_12,Q106_2_73,word_task,Q106 - No 28: handsome,1=28: handsome
+acp_dfg_12,Q106_2_74,word_task,Q106 - No 29: young,1=29: young
+acp_dfg_12,Q106_2_75,word_task,Q106 - No 30: woman.,1=30: woman.
+acp_dfg_12,Q108_First_Click,timing,Timing - First Click,
+acp_dfg_12,Q108_Last_Click,timing,Timing - Last Click,
+acp_dfg_12,Q108_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_12,Q108_Click_Count,timing,Timing - Click Count,
+acp_dfg_12,Q110_1_46,word_task,Q110 - Yes 1: She’s,1=1: She’s
+acp_dfg_12,Q110_1_47,word_task,Q110 - Yes 2: seated,1=2: seated
+acp_dfg_12,Q110_1_48,word_task,Q110 - Yes 3: at,1=3: at
+acp_dfg_12,Q110_1_49,word_task,Q110 - Yes 4: a,1=4: a
+acp_dfg_12,Q110_1_50,word_task,Q110 - Yes 5: California,1=5: California
+acp_dfg_12,Q110_1_51,word_task,Q110 - Yes 6: campsite,1=6: campsite
+acp_dfg_12,Q110_1_52,word_task,Q110 - Yes 7: for,1=7: for
+acp_dfg_12,Q110_1_53,word_task,Q110 - Yes 8: migrant,1=8: migrant
+acp_dfg_12,Q110_1_54,word_task,Q110 - Yes 9: workers,1=9: workers
+acp_dfg_12,Q110_1_55,word_task,Q110 - Yes 10: during,1=10: during
+acp_dfg_12,Q110_1_6,word_task,Q110 - Yes 11: the,1=11: the
+acp_dfg_12,Q110_1_56,word_task,Q110 - Yes 12: Great,1=12: Great
+acp_dfg_12,Q110_1_57,word_task,"Q110 - Yes 13: Depression,","1=13: Depression,"
+acp_dfg_12,Q110_1_58,word_task,Q110 - Yes 14: and,1=14: and
+acp_dfg_12,Q110_1_59,word_task,Q110 - Yes 15: yet,1=15: yet
+acp_dfg_12,Q110_1_60,word_task,Q110 - Yes 16: she,1=16: she
+acp_dfg_12,Q110_1_61,word_task,Q110 - Yes 17: looks,1=17: looks
+acp_dfg_12,Q110_1_62,word_task,Q110 - Yes 18: timeless.,1=18: timeless.
+acp_dfg_12,Q110_1_63,word_task,Q110 - Yes 19: Her,1=19: Her
+acp_dfg_12,Q110_1_64,word_task,Q110 - Yes 20: fingers,1=20: fingers
+acp_dfg_12,Q110_1_65,word_task,Q110 - Yes 21: lightly,1=21: lightly
+acp_dfg_12,Q110_1_66,word_task,Q110 - Yes 22: touch,1=22: touch
+acp_dfg_12,Q110_1_12,word_task,Q110 - Yes 23: the,1=23: the
+acp_dfg_12,Q110_1_67,word_task,Q110 - Yes 24: corner,1=24: corner
+acp_dfg_12,Q110_1_68,word_task,Q110 - Yes 25: of,1=25: of
+acp_dfg_12,Q110_1_69,word_task,Q110 - Yes 26: her,1=26: her
+acp_dfg_12,Q110_1_70,word_task,Q110 - Yes 27: mouth,1=27: mouth
+acp_dfg_12,Q110_1_71,word_task,Q110 - Yes 28: as,1=28: as
+acp_dfg_12,Q110_1_72,word_task,Q110 - Yes 29: she,1=29: she
+acp_dfg_12,Q110_1_73,word_task,Q110 - Yes 30: squints,1=30: squints
+acp_dfg_12,Q110_1_74,word_task,Q110 - Yes 31: into,1=31: into
+acp_dfg_12,Q110_1_22,word_task,Q110 - Yes 32: the,1=32: the
+acp_dfg_12,Q110_1_75,word_task,Q110 - Yes 33: distance.,1=33: distance.
+acp_dfg_12,Q110_2_46,word_task,Q110 - No 1: She’s,1=1: She’s
+acp_dfg_12,Q110_2_47,word_task,Q110 - No 2: seated,1=2: seated
+acp_dfg_12,Q110_2_48,word_task,Q110 - No 3: at,1=3: at
+acp_dfg_12,Q110_2_49,word_task,Q110 - No 4: a,1=4: a
+acp_dfg_12,Q110_2_50,word_task,Q110 - No 5: California,1=5: California
+acp_dfg_12,Q110_2_51,word_task,Q110 - No 6: campsite,1=6: campsite
+acp_dfg_12,Q110_2_52,word_task,Q110 - No 7: for,1=7: for
+acp_dfg_12,Q110_2_53,word_task,Q110 - No 8: migrant,1=8: migrant
+acp_dfg_12,Q110_2_54,word_task,Q110 - No 9: workers,1=9: workers
+acp_dfg_12,Q110_2_55,word_task,Q110 - No 10: during,1=10: during
+acp_dfg_12,Q110_2_6,word_task,Q110 - No 11: the,1=11: the
+acp_dfg_12,Q110_2_56,word_task,Q110 - No 12: Great,1=12: Great
+acp_dfg_12,Q110_2_57,word_task,"Q110 - No 13: Depression,","1=13: Depression,"
+acp_dfg_12,Q110_2_58,word_task,Q110 - No 14: and,1=14: and
+acp_dfg_12,Q110_2_59,word_task,Q110 - No 15: yet,1=15: yet
+acp_dfg_12,Q110_2_60,word_task,Q110 - No 16: she,1=16: she
+acp_dfg_12,Q110_2_61,word_task,Q110 - No 17: looks,1=17: looks
+acp_dfg_12,Q110_2_62,word_task,Q110 - No 18: timeless.,1=18: timeless.
+acp_dfg_12,Q110_2_63,word_task,Q110 - No 19: Her,1=19: Her
+acp_dfg_12,Q110_2_64,word_task,Q110 - No 20: fingers,1=20: fingers
+acp_dfg_12,Q110_2_65,word_task,Q110 - No 21: lightly,1=21: lightly
+acp_dfg_12,Q110_2_66,word_task,Q110 - No 22: touch,1=22: touch
+acp_dfg_12,Q110_2_12,word_task,Q110 - No 23: the,1=23: the
+acp_dfg_12,Q110_2_67,word_task,Q110 - No 24: corner,1=24: corner
+acp_dfg_12,Q110_2_68,word_task,Q110 - No 25: of,1=25: of
+acp_dfg_12,Q110_2_69,word_task,Q110 - No 26: her,1=26: her
+acp_dfg_12,Q110_2_70,word_task,Q110 - No 27: mouth,1=27: mouth
+acp_dfg_12,Q110_2_71,word_task,Q110 - No 28: as,1=28: as
+acp_dfg_12,Q110_2_72,word_task,Q110 - No 29: she,1=29: she
+acp_dfg_12,Q110_2_73,word_task,Q110 - No 30: squints,1=30: squints
+acp_dfg_12,Q110_2_74,word_task,Q110 - No 31: into,1=31: into
+acp_dfg_12,Q110_2_22,word_task,Q110 - No 32: the,1=32: the
+acp_dfg_12,Q110_2_75,word_task,Q110 - No 33: distance.,1=33: distance.
+acp_dfg_12,Q112_First_Click,timing,Timing - First Click,
+acp_dfg_12,Q112_Last_Click,timing,Timing - Last Click,
+acp_dfg_12,Q112_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_12,Q112_Click_Count,timing,Timing - Click Count,
+acp_dfg_12,Q118,practice_example,"Please fill out, if you are Participant A: Among 5 blocks, I help Participant B (0 block - 5 blocks):",
+acp_dfg_12,Q122_1,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most complete 0 to 5 blocks of Participant A in return. In each of the following, how many blocks of Participant A will you complete? - If Participant A completes 0 block of mine, in return, I will complete (0 block- 5 blocks):",
+acp_dfg_12,Q122_2,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most complete 0 to 5 blocks of Participant A in return. In each of the following, how many blocks of Participant A will you complete? - If Participant A invests 1 block of mine, in return, I will complete (0 block - 5 blocks):",
+acp_dfg_12,Q122_3,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most complete 0 to 5 blocks of Participant A in return. In each of the following, how many blocks of Participant A will you complete? - If Participant A helps 2 blocks of mine, in return, I will complete (0 block - 5 blocks):",
+acp_dfg_12,Q122_4,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most complete 0 to 5 blocks of Participant A in return. In each of the following, how many blocks of Participant A will you complete? - If Participant A helps 3 blocks of mine, in return, I will complete (0 block - 5 blocks):",
+acp_dfg_12,Q122_5,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most complete 0 to 5 blocks of Participant A in return. In each of the following, how many blocks of Participant A will you complete? - If Participant A helps 4 blocksof mine, in return, I will complete (0 block - 5 blocks):",
+acp_dfg_12,Q122_6,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most complete 0 to 5 blocks of Participant A in return. In each of the following, how many blocks of Participant A will you complete? - If Participant A helps 5 blocks of mine, in return, I will complete (0 block - 5 blocks):",
+acp_dfg_12,Q139,practice_example,"Please fill out, if you are Participant A: Among $5, I send Participant B:",
+acp_dfg_12,Q143_2,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $0 to me, I will send back ($0 - $5):",
+acp_dfg_12,Q143_3,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $1 to me, I will send back ($0 - $5):",
+acp_dfg_12,Q143_4,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $2 to me, I will send back ($0 - $5):",
+acp_dfg_12,Q143_5,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $3 to me, I will send back ($0 - $5):",
+acp_dfg_12,Q143_6,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $4 to me, I will send back ($0 - $5):",
+acp_dfg_12,Q143_7,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $5 to me, I will send back ($0 - $5):",
+acp_dfg_12,time_0,game_decision,"If [QID449-ChoiceTextEntryValue] completes 0 block of mine, in return, I will complete (0 block- 5 blocks) of [QID449-ChoiceTextEntryValue]:",
+acp_dfg_12,time_1,game_decision,"If [QID449-ChoiceTextEntryValue] completes 1 block of mine, in return, I will complete (0 block- 5 blocks) of [QID449-ChoiceTextEntryValue]:",
+acp_dfg_12,time_2,game_decision,"If [QID449-ChoiceTextEntryValue] completes 2 blocks of mine, in return, I will complete (0 block- 5 blocks) of [QID449-ChoiceTextEntryValue]:",
+acp_dfg_12,time_3,game_decision,"If [QID449-ChoiceTextEntryValue] completes 3 blocks of mine, in return, I will complete (0 block- 5 blocks) of [QID449-ChoiceTextEntryValue]:",
+acp_dfg_12,time_4,game_decision,"If [QID449-ChoiceTextEntryValue] completes 4 blocks of mine, in return, I will complete (0 block- 5 blocks) of [QID449-ChoiceTextEntryValue]:",
+acp_dfg_12,time_5,game_decision,"If [QID449-ChoiceTextEntryValue] completes 5 blocks of mine, in return, I will complete (0 block- 5 blocks) of [QID449-ChoiceTextEntryValue]:",
+acp_dfg_12,money_0,game_decision,"If [QID449-ChoiceTextEntryValue] sends $0 to me, I will send back ($0 - $5):",
+acp_dfg_12,money_1,game_decision,"If [QID449-ChoiceTextEntryValue] sends $1 to me, I will send back ($0 - $5):",
+acp_dfg_12,money_2,game_decision,"If [QID449-ChoiceTextEntryValue] sends $2 to me, I will send back ($0 - $5):",
+acp_dfg_12,money_3,game_decision,"If [QID449-ChoiceTextEntryValue] sends $3 to me, I will send back ($0 - $5):",
+acp_dfg_12,money_4,game_decision,"If [QID449-ChoiceTextEntryValue] sends $4 to me, I will send back ($0 - $5):",
+acp_dfg_12,money_5,game_decision,"If [QID449-ChoiceTextEntryValue] sends $5 to me, I will send back ($0 - $5):",
+acp_dfg_12,trust_0_1,perceived_trust,trust_0 - [QID449-ChoiceTextEntryValue] trusts me...,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_12,trust_1_1,perceived_trust,trust_1 - [QID449-ChoiceTextEntryValue] trusts me...,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_12,trust_2_1,perceived_trust,trust_2 - [QID449-ChoiceTextEntryValue] trusts me...,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_12,trust_3_1,perceived_trust,trust_3 - [QID449-ChoiceTextEntryValue] trusts me...,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_12,trust_4_1,perceived_trust,trust_4 - [QID449-ChoiceTextEntryValue] trusts me...,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_12,trust_5_1,perceived_trust,trust_5 - [QID449-ChoiceTextEntryValue] trusts me...,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_12,Closeness_manipulati_1,manipulation_check,"In the scale below, please rate to what extent you feel close to [QID449-ChoiceTextEntryValue]. - [QID449-ChoiceTextEntryValue] is...",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_12,Edu,background,What is the highest level of education you have attained?,1=Some high school; 2=High school degree; 3=Some college; 4=Bachelor's degree; 5=Master's degree; 6=PhD
+acp_dfg_12,Gender,background,What is your gender?,1=Male; 2=Female; 3=Other
+acp_dfg_12,Age,background,What is your age?,
+acp_dfg_12,Native,background,Is English your native language?,1=Yes; 2=No
+acp_dfg_12,Q223,questionnaire,"It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study. I put forth ____ effort towards this study.",1=almost no; 2=very little; 3=some; 4=quite a bit; 5=a lot of
+acp_dfg_12,Q224,questionnaire,"Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty! I gave this study ___ attention.",1=almost no; 2=very little of my; 3=some of my; 4=most of my; 5=my full
+acp_dfg_12,Q225,questionnaire,"In your honest opinion, should we use your data in our analyses? (Again your response will not affect your compensation.)",1=yes; 2=no
+acp_dfg_12,game,condition,game,1=time; 2=money
+acp_dfg_12,close,condition,close,1=close; 2=distant
+acp_dfg_12,return_0,computed,,
+acp_dfg_12,return_1,computed,,
+acp_dfg_12,return_2,computed,,
+acp_dfg_12,return_3,computed,,
+acp_dfg_12,return_4,computed,,
+acp_dfg_12,return_5,computed,,
+acp_dfg_12,mean_return,computed,,
+acp_dfg_12,mean_trust,computed,,
+acp_dfg_12,filter_$,questionnaire,game = 2 (FILTER),0=Not Selected; 1=Selected
+acp_dfg_16,source_row,session,,
+acp_dfg_16,Status,session,Response Type,0=IP Address; 1=Survey Preview; 2=Survey Test; 4=Imported; 8=Spam; 9=Survey Preview Spam; 12=Imported Spam; 16=Offline; 17=Offline Survey Preview; 32=EX; 40=EX Spam; 48=EX Offline
+acp_dfg_16,Progress,session,Progress,
+acp_dfg_16,Duration__in_seconds_,session,Duration (in seconds),
+acp_dfg_16,Finished,session,Finished,0=False; 1=True
+acp_dfg_16,DistributionChannel,session,Distribution Channel,
+acp_dfg_16,UserLanguage,session,User Language,
+acp_dfg_16,consent,consent,"CONSENT TO PARTICIPATE IN RESEARCH You are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate. This study asks you to state your allocate resources between yourself and another person. Please complete this study on your own time, when you are not rushed, in a quiet place. It will take about 5 minutes to complete. For your participation in this study, you will receive an Amazon payment of $0.50. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withdraw at any time (for whatever reason). All personal data will be treated as strictly confidential. To allow scientific transparency, anonymized data of this research may be shared with third parties. The submission of responses will be taken as permission to use these in research a","1=Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.; 2=No, I would not like to participate or am ineligible."
+acp_dfg_16,Q125_1,perceived_trust,I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $0 to me:,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_16,Q125_2,perceived_trust,I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $1 to me:,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_16,Q125_3,perceived_trust,I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $2 to me:,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_16,Q125_4,perceived_trust,I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $3 to me:,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_16,Q125_5,perceived_trust,I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $4 to me:,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_16,Q125_6,perceived_trust,I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $5 to me;,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_16,Q125_7,perceived_trust,I would think that [QID449-ChoiceTextEntryValue] trusts me ...... if: - If [QID449-ChoiceTextEntryValue] sends $6 to me:,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_16,QID493_2,game_decision,"Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $1 to me, I will send back ($0 - $3)",
+acp_dfg_16,QID493_8,game_decision,"Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $2 to me, I will send back ($0 - $6)",
+acp_dfg_16,QID493_9,game_decision,"Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $3 to me, I will send back ($0 - $9)",
+acp_dfg_16,QID493_10,game_decision,"Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $4 to me, I will send back ($0 - $12)",
+acp_dfg_16,QID493_11,game_decision,"Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $5 to me, I will send back ($0 - $15)",
+acp_dfg_16,QID493_12,game_decision,"Please remember, that you can at most sent back the tripled amount of what [QID449-ChoiceTextEntryValue] had sent to you. - If [QID449-ChoiceTextEntryValue] sends $6 to me, I will send back ($0 - $18)",
+acp_dfg_16,Closeness_manipulati_1,manipulation_check,"In the scale below, please rate to what extent you feel close to [QID449-ChoiceTextEntryValue]. - [QID449-ChoiceTextEntryValue] is...",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_16,Edu,background,What is the highest level of education you have attained?,1=Some high school; 2=High school degree; 3=Some college; 4=Bachelor's degree; 5=Master's degree; 6=PhD
+acp_dfg_16,Gender,background,What is your gender?,1=Male; 2=Female; 3=Other
+acp_dfg_16,Age,background,What is your age?,
+acp_dfg_16,Native,background,Is English your native language?,1=Yes; 2=No
+acp_dfg_16,Q223,questionnaire,"It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study. I put forth ____ effort towards this study.",1=almost no; 2=very little; 3=some; 4=quite a bit; 5=a lot of
+acp_dfg_16,Q224,questionnaire,"Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty! I gave this study ___ attention.",1=almost no; 2=very little of my; 3=some of my; 4=most of my; 5=my full
+acp_dfg_16,Q225,questionnaire,"In your honest opinion, should we use your data in our analyses? (Again your response will not affect your compensation.)",1=yes; 2=no
+acp_dfg_16,close,condition,close,
+acp_dfg_16,mean_trust,computed,,
+acp_dfg_16,return,computed,,
+acp_dfg_16,filter_$,questionnaire,QID493_2 <= 18 & QID493_8<= 18 & QID493_9 <= 18 & QID493_10 <= 18 & QID493_11 <= 18 & QID493_12 <= 18 (FILTER),0=Not Selected; 1=Selected
+acp_dfg_1,source_row,session,,
+acp_dfg_1,Status,session,Response Type,0=IP Address; 1=Survey Preview; 2=Survey Test; 4=Imported; 8=Spam; 9=Survey Preview Spam; 12=Imported Spam; 16=Offline; 17=Offline Survey Preview; 32=EX; 40=EX Spam; 48=EX Offline
+acp_dfg_1,Progress,session,Progress,
+acp_dfg_1,Duration__in_seconds_,session,Duration (in seconds),
+acp_dfg_1,Finished,session,Finished,0=False; 1=True
+acp_dfg_1,DistributionChannel,session,Distribution Channel,
+acp_dfg_1,UserLanguage,session,User Language,
+acp_dfg_1,consent,consent,"CONSENT TO PARTICIPATE IN RESEARCH You are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate. This study will ask you allocate imaginary resouces between yourself and another person. The study involves several trials of the allocation game following further questions about your decisions. Please complete this study on your own time, when you are not rushed, in a quiet place. It will take about 7 - 10 minutes to complete. For your participation in this study, you will receive an Amazon payment of $0.85. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withdraw at any time (for whatever reason). All personal data will be treated as strictly confidential. To allow scientific transparency, anonymized data of this research ma","1=Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.; 2=No, I would not like to participate or am ineligible."
+acp_dfg_1,Q231,practice_example,"Please fill out, if you are Participant A: Among $6, I send Participant B:",
+acp_dfg_1,Q232_2,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_1,Q232_3,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_1,Q232_4,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_1,Q232_5,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_1,Q232_6,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_1,Q232_7,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_1,Q45_First_Click,timing,Timing - First Click,
+acp_dfg_1,Q45_Last_Click,timing,Timing - Last Click,
+acp_dfg_1,Q45_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_1,Q45_Click_Count,timing,Timing - Click Count,
+acp_dfg_1,immediate_kin_2,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_1,immediate_kin_3,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_1,immediate_kin_4,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_1,immediate_kin_5,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_1,immediate_kin_6,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_1,immediate_kin_7,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_1,Q48_First_Click,timing,Timing - First Click,
+acp_dfg_1,Q48_Last_Click,timing,Timing - Last Click,
+acp_dfg_1,Q48_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_1,Q48_Click_Count,timing,Timing - Click Count,
+acp_dfg_1,close_friend_2,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_1,close_friend_3,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_1,close_friend_4,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_1,close_friend_5,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_1,close_friend_6,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_1,close_friend_7,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_1,Q51_First_Click,timing,Timing - First Click,
+acp_dfg_1,Q51_Last_Click,timing,Timing - Last Click,
+acp_dfg_1,Q51_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_1,Q51_Click_Count,timing,Timing - Click Count,
+acp_dfg_1,extended_kin_2,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_1,extended_kin_3,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_1,extended_kin_4,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_1,extended_kin_5,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_1,extended_kin_6,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_1,extended_kin_7,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_1,Q53_First_Click,timing,Timing - First Click,
+acp_dfg_1,Q53_Last_Click,timing,Timing - Last Click,
+acp_dfg_1,Q53_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_1,Q53_Click_Count,timing,Timing - Click Count,
+acp_dfg_1,acquaintance_2,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If my acquaintance sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_1,acquaintance_3,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If my acquaintance sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_1,acquaintance_4,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If my acquaintance sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_1,acquaintance_5,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If my acquaintance sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_1,acquaintance_6,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If my acquaintance sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_1,acquaintance_7,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If my acquaintance sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_1,Q55_First_Click,timing,Timing - First Click,
+acp_dfg_1,Q55_Last_Click,timing,Timing - Last Click,
+acp_dfg_1,Q55_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_1,Q55_Click_Count,timing,Timing - Click Count,
+acp_dfg_1,in_group_2,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from your state had sent to you plus you. - If the person from my state sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_1,in_group_3,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from your state had sent to you plus you. - If the person from my state sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_1,in_group_4,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from your state had sent to you plus you. - If the person from my state sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_1,in_group_5,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from your state had sent to you plus you. - If the person from my state sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_1,in_group_6,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from your state had sent to you plus you. - If the person from my state sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_1,in_group_7,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from your state had sent to you plus you. - If the person from my state sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_1,Q57_First_Click,timing,Timing - First Click,
+acp_dfg_1,Q57_Last_Click,timing,Timing - Last Click,
+acp_dfg_1,Q57_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_1,Q57_Click_Count,timing,Timing - Click Count,
+acp_dfg_1,out_group_2,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from another state had sent to you. - If the person from another state sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_1,out_group_3,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from another state had sent to you. - If the person from another state sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_1,out_group_4,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from another state had sent to you. - If the person from another state sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_1,out_group_5,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from another state had sent to you. - If the person from another state sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_1,out_group_6,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from another state had sent to you. - If the person from another state sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_1,out_group_7,game_decision,"You are Participant B: Please remember, that you can at most sent back the tripled amount of what that person from another state had sent to you. - If the person from another state sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_1,Closeness_manipulati_1,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - immediate kin",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_1,Closeness_manipulati_2,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - close friend",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_1,Closeness_manipulati_3,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - acquaintance",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_1,Closeness_manipulati_4,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - extended kin",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_1,Closeness_manipulati_5,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - person from my state",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_1,Closeness_manipulati_6,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - person from another state",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_1,Q43_1,expectation,What do you think each person will send to you in reality? - immediate kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q43_2,expectation,What do you think each person will send to you in reality? - close friend,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q43_3,expectation,What do you think each person will send to you in reality? - acquaintance,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q43_4,expectation,What do you think each person will send to you in reality? - extended kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q43_5,expectation,What do you think each person will send to you in reality? - person from my state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q43_6,expectation,What do you think each person will send to you in reality? - person from another state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q44_1,game_decision,How much would you send to each of the following people if you were Participant A? - immediate kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q44_2,game_decision,How much would you send to each of the following people if you were Participant A? - close friend,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q44_3,game_decision,How much would you send to each of the following people if you were Participant A? - acquaintance,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q44_4,game_decision,How much would you send to each of the following people if you were Participant A? - extended kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q44_5,game_decision,How much would you send to each of the following people if you were Participant A? - person from my state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Q44_6,game_decision,How much would you send to each of the following people if you were Participant A? - person from another state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_1,Device,background,"To conclude, please answer these final questions: Which kind of device did you use while participating in this study?",1=Smartphone; 2=Tablet; 3=Laptop; 4=Computer
+acp_dfg_1,Navigate,background,How did you navigate among choices?,1=By touchpad; 2=By mouse; 3=Other
+acp_dfg_1,Edu,background,What is the highest level of education you have attained?,1=Some high school; 2=High school degree; 3=Some college; 4=Bachelor's degree; 5=Master's degree; 6=PhD
+acp_dfg_1,Gender,background,What is your gender?,1=Male; 2=Female; 3=Other
+acp_dfg_1,Age,background,What is your age?,
+acp_dfg_1,Native,background,Is English your native language?,1=Yes; 2=No
+acp_dfg_1,Q223,questionnaire,"It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study. I put forth ____ effort towards this study.",1=almost no; 2=very little; 3=some; 4=quite a bit; 5=a lot of
+acp_dfg_1,Q224,questionnaire,"Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty! I gave this study ___ attention.",1=almost no; 2=very little of my; 3=some of my; 4=most of my; 5=my full
+acp_dfg_1,Q225,questionnaire,"In your honest opinion, should we use your data in our analyses? (Again your response will not affect your compensation.)",1=yes; 2=no
+acp_dfg_1,immediate_mean,computed,,
+acp_dfg_1,closefrd_mean,computed,,
+acp_dfg_1,acquaintance_mean,computed,,
+acp_dfg_1,ingroup_mean,computed,,
+acp_dfg_1,outgroup_mean,computed,,
+acp_dfg_1,extended_mean,computed,,
+acp_dfg_1,immediate_one,computed,,
+acp_dfg_1,immediate_two,computed,,
+acp_dfg_1,immediate_three,computed,,
+acp_dfg_1,immediate_four,computed,,
+acp_dfg_1,immediate_five,computed,,
+acp_dfg_1,immediate_six,computed,,
+acp_dfg_1,close_friend_one,computed,,
+acp_dfg_1,close_friend_two,computed,,
+acp_dfg_1,close_friend_three,computed,,
+acp_dfg_1,close_friend_four,computed,,
+acp_dfg_1,close_friend_five,computed,,
+acp_dfg_1,close_friend_six,computed,,
+acp_dfg_1,extended_one,computed,,
+acp_dfg_1,extended_two,computed,,
+acp_dfg_1,extended_three,computed,,
+acp_dfg_1,extended_four,computed,,
+acp_dfg_1,extended_five,computed,,
+acp_dfg_1,extended_six,computed,,
+acp_dfg_1,acquaintance_one,computed,,
+acp_dfg_1,acquaintance_two,computed,,
+acp_dfg_1,acquaintance_three,computed,,
+acp_dfg_1,acquaintance_four,computed,,
+acp_dfg_1,acquaintance_five,computed,,
+acp_dfg_1,acquaintance_six,computed,,
+acp_dfg_1,in_group_one,computed,,
+acp_dfg_1,in_group_two,computed,,
+acp_dfg_1,in_group_three,computed,,
+acp_dfg_1,in_group_four,computed,,
+acp_dfg_1,in_group_five,computed,,
+acp_dfg_1,in_group_six,computed,,
+acp_dfg_1,out_group_one,computed,,
+acp_dfg_1,out_group_two,computed,,
+acp_dfg_1,out_group_three,computed,,
+acp_dfg_1,out_group_four,computed,,
+acp_dfg_1,out_group_five,computed,,
+acp_dfg_1,out_group_six,computed,,
+acp_dfg_1,immediate_B,computed,,
+acp_dfg_1,close_friend_B,computed,,
+acp_dfg_1,extended_B,computed,,
+acp_dfg_1,acquaintance_B,computed,,
+acp_dfg_1,in_group_B,computed,,
+acp_dfg_1,out_group_B,computed,,
+acp_dfg_1,immediate_one_p,computed,,
+acp_dfg_1,immediate_two_p,computed,,
+acp_dfg_1,immediate_three_p,computed,,
+acp_dfg_1,immediate_four_p,computed,,
+acp_dfg_1,immediate_five_p,computed,,
+acp_dfg_1,immediate_six_p,computed,,
+acp_dfg_1,close_one_p,computed,,
+acp_dfg_1,close_two_p,computed,,
+acp_dfg_1,close_three_p,computed,,
+acp_dfg_1,close_four_p,computed,,
+acp_dfg_1,close_five_p,computed,,
+acp_dfg_1,close_six_p,computed,,
+acp_dfg_1,extended_one_p,computed,,
+acp_dfg_1,extended_two_p,computed,,
+acp_dfg_1,extended_three_p,computed,,
+acp_dfg_1,extended_four_p,computed,,
+acp_dfg_1,extended_five_p,computed,,
+acp_dfg_1,extended_six_p,computed,,
+acp_dfg_1,acquaintance_one_p,computed,,
+acp_dfg_1,acquaintance_two_p,computed,,
+acp_dfg_1,acquaintance_three_p,computed,,
+acp_dfg_1,acquaintance_four_p,computed,,
+acp_dfg_1,acquaintance_five_p,computed,,
+acp_dfg_1,acquaintance_six_p,computed,,
+acp_dfg_1,in_group_one_p,computed,,
+acp_dfg_1,in_group_two_p,computed,,
+acp_dfg_1,in_group_three_p,computed,,
+acp_dfg_1,in_group_four_p,computed,,
+acp_dfg_1,in_group_five_p,computed,,
+acp_dfg_1,in_group_six_p,computed,,
+acp_dfg_1,out_group_one_p,computed,,
+acp_dfg_1,out_group_two_p,computed,,
+acp_dfg_1,out_group_three_p,computed,,
+acp_dfg_1,out_group_four_p,computed,,
+acp_dfg_1,out_group_five_p,computed,,
+acp_dfg_1,out_group_six_p,computed,,
+acp_dfg_2,source_row,session,,
+acp_dfg_2,Status,session,Response Type,0=IP Address; 1=Survey Preview; 2=Survey Test; 4=Imported; 8=Spam; 9=Survey Preview Spam; 12=Imported Spam; 16=Offline; 17=Offline Survey Preview; 32=EX; 40=EX Spam; 48=EX Offline
+acp_dfg_2,Progress,session,Progress,
+acp_dfg_2,Duration__in_seconds_,session,Duration (in seconds),
+acp_dfg_2,Finished,session,Finished,0=False; 1=True
+acp_dfg_2,DistributionChannel,session,Distribution Channel,
+acp_dfg_2,UserLanguage,session,User Language,
+acp_dfg_2,consent,consent,"CONSENT TO PARTICIPATE IN RESEARCH You are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate. This study will ask you allocate imaginary resouces between yourself and another person. The study involves several trials of the allocation game following further questions about your decisions. Please complete this study on your own time, when you are not rushed, in a quiet place. It will take about 7 - 10 minutes to complete. For your participation in this study, you will receive an Amazon payment of $0.85. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withdraw at any time (for whatever reason). All personal data will be treated as strictly confidential. To allow scientific transparency, anonymized data of this research ma","1=Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.; 2=No, I would not like to participate or am ineligible."
+acp_dfg_2,Q231,practice_example,"Please fill out, if you are Participant A: Among $6, I send Participant B:",
+acp_dfg_2,Q232_2,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_2,Q232_3,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_2,Q232_4,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_2,Q232_5,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_2,Q232_6,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_2,Q232_7,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_2,immeadiate_2_2,game_decision,"Participant A : Immediate kin Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_2,immediate_3_2,game_decision,"Participant A : Immediate kin Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_2,immediate_4_2,game_decision,"Participant A : Immediate kin Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_2,immediate_5_2,game_decision,"Participant A : Immediate kin Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_2,immediate_6_2,game_decision,"Participant A : Immediate kin Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_2,immediate_1_2,game_decision,"Participant A : Immediate kin Please remember, that you can at most sent back the tripled amount of what your immediate kin had sent to you. - If my immediate kin sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_2,extended_1_2,game_decision,"Participant A : Extended kin Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_2,extended_2_2,game_decision,"Participant A : Extended kin Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_2,extended_3_2,game_decision,"Participant A : Extended kin Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_2,extended_4_2,game_decision,"Participant A : Extended kin Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_2,extended_5_2,game_decision,"Participant A : Extended kin Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_2,extended_6_2,game_decision,"Participant A : Extended kin Please remember, that you can at most sent back the tripled amount of what your extended kin had sent to you. - If my extended kin sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_2,close_1_2,game_decision,"Participant A : Close friend Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_2,close_2_2,game_decision,"Participant A : Close friend Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_2,close_3_2,game_decision,"Participant A : Close friend Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_2,close_4_2,game_decision,"Participant A : Close friend Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_2,close_5_2,game_decision,"Participant A : Close friend Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_2,close_6_2,game_decision,"Participant A : Close friend Please remember, that you can at most sent back the tripled amount of what your close friend had sent to you. - If my close friend sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_2,acq_1_2,game_decision,"Participant A : Acquiantance Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If an acquaintance sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_2,acq_2_2,game_decision,"Participant A : Acquiantance Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If an acquaintance sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_2,acq_3_2,game_decision,"Participant A : Acquiantance Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If an acquaintance sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_2,acq_4_2,game_decision,"Participant A : Acquiantance Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If an acquaintance sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_2,acq_5_2,game_decision,"Participant A : Acquiantance Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If an acquaintance sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_2,acq_6_2,game_decision,"Participant A : Acquiantance Please remember, that you can at most sent back the tripled amount of what your acquaintance had sent to you. - If an acquaintance sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_2,ingroup_1_2,game_decision,"Participant A : A person from your state Please remember, that you can at most sent back the tripled amount of what the person from your state had sent to you. - If a person from my state sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_2,ingroup_2_2,game_decision,"Participant A : A person from your state Please remember, that you can at most sent back the tripled amount of what the person from your state had sent to you. - If a person from my state sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_2,ingroup_3_2,game_decision,"Participant A : A person from your state Please remember, that you can at most sent back the tripled amount of what the person from your state had sent to you. - If a person from my state sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_2,ingroup_4_2,game_decision,"Participant A : A person from your state Please remember, that you can at most sent back the tripled amount of what the person from your state had sent to you. - If a person from my state sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_2,ingroup_5_2,game_decision,"Participant A : A person from your state Please remember, that you can at most sent back the tripled amount of what the person from your state had sent to you. - If a person from my state sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_2,ingroup_6_2,game_decision,"Participant A : A person from your state Please remember, that you can at most sent back the tripled amount of what the person from your state had sent to you. - If my close friend sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_2,outgroup_1_2,game_decision,"Participant A : A person from another state Please remember, that you can at most sent back the tripled amount of what the person from another state had sent to you. - If a person from another state sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_2,outgroup_2_2,game_decision,"Participant A : A person from another state Please remember, that you can at most sent back the tripled amount of what the person from another state had sent to you. - If a person from another state sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_2,outgroup_3_2,game_decision,"Participant A : A person from another state Please remember, that you can at most sent back the tripled amount of what the person from another state had sent to you. - If a person from another state sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_2,outgroup_4_2,game_decision,"Participant A : A person from another state Please remember, that you can at most sent back the tripled amount of what the person from another state had sent to you. - If a person from another state sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_2,outgroup_5_2,game_decision,"Participant A : A person from another state Please remember, that you can at most sent back the tripled amount of what the person from another state had sent to you. - If a person from another state sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_2,outgroup_6_2,game_decision,"Participant A : A person from another state Please remember, that you can at most sent back the tripled amount of what the person from another state had sent to you. - If a person from another state sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_2,Closeness_manipulati_1,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - immediate kin",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_2,Closeness_manipulati_2,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - close friend",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_2,Closeness_manipulati_3,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - acquaintance",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_2,Closeness_manipulati_4,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - extended kin",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_2,Closeness_manipulati_5,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - person from my state",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_2,Closeness_manipulati_6,manipulation_check,"In the scale below, please rate to what extent you feel close to six people you have imagined: - person from another state",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_2,Q43_1,expectation,What do you think each person will send to you in reality? - immediate kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q43_2,expectation,What do you think each person will send to you in reality? - close friend,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q43_3,expectation,What do you think each person will send to you in reality? - acquaintance,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q43_4,expectation,What do you think each person will send to you in reality? - extended kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q43_5,expectation,What do you think each person will send to you in reality? - person from my state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q43_6,expectation,What do you think each person will send to you in reality? - person from another state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q44_1,game_decision,How much would you send to each of the following people if you were Participant A? - immediate kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q44_2,game_decision,How much would you send to each of the following people if you were Participant A? - close friend,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q44_3,game_decision,How much would you send to each of the following people if you were Participant A? - acquaintance,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q44_4,game_decision,How much would you send to each of the following people if you were Participant A? - extended kin,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q44_5,game_decision,How much would you send to each of the following people if you were Participant A? - person from my state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Q44_6,game_decision,How much would you send to each of the following people if you were Participant A? - person from another state,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_2,Device,background,"To conclude, please answer these final questions: Which kind of device did you use while participating in this study?",1=Smartphone; 2=Tablet; 3=Laptop; 4=Computer
+acp_dfg_2,Navigate,background,How did you navigate among choices?,1=By touchpad; 2=By mouse; 3=Other
+acp_dfg_2,Edu,background,What is the highest level of education you have attained?,1=Some high school; 2=High school degree; 3=Some college; 4=Bachelor's degree; 5=Master's degree; 6=PhD
+acp_dfg_2,Gender,background,What is your gender?,1=Male; 2=Female; 3=Other
+acp_dfg_2,Age,background,What is your age?,
+acp_dfg_2,Native,background,Is English your native language?,1=Yes; 2=No
+acp_dfg_2,Q223,questionnaire,"It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study. I put forth ____ effort towards this study.",1=almost no; 2=very little; 3=some; 4=quite a bit; 5=a lot of
+acp_dfg_2,Q224,questionnaire,"Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty! I gave this study ___ attention.",1=almost no; 2=very little of my; 3=some of my; 4=most of my; 5=my full
+acp_dfg_2,Q225,questionnaire,"In your honest opinion, should we use your data in our analyses? (Again your response will not affect your compensation.)",1=yes; 2=no
+acp_dfg_2,immediate_one,computed,,
+acp_dfg_2,immediate_two,computed,,
+acp_dfg_2,immediate_three,computed,,
+acp_dfg_2,immediate_four,computed,,
+acp_dfg_2,immediate_five,computed,,
+acp_dfg_2,immediate_six,computed,,
+acp_dfg_2,close_friend_one,computed,,
+acp_dfg_2,close_friend_two,computed,,
+acp_dfg_2,close_friend_three,computed,,
+acp_dfg_2,close_friend_four,computed,,
+acp_dfg_2,close_friend_five,computed,,
+acp_dfg_2,close_friend_six,computed,,
+acp_dfg_2,extended_one,computed,,
+acp_dfg_2,extended_two,computed,,
+acp_dfg_2,extended_three,computed,,
+acp_dfg_2,extended_four,computed,,
+acp_dfg_2,extended_five,computed,,
+acp_dfg_2,extended_six,computed,,
+acp_dfg_2,acquaintance_one,computed,,
+acp_dfg_2,acquaintance_two,computed,,
+acp_dfg_2,acquaintance_three,computed,,
+acp_dfg_2,acquaintance_four,computed,,
+acp_dfg_2,acquaintance_five,computed,,
+acp_dfg_2,acquaintance_six,computed,,
+acp_dfg_2,in_group_one,computed,,
+acp_dfg_2,in_group_two,computed,,
+acp_dfg_2,in_group_three,computed,,
+acp_dfg_2,in_group_four,computed,,
+acp_dfg_2,in_group_five,computed,,
+acp_dfg_2,in_group_six,computed,,
+acp_dfg_2,out_group_one,computed,,
+acp_dfg_2,out_group_two,computed,,
+acp_dfg_2,out_group_three,computed,,
+acp_dfg_2,out_group_four,computed,,
+acp_dfg_2,out_group_five,computed,,
+acp_dfg_2,out_group_six,computed,,
+acp_dfg_2,immediate_B,computed,,
+acp_dfg_2,close_friend_B,computed,,
+acp_dfg_2,extended_B,computed,,
+acp_dfg_2,acquaintance_B,computed,,
+acp_dfg_2,in_group_B,computed,,
+acp_dfg_2,out_group_B,computed,,
+acp_dfg_2,immediate_one_p,computed,,
+acp_dfg_2,immediate_two_p,computed,,
+acp_dfg_2,immediate_three_p,computed,,
+acp_dfg_2,immediate_four_p,computed,,
+acp_dfg_2,immediate_five_p,computed,,
+acp_dfg_2,immediate_six_p,computed,,
+acp_dfg_2,close_one_p,computed,,
+acp_dfg_2,close_two_p,computed,,
+acp_dfg_2,close_three_p,computed,,
+acp_dfg_2,close_four_p,computed,,
+acp_dfg_2,close_five_p,computed,,
+acp_dfg_2,close_six_p,computed,,
+acp_dfg_2,extended_one_p,computed,,
+acp_dfg_2,extended_two_p,computed,,
+acp_dfg_2,extended_three_p,computed,,
+acp_dfg_2,extended_four_p,computed,,
+acp_dfg_2,extended_five_p,computed,,
+acp_dfg_2,extended_six_p,computed,,
+acp_dfg_2,acquaintance_one_p,computed,,
+acp_dfg_2,acquaintance_two_p,computed,,
+acp_dfg_2,acquaintance_three_p,computed,,
+acp_dfg_2,acquaintance_four_p,computed,,
+acp_dfg_2,acquaintance_five_p,computed,,
+acp_dfg_2,acquaintance_six_p,computed,,
+acp_dfg_2,in_group_one_p,computed,,
+acp_dfg_2,in_group_two_p,computed,,
+acp_dfg_2,in_group_three_p,computed,,
+acp_dfg_2,in_group_four_p,computed,,
+acp_dfg_2,in_group_five_p,computed,,
+acp_dfg_2,in_group_six_p,computed,,
+acp_dfg_2,out_group_one_p,computed,,
+acp_dfg_2,out_group_two_p,computed,,
+acp_dfg_2,out_group_three_p,computed,,
+acp_dfg_2,out_group_four_p,computed,,
+acp_dfg_2,out_group_five_p,computed,,
+acp_dfg_2,out_group_six_p,computed,,
+acp_dfg_5,source_row,session,,
+acp_dfg_5,Status,session,Response Type,0=IP Address; 1=Survey Preview; 2=Survey Test; 4=Imported; 8=Spam; 9=Survey Preview Spam; 12=Imported Spam; 16=Offline; 17=Offline Survey Preview; 32=EX; 40=EX Spam; 48=EX Offline
+acp_dfg_5,Progress,session,Progress,
+acp_dfg_5,Duration__in_seconds_,session,Duration (in seconds),
+acp_dfg_5,Finished,session,Finished,0=False; 1=True
+acp_dfg_5,DistributionChannel,session,Distribution Channel,
+acp_dfg_5,UserLanguage,session,User Language,
+acp_dfg_5,consent,consent,"CONSENT TO PARTICIPATE IN RESEARCH You are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate. In this study you will be asked to respond to mood questions and to imagine yourself in a couple of of situations. In the first situation, we will ask you to think yourself in an interaction with another person. We will ask you to specify how you would feel in this situation. Then, we will ask you to complete a resource allocation task between yourself and another person. Please complete this study on your own time, when you are not rushed, in a quiet place. It will take about 5 minutes to complete. For your participation in this study, you will receive an Amazon payment of $0.70. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withd","1=Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.; 2=No, I would not like to participate or am ineligible."
+acp_dfg_5,PANAS_1,questionnaire,Please indicate the extent you have felt this way over the past week. - Interested,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_2,questionnaire,Please indicate the extent you have felt this way over the past week. - Distressed,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_3,questionnaire,Please indicate the extent you have felt this way over the past week. - Excited,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_4,questionnaire,Please indicate the extent you have felt this way over the past week. - Upset,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_5,questionnaire,Please indicate the extent you have felt this way over the past week. - Strong,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_6,questionnaire,Please indicate the extent you have felt this way over the past week. - Guilty,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_7,questionnaire,Please indicate the extent you have felt this way over the past week. - Scared,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_8,questionnaire,Please indicate the extent you have felt this way over the past week. - Hostile,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_9,questionnaire,Please indicate the extent you have felt this way over the past week. - Enthusiastic,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_10,questionnaire,Please indicate the extent you have felt this way over the past week. - Proud,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_11,questionnaire,Please indicate the extent you have felt this way over the past week. - Irritable,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_12,questionnaire,Please indicate the extent you have felt this way over the past week. - Alert,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_13,questionnaire,Please indicate the extent you have felt this way over the past week. - Ashamed,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_14,questionnaire,Please indicate the extent you have felt this way over the past week. - Inspired,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_15,questionnaire,Please indicate the extent you have felt this way over the past week. - Nervous,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_16,questionnaire,Please indicate the extent you have felt this way over the past week. - Determined,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_17,questionnaire,Please indicate the extent you have felt this way over the past week. - Attentive,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_18,questionnaire,Please indicate the extent you have felt this way over the past week. - Jittery,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_19,questionnaire,Please indicate the extent you have felt this way over the past week. - Active,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,PANAS_20,questionnaire,Please indicate the extent you have felt this way over the past week. - Afraid,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,I_would_share_1,questionnaire,I_would_share - I would feel comfortable sharing my results...,1=1 Very slightly or not at all; 2=2 A little; 3=3 Moderately; 4=4 Quite a bit; 5=5 Extremely
+acp_dfg_5,perceived_trust_1,perceived_trust,perceived trust - ... trusts me.,1=0 Not at all; 2=1 Very slightly; 3=2 Somewhat; 4=3 Modereate amount; 5=4 Much; 6=5 Very much; 7=6 Extremely much
+acp_dfg_5,Q110_First_Click,timing,Timing - First Click,
+acp_dfg_5,Q110_Last_Click,timing,Timing - Last Click,
+acp_dfg_5,Q110_Page_Submit,timing,Timing - Page Submit,
+acp_dfg_5,Q110_Click_Count,timing,Timing - Click Count,
+acp_dfg_5,distant_SVO_intro_1,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #1",
+acp_dfg_5,distant_SVO_intro_2,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #2",
+acp_dfg_5,distant_SVO_intro_3,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #3",
+acp_dfg_5,distant_SVO_intro_4,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #4",
+acp_dfg_5,distant_SVO_intro_5,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #5",
+acp_dfg_5,distant_SVO_intro_6,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #6",
+acp_dfg_5,distant_SVO_intro_7,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #7",
+acp_dfg_5,distant_SVO_intro_8,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #8",
+acp_dfg_5,distant_SVO_intro_9,practice_example,"Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question. Please study the example below and continue to start the task. - Region #9",
+acp_dfg_5,SVO_one_1,game_decision,SVO_one - Region #1,
+acp_dfg_5,SVO_one_2,game_decision,SVO_one - Region #2,
+acp_dfg_5,SVO_one_3,game_decision,SVO_one - Region #3,
+acp_dfg_5,SVO_one_4,game_decision,SVO_one - Region #4,
+acp_dfg_5,SVO_one_5,game_decision,SVO_one - Region #5,
+acp_dfg_5,SVO_one_6,game_decision,SVO_one - Region #6,
+acp_dfg_5,SVO_one_7,game_decision,SVO_one - Region #7,
+acp_dfg_5,SVO_one_8,game_decision,SVO_one - Region #8,
+acp_dfg_5,SVO_one_9,game_decision,SVO_one - Region #9,
+acp_dfg_5,SVO_two_1,game_decision,SVO_two - Region #1,
+acp_dfg_5,SVO_two_2,game_decision,SVO_two - Region #2,
+acp_dfg_5,SVO_two_3,game_decision,SVO_two - Region #3,
+acp_dfg_5,SVO_two_4,game_decision,SVO_two - Region #4,
+acp_dfg_5,SVO_two_5,game_decision,SVO_two - Region #5,
+acp_dfg_5,SVO_two_6,game_decision,SVO_two - Region #6,
+acp_dfg_5,SVO_two_7,game_decision,SVO_two - Region #7,
+acp_dfg_5,SVO_two_8,game_decision,SVO_two - Region #8,
+acp_dfg_5,SVO_two_9,game_decision,SVO_two - Region #9,
+acp_dfg_5,SVO_three_1,game_decision,SVO_three - Region #1,
+acp_dfg_5,SVO_three_2,game_decision,SVO_three - Region #2,
+acp_dfg_5,SVO_three_3,game_decision,SVO_three - Region #3,
+acp_dfg_5,SVO_three_4,game_decision,SVO_three - Region #4,
+acp_dfg_5,SVO_three_5,game_decision,SVO_three - Region #5,
+acp_dfg_5,SVO_three_6,game_decision,SVO_three - Region #6,
+acp_dfg_5,SVO_three_7,game_decision,SVO_three - Region #7,
+acp_dfg_5,SVO_three_8,game_decision,SVO_three - Region #8,
+acp_dfg_5,SVO_three_9,game_decision,SVO_three - Region #9,
+acp_dfg_5,SVO_four_1,game_decision,SVO_four - Region #1,
+acp_dfg_5,SVO_four_2,game_decision,SVO_four - Region #2,
+acp_dfg_5,SVO_four_3,game_decision,SVO_four - Region #3,
+acp_dfg_5,SVO_four_4,game_decision,SVO_four - Region #4,
+acp_dfg_5,SVO_four_5,game_decision,SVO_four - Region #5,
+acp_dfg_5,SVO_four_6,game_decision,SVO_four - Region #6,
+acp_dfg_5,SVO_four_7,game_decision,SVO_four - Region #7,
+acp_dfg_5,SVO_four_8,game_decision,SVO_four - Region #8,
+acp_dfg_5,SVO_four_9,game_decision,SVO_four - Region #9,
+acp_dfg_5,SVO_five_1,game_decision,SVO_five - Region #1,
+acp_dfg_5,SVO_five_2,game_decision,SVO_five - Region #2,
+acp_dfg_5,SVO_five_3,game_decision,SVO_five - Region #3,
+acp_dfg_5,SVO_five_4,game_decision,SVO_five - Region #4,
+acp_dfg_5,SVO_five_5,game_decision,SVO_five - Region #5,
+acp_dfg_5,SVO_five_6,game_decision,SVO_five - Region #6,
+acp_dfg_5,SVO_five_7,game_decision,SVO_five - Region #7,
+acp_dfg_5,SVO_five_8,game_decision,SVO_five - Region #8,
+acp_dfg_5,SVO_five_9,game_decision,SVO_five - Region #9,
+acp_dfg_5,SVO_six_1,game_decision,SVO_six - Region #1,
+acp_dfg_5,SVO_six_2,game_decision,SVO_six - Region #2,
+acp_dfg_5,SVO_six_3,game_decision,SVO_six - Region #3,
+acp_dfg_5,SVO_six_4,game_decision,SVO_six - Region #4,
+acp_dfg_5,SVO_six_5,game_decision,SVO_six - Region #5,
+acp_dfg_5,SVO_six_6,game_decision,SVO_six - Region #6,
+acp_dfg_5,SVO_six_7,game_decision,SVO_six - Region #7,
+acp_dfg_5,SVO_six_8,game_decision,SVO_six - Region #8,
+acp_dfg_5,SVO_six_9,game_decision,SVO_six - Region #9,
+acp_dfg_5,Closeness_manipulati_1,manipulation_check,"In the scale below, please rate to what extent you feel close the following people from your list: - [QID397-ChoiceTextEntryValue]",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_5,Q114_1,manipulation_check,"In the scale below, please rate to what extent you feel close the following people from your list: - [QID398-ChoiceTextEntryValue]",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_5,Device,background,"To conclude, please answer these final questions: Which kind of device did you use while participating in this study?",1=Smartphone; 2=Tablet; 3=Laptop; 4=Computer
+acp_dfg_5,Navigate,background,How did you navigate among choices?,1=By touchpad; 2=By mouse; 3=Other
+acp_dfg_5,Edu,background,What is the highest level of education you have attained?,1=Some high school; 2=High school degree; 3=Some college; 4=Bachelor's degree; 5=Master's degree; 6=PhD
+acp_dfg_5,Gender,background,What is your gender?,1=Male; 2=Female; 3=Other
+acp_dfg_5,Age,background,What is your age?,
+acp_dfg_5,Native,background,Is English your native language?,1=Yes; 2=No
+acp_dfg_5,Q223,questionnaire,"It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study. I put forth ____ effort towards this study.",1=almost no; 2=very little; 3=some; 4=quite a bit; 5=a lot of
+acp_dfg_5,Q224,questionnaire,"Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty! I gave this study ___ attention.",1=almost no; 2=very little of my; 3=some of my; 4=most of my; 5=my full
+acp_dfg_5,Q225,questionnaire,"In your honest opinion, should we use your data in our analyses? (Again your response will not affect your compensation.)",1=yes; 2=no
+acp_dfg_5,trust,condition,trust,
+acp_dfg_5,close.0,condition,close,
+acp_dfg_5,sl_one_me_1,computed,,
+acp_dfg_5,sl_one_me_2,computed,,
+acp_dfg_5,sl_one_me_3,computed,,
+acp_dfg_5,sl_one_me_4,computed,,
+acp_dfg_5,sl_one_me_5,computed,,
+acp_dfg_5,sl_one_me_6,computed,,
+acp_dfg_5,sl_one_me_7,computed,,
+acp_dfg_5,sl_one_me_8,computed,,
+acp_dfg_5,sl_one_me_9,computed,,
+acp_dfg_5,sl_one_ot_1,computed,,
+acp_dfg_5,sl_one_ot_2,computed,,
+acp_dfg_5,sl_one_ot_3,computed,,
+acp_dfg_5,sl_one_ot_4,computed,,
+acp_dfg_5,sl_one_ot_5,computed,,
+acp_dfg_5,sl_one_ot_6,computed,,
+acp_dfg_5,sl_one_ot_7,computed,,
+acp_dfg_5,sl_one_ot_8,computed,,
+acp_dfg_5,sl_one_ot_9,computed,,
+acp_dfg_5,sl_two_me_1,computed,,
+acp_dfg_5,sl_two_me_2,computed,,
+acp_dfg_5,sl_two_me_3,computed,,
+acp_dfg_5,sl_two_me_4,computed,,
+acp_dfg_5,sl_two_me_5,computed,,
+acp_dfg_5,sl_two_me_6,computed,,
+acp_dfg_5,sl_two_me_7,computed,,
+acp_dfg_5,sl_two_me_8,computed,,
+acp_dfg_5,sl_two_me_9,computed,,
+acp_dfg_5,sl_two_ot_1,computed,,
+acp_dfg_5,sl_two_ot_2,computed,,
+acp_dfg_5,sl_two_ot_3,computed,,
+acp_dfg_5,sl_two_ot_4,computed,,
+acp_dfg_5,sl_two_ot_5,computed,,
+acp_dfg_5,sl_two_ot_6,computed,,
+acp_dfg_5,sl_two_ot_7,computed,,
+acp_dfg_5,sl_two_ot_8,computed,,
+acp_dfg_5,sl_two_ot_9,computed,,
+acp_dfg_5,sl_three_me_1,computed,,
+acp_dfg_5,sl_three_me_2,computed,,
+acp_dfg_5,sl_three_me_3,computed,,
+acp_dfg_5,sl_three_me_4,computed,,
+acp_dfg_5,sl_three_me_5,computed,,
+acp_dfg_5,sl_three_me_6,computed,,
+acp_dfg_5,sl_three_me_7,computed,,
+acp_dfg_5,sl_three_me_8,computed,,
+acp_dfg_5,sl_three_me_9,computed,,
+acp_dfg_5,sl_three_ot_1,computed,,
+acp_dfg_5,sl_three_ot_2,computed,,
+acp_dfg_5,sl_three_ot_3,computed,,
+acp_dfg_5,sl_three_ot_4,computed,,
+acp_dfg_5,sl_three_ot_5,computed,,
+acp_dfg_5,sl_three_ot_6,computed,,
+acp_dfg_5,sl_three_ot_7,computed,,
+acp_dfg_5,sl_three_ot_8,computed,,
+acp_dfg_5,sl_three_ot_9,computed,,
+acp_dfg_5,sl_four_me_1,computed,,
+acp_dfg_5,sl_four_me_2,computed,,
+acp_dfg_5,sl_four_me_3,computed,,
+acp_dfg_5,sl_four_me_4,computed,,
+acp_dfg_5,sl_four_me_5,computed,,
+acp_dfg_5,sl_four_me_6,computed,,
+acp_dfg_5,sl_four_me_7,computed,,
+acp_dfg_5,sl_four_me_8,computed,,
+acp_dfg_5,sl_four_me_9,computed,,
+acp_dfg_5,sl_four_ot_1,computed,,
+acp_dfg_5,sl_four_ot_2,computed,,
+acp_dfg_5,sl_four_ot_3,computed,,
+acp_dfg_5,sl_four_ot_4,computed,,
+acp_dfg_5,sl_four_ot_5,computed,,
+acp_dfg_5,sl_four_ot_6,computed,,
+acp_dfg_5,sl_four_ot_7,computed,,
+acp_dfg_5,sl_four_ot_8,computed,,
+acp_dfg_5,sl_four_ot_9,computed,,
+acp_dfg_5,sl_five_me_1,computed,,
+acp_dfg_5,sl_five_me_2,computed,,
+acp_dfg_5,sl_five_me_3,computed,,
+acp_dfg_5,sl_five_me_4,computed,,
+acp_dfg_5,sl_five_me_5,computed,,
+acp_dfg_5,sl_five_me_6,computed,,
+acp_dfg_5,sl_five_me_7,computed,,
+acp_dfg_5,sl_five_me_8,computed,,
+acp_dfg_5,sl_five_me_9,computed,,
+acp_dfg_5,sl_five_ot_1,computed,,
+acp_dfg_5,sl_five_ot_2,computed,,
+acp_dfg_5,sl_five_ot_3,computed,,
+acp_dfg_5,sl_five_ot_4,computed,,
+acp_dfg_5,sl_five_ot_5,computed,,
+acp_dfg_5,sl_five_ot_6,computed,,
+acp_dfg_5,sl_five_ot_7,computed,,
+acp_dfg_5,sl_five_ot_8,computed,,
+acp_dfg_5,sl_five_ot_9,computed,,
+acp_dfg_5,sl_six_me_1,computed,,
+acp_dfg_5,sl_six_me_2,computed,,
+acp_dfg_5,sl_six_me_3,computed,,
+acp_dfg_5,sl_six_me_4,computed,,
+acp_dfg_5,sl_six_me_5,computed,,
+acp_dfg_5,sl_six_me_6,computed,,
+acp_dfg_5,sl_six_me_7,computed,,
+acp_dfg_5,sl_six_me_8,computed,,
+acp_dfg_5,sl_six_me_9,computed,,
+acp_dfg_5,sl_six_ot_1,computed,,
+acp_dfg_5,sl_six_ot_2,computed,,
+acp_dfg_5,sl_six_ot_3,computed,,
+acp_dfg_5,sl_six_ot_4,computed,,
+acp_dfg_5,sl_six_ot_5,computed,,
+acp_dfg_5,sl_six_ot_6,computed,,
+acp_dfg_5,sl_six_ot_7,computed,,
+acp_dfg_5,sl_six_ot_8,computed,,
+acp_dfg_5,sl_six_ot_9,computed,,
+acp_dfg_5,as,computed,,
+acp_dfg_5,ao,computed,,
+acp_dfg_5,aomin,computed,,
+acp_dfg_5,asmin,computed,,
+acp_dfg_5,aomin_to_asmin,computed,,
+acp_dfg_5,filter_$,questionnaire,Native = 1 (FILTER),0=Not Selected; 1=Selected
+acp_dfg_5,PA,computed,,
+acp_dfg_5,NA,computed,,
+acp_dfg_7,source_row,session,,
+acp_dfg_7,Status,session,Response Type,0=IP Address; 1=Survey Preview; 2=Survey Test; 4=Imported; 8=Spam; 9=Survey Preview Spam; 12=Imported Spam; 16=Offline; 17=Offline Survey Preview; 32=EX; 40=EX Spam; 48=EX Offline
+acp_dfg_7,Progress,session,Progress,
+acp_dfg_7,Duration__in_seconds_,session,Duration (in seconds),
+acp_dfg_7,Finished,session,Finished,0=False; 1=True
+acp_dfg_7,DistributionChannel,session,Distribution Channel,
+acp_dfg_7,UserLanguage,session,User Language,
+acp_dfg_7,consent,consent,"CONSENT TO PARTICIPATE IN RESEARCH You are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate. This study will ask you allocate imaginary resouces between yourself and another person. The study involves several trials of the allocation game following further questions about your decisions. Please complete this study on your own time, when you are not rushed, in a quiet place. It will take about 5-7 minutes to complete. For your participation in this study, you will receive an Amazon payment of $0.75. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withdraw at any time (for whatever reason). All personal data will be treated as strictly confidential. To allow scientific transparency, anonymized data of this research may b","1=Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.; 2=No, I would not like to participate or am ineligible."
+acp_dfg_7,Q231,practice_example,"Please fill out, if you are Participant A: Among $6, I send Participant B:",
+acp_dfg_7,Q232_2,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_7,Q232_3,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_7,Q232_4,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_7,Q232_5,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_7,Q232_6,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_7,Q232_7,practice_example,"Please fill out, if you are Participant B: Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_7,outgroup_1_2,game_decision,"Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $1 to me, I will send back ($0 - $3):",
+acp_dfg_7,outgroup_2_2,game_decision,"Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $2 to me, I will send back ($0 - $6):",
+acp_dfg_7,outgroup_3_2,game_decision,"Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $3 to me, I will send back ($0 - $9):",
+acp_dfg_7,outgroup_4_2,game_decision,"Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participants A sends $4 to me, I will send back ($0 - $12):",
+acp_dfg_7,outgroup_5_2,game_decision,"Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $5 to me, I will send back ($0 - $15):",
+acp_dfg_7,outgroup_6_2,game_decision,"Please remember, that you can at most sent back the tripled amount of what Participant A had sent to you. - If Participant A sends $6 to me, I will send back ($0 - $18):",
+acp_dfg_7,Closeness_manipulati_1,manipulation_check,"In the scale below, please rate to what extent you feel close to Participant A: - Participant A is",1=1. Not close at all; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7; 8=8; 9=9; 10=10. Very close
+acp_dfg_7,expected_1,expectation,What do you think each person will send to you in reality? - Participant A would send me:,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_7,Q44_1,game_decision,How much would you send to the Participant A if you were the one who sends first? - I would send:,1=$1; 2=$2; 3=$3; 4=$4; 5=$5; 6=$6
+acp_dfg_7,Device,background,"To conclude, please answer these final questions: Which kind of device did you use while participating in this study?",1=Smartphone; 2=Tablet; 3=Laptop; 4=Computer
+acp_dfg_7,Navigate,background,How did you navigate among choices?,1=By touchpad; 2=By mouse; 3=Other
+acp_dfg_7,Edu,background,What is the highest level of education you have attained?,1=Some high school; 2=High school degree; 3=Some college; 4=Bachelor's degree; 5=Master's degree; 6=PhD
+acp_dfg_7,Gender,background,What is your gender?,1=Male; 2=Female; 3=Other
+acp_dfg_7,Age,background,What is your age?,
+acp_dfg_7,Native,background,Is English your native language?,1=Yes; 2=No
+acp_dfg_7,Q223,questionnaire,"It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study. I put forth ____ effort towards this study.",1=almost no; 2=very little; 3=some; 4=quite a bit; 5=a lot of
+acp_dfg_7,Q224,questionnaire,"Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty! I gave this study ___ attention.",1=almost no; 2=very little of my; 3=some of my; 4=most of my; 5=my full
+acp_dfg_7,Q225,questionnaire,"In your honest opinion, should we use your data in our analyses? (Again your response will not affect your compensation.)",1=yes; 2=no
+acp_dfg_7,closeness,condition,closeness,1=control; 2=close; 3=distant
+acp_dfg_7,out_group_one,computed,,
+acp_dfg_7,out_group_two,computed,,
+acp_dfg_7,out_group_three,computed,,
+acp_dfg_7,out_group_four,computed,,
+acp_dfg_7,out_group_five,computed,,
+acp_dfg_7,out_group_six,computed,,
+acp_dfg_7,out_group_B,computed,,
+acp_dfg_7,filter_$,questionnaire,outgroup_1_2 >= 0 & outgroup_1_2 <= 3 & outgroup_2_2 >= 0 & outgroup_2_2 <= 6 & outgroup_3_2 >= 0 & outgroup_3_2 <= 9 & outgroup_4_2 >= 0 & outgroup_4_2 <= 12 & outgroup_5_2 >= 0 & outgroup_5_2 <= 15 & outgroup_6_2 >= 0 & outgroup_6_2 <= 18 (FILTER),0=Not Selected; 1=Selected

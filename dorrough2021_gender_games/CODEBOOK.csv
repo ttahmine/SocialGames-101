@@ -1,0 +1,18 @@
+Field,Meaning in this study,Source
+participant_id,"Participant code DGG_ followed by a number (0001-3122): countries in the order of the survey's language ids (USA, Sweden, Spain, Japan, China, Russia, Chile, Mexico, Colombia, Indonesia), then panel member. The same code in exp1.csv (part 1) and exp2.csv (part 2). The panel ID and the self-made participant codes are not used.","link_id (replaces the panel ID p_0001), nation"
+participant_type,"type_1 is the participant's country, chosen on the first page of each part; it sets the language version. Constant within participant_id.",nation
+session_status,"complete (Unipark disposition 31 or 32), or left_before_end_screen (disposition 22).",dispcode
+duration,"Time in the survey part, in seconds.",duration
+treatment,"exp1: factor_1 is the random order of the three blocks of part 1, e.g. svo_risk_ratings (SVO slider, risk lotteries, ratings of men and women). exp2: factor_1 is the participant's random role in the third-party game: role_C (decides whether to give 50 of 100 Talers to Person D), role_D (passive) or role_E (third party: keeps, compensates D or punishes C). Blank for 3 participants who left before the role pages.","page_history (rnd_pg_2557818); role pages reached"
+role,"exp2 only: A in the prisoner's dilemma (both players are Person A for themselves); C or E in the third-party game.",Survey pages
+game,"exp1: 1, the SVO Slider Measure. exp2: 1 and 2, the prisoner's dilemma with the first and second partner shown; 3 and 4, the third-party game (role C: one page per Person D; role E: one page per pair of Person C and Person D, each with an unfair and a fair situation).",page_history
+stage,"svo (six items); pd (transfer in the prisoner's dilemma); expectation (expected transfer from the same partner, shown in the text unmarked); allocation (role C); third_party (role E); comprehension (the five PD questions and the two third-party questions; everyone in the data answered them correctly); risk (10 lottery choices); questionnaire (ratings of men and women, general trust, deserved transfers, general risk).",Survey pages
+response_order,"Position of the game responses, 0-5 in exp1, 0-1 for the PD and 2-5 (role E) or 2-3 (role C) in exp2, in the order answered.",page_history
+partner_type,"pd, expectation: type_1 is the partner's gender. allocation: type_1 is the gender of Person D. third_party: partner_1_type_1 is the gender of Person C (the same as the participant's), partner_2_type_1 that of Person D. Questionnaire rows about men or women name the gender rated.",Page and variable names
+question_id,"Raw variable name. third_party rows: the common stem of the three entries, e.g. MRoleE_male_unfair (M/F: participant's gender; male/female: Person D; unfair: Person C keeps 100, fair: keeps 50).",Data_T1.csv / Data_T2.csv
+question,"Wording the participant saw, in their language version (survey export).",Part1_final.gpx / Part2_final.gpx
+response_set,"The options as printed (SVO: nine allocations you-other; PD: 0-100 in steps of 10). third_party: the three entries (item_1 keep, item_2 compensate, item_3 punish) with their printed labels, each 0-50, adding up to 50.",Survey export
+response,"SVO: the chosen allocation as printed (you-other). pd, expectation: Talers. allocation: Talers transferred to Person D (0 or 50). third_party: item_1=..; item_2=..; item_3=.. Talers kept, given to Person D as compensation, and spent on punishing Person C. risk: lottery A or B. Others as recorded.",Data_T1.csv / Data_T2.csv
+age,"Age in years, as typed in; blank where the entry was not a whole number.",Age
+gender,"female, male or other, as stated in that part.",Sex
+country_of_residence,The participant's country (see participant_type).,nation

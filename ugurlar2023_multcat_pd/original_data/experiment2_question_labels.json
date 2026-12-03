@@ -1,0 +1,160 @@
+{
+  "labels": {
+    "Progress": "Progress",
+    "Duration (in seconds)": "Duration (in seconds)",
+    "Finished": "Finished",
+    "Q27": "General information\n\n \n\nThe purpose of this study is to explore resource allocation patterns in interpersonal interactions. Specifically, we will ask you to allocate certain payoffs between yourself and another person. After the resource allocation task, we will ask you to complete questionnaires that assess your thoughts and attitudes about the game and your counterpart. We will also ask you to provide demographic information. Overall, this survey will take approximately 8 minutes. For your participation in this study, you will receive a Prolific payment of €0.90. You will also receive a bonus payment based on your decision and the decision of one other participant who also participates in the study. \n\n\n\nYou must be at least 18 years old to participate in this study. There are no obvious risks to participating. The risks to participating are no greater than those encountered in everyday life. You will never be pressed for an answer, and your answers will never be judged. \n\n\n\nYour participation in this stu",
+    "Q62": "The question below aims to check whether you have understood the instructions.     How much will you earn if both of you choose to:    (a) give away all of your 50 cents;   (b) keep all of your 50 cents?        Please select the option that gives the corr",
+    "Q65": "The question below aims to check whether you have understood the instructions.\n\n\n \nHow much will you earn if both of you choose to:\n\n \n(a) give away all of your 50 cents; \n\n(b) keep all of your 50 cents?\n\n \n\n \n\nPlease select the option that gives the correct answer both for (a) AND (b).",
+    "Contribution_BL_1": "The allocation below is between you and your interaction partner \n\nwho is black and liberal. \n\n \n\nHow many cents do you wish to give the black and liberal interaction partner? - 1",
+    "Contribution_BC_1": "The allocation below is between you and your interaction partner \n\nwho is black and conservative. \n\n \n\nHow many cents do you wish to give the black and conservative interaction partner? - 1",
+    "Contribution_WL_1": "The allocation below is between you and your interaction partner \n\nwho is white and liberal. \n\n \n\nHow many cents do you wish to give the white and liberal interaction partner? - 1",
+    "Contribution_WC_1": "The allocation below is between you and your interaction partner \n\nwho is white and conservative. \n\n \n\nHow many cents do you wish to give to the white and conservative interaction partner? - 1",
+    "FL_12_DO_BL_Decision": "FL_12 - Block Randomizer - Display Order BL_Decision",
+    "FL_12_DO_BC_Decision": "FL_12 - Block Randomizer - Display Order BC_Decision",
+    "FL_12_DO_WL_Decision": "FL_12 - Block Randomizer - Display Order WL_Decision",
+    "FL_12_DO_WC_Decision": "FL_12 - Block Randomizer - Display Order WC_Decision",
+    "Belief_BL_1": "..............................................................................................\n\n \n\nHow many of his or her 50 cents do you think the black and liberal interaction partner has sent to you? - 1",
+    "Belief_BC_1": "..............................................................................................\n\n \n\nHow many of his or her 50 cents do you think the black and conservative interaction partner has sent to you? - 1",
+    "Belief_WL_1": ".............................................................................................\nHow many of his or her 50 cents do you think the white and liberal interaction partner has sent to you? - 1",
+    "Belief_WC_1": "..............................................................................................\n\n \n\nHow many of his or her 50 cents do you think the white and conservative interaction partner has sent to you?\n\n \n.Skin .QuestionBody { overflow-x: hidden; } .Skin #Buttons #PreviousButton { display: none; } - 1",
+    "Closeness_BL": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is black and liberal:",
+    "Closeness_BC": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is black and conservative:",
+    "Closeness_WL": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is white and liberal:",
+    "Closeness_WC": "Please select one of the seven pictures below that best describes the relationship between you and the participant who is white and conservative:",
+    "political_closeness": "Please select one of the seven pictures below that best describes the relationship between conservatives and liberals.",
+    "ethnic_closness": "Please select one of the seven pictures below that best describes the relationship between black and white people.",
+    "age": "How old are you?",
+    "gender": "What is your gender?",
+    "Education": "What is the highest educational level you have reached?",
+    "Residency": "What is your current country of residence?",
+    "Ethicity": "What is your ethnicity?",
+    "politics": "What is your political view?",
+    "Group": null,
+    "own_political": null,
+    "own_ethnicity": null,
+    "ingroup": "contribution",
+    "outgroup": "contribution",
+    "crossed_pol": "contribution",
+    "crossed_eth": "contribution"
+  },
+  "value_labels": {
+    "Finished": {
+      "0": "False",
+      "1": "True"
+    },
+    "Q27": {
+      "1": "Yes, I am 18 or older and would like to take part in this study",
+      "2": "No, I would not like to participate"
+    },
+    "Q62": {
+      "1": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "2": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents.",
+      "4": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "5": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents."
+    },
+    "Q65": {
+      "1": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "2": "(a) I will earn 50 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents.",
+      "4": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 50 cents, if both of us keep all of your 50 cents.",
+      "5": "(a) I will earn 100 cents, if both of us give away all of your 50 cents.\n(b) I will earn 100 cents, if both of us keep all of your 50 cents."
+    },
+    "Closeness_BL": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_BC": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_WL": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "Closeness_WC": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7"
+    },
+    "political_closeness": {
+      "1": "IM_cUw7b1v1Py7eAqp",
+      "2": "IM_ac3dOo06dT5AA3r",
+      "3": "IM_3CcgidkAP1wDEsB",
+      "4": "IM_1IdXYVKwtDItwGh",
+      "5": "IM_3QM80TiURzLT9fn",
+      "6": "IM_6ncYYp2gspGKhM1",
+      "7": "IM_dpv8bLncGu85zKJ",
+      "8": "IM_cG5GqoaSZI7hqg5"
+    },
+    "ethnic_closness": {
+      "1": "IM_b29sPdBDnijRmp7",
+      "2": "IM_6VdYRST9XzDv4ax",
+      "3": "IM_0IXLIF8OqKdz1yZ",
+      "4": "IM_3I2EdsPsQ1MuMu1",
+      "5": "IM_0rGfNKQLNnlEPpH",
+      "6": "IM_23vMEc4tdao9TyB",
+      "7": "IM_0wfM3JS01qMl0vr",
+      "8": "IM_8odhGmWN1XYPXHn"
+    },
+    "gender": {
+      "1": "Female",
+      "2": "Male",
+      "3": "Other"
+    },
+    "Education": {
+      "1": "Less than undergraduate degree",
+      "2": "Undergraduate degree",
+      "3": "Master's degree",
+      "4": "Doctorate",
+      "5": "Other"
+    },
+    "Residency": {
+      "1": "US",
+      "2": "Other"
+    },
+    "Ethicity": {
+      "1": "US",
+      "2": "Other",
+      "3": "Click to write Choice 3"
+    },
+    "politics": {
+      "1": "US",
+      "2": "Other",
+      "3": "Click to write Choice 3"
+    },
+    "Group": {
+      "1": "Wh_Lib",
+      "2": "Wh_Con",
+      "3": "Bl_Lib",
+      "4": "Bl_Con"
+    },
+    "own_political": {
+      "1": "Liberal",
+      "2": "Conservative"
+    },
+    "own_ethnicity": {
+      "1": "Black",
+      "2": "White"
+    }
+  },
+  "source_sha256": "c6d3c5050b9448eb8e344b42738f6fdf71eca50236483b1899bbe489656999b8"
+}

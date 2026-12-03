@@ -1,0 +1,929 @@
+{
+ "Status": {
+  "label": "Response Type",
+  "values": {
+   "0": "IP Address",
+   "1": "Survey Preview",
+   "2": "Survey Test",
+   "4": "Imported",
+   "8": "Spam",
+   "9": "Survey Preview Spam",
+   "12": "Imported Spam",
+   "16": "Offline",
+   "17": "Offline Survey Preview",
+   "32": "EX",
+   "40": "EX Spam",
+   "48": "EX Offline"
+  }
+ },
+ "Progress": {
+  "label": "Progress"
+ },
+ "Duration__in_seconds_": {
+  "label": "Duration (in seconds)"
+ },
+ "Finished": {
+  "label": "Finished",
+  "values": {
+   "0": "False",
+   "1": "True"
+  }
+ },
+ "DistributionChannel": {
+  "label": "Distribution Channel"
+ },
+ "UserLanguage": {
+  "label": "User Language"
+ },
+ "consent": {
+  "label": "CONSENT TO PARTICIPATE IN RESEARCH\n\n\n\nYou are invited to participate in a research project conducted by Ann-Christin Posten and Pinar Ugurlar, University of Cologne. This form describes the project and what you may expect if you decide to participate.\n\n\nIn this study you will be asked to respond to mood questions and to imagine yourself in a couple of of situations. In the first situation, we will ask you to think yourself in an interaction with another person. We will ask you to specify how you would feel in this situation. Then, we will ask you to complete a resource allocation task between yourself and another person. \n\nPlease complete this study on your own time, when you are not rushed, in a quiet place. It will take about 5 minutes to complete. For your participation in this study, you will receive an Amazon payment of $0.70. The risks to participating are no greater than those encountered in everyday life. Your participation in this project is entirely voluntary. You may refuse to participate or withd",
+  "values": {
+   "1": "Yes, I would like to take part in this study and confirm that I AM A US RESIDENT, and I am 18 and older.",
+   "2": "No, I would not like to participate or am ineligible."
+  }
+ },
+ "PANAS_1": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Interested",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_2": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Distressed",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_3": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Excited",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_4": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Upset",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_5": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Strong",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_6": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Guilty",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_7": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Scared",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_8": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Hostile",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_9": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Enthusiastic",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_10": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Proud",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_11": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Irritable",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_12": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Alert",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_13": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Ashamed",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_14": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Inspired",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_15": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Nervous",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_16": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Determined",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_17": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Attentive",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_18": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Jittery",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_19": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Active",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "PANAS_20": {
+  "label": "Please indicate the extent you have felt this way over the past week. - Afraid",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little\n",
+   "3": "3\nModerately\n",
+   "4": "4\nQuite a bit\n",
+   "5": "5\nExtremely\n"
+  }
+ },
+ "I_would_share_1": {
+  "label": "I_would_share - I would feel comfortable sharing my results...",
+  "values": {
+   "1": "1\nVery slightly or not at all",
+   "2": "2\nA little",
+   "3": "3\nModerately",
+   "4": "4\nQuite a bit",
+   "5": "5\nExtremely"
+  }
+ },
+ "perceived_trust_1": {
+  "label": "perceived trust - ... trusts me.",
+  "values": {
+   "1": "0\n\nNot at all",
+   "2": "1\nVery slightly",
+   "3": "2\n\nSomewhat",
+   "4": "3\nModereate amount",
+   "5": "4\n\nMuch",
+   "6": "5\n\nVery much",
+   "7": "6\nExtremely much"
+  }
+ },
+ "Q110_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "Q110_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "Q110_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "Q110_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "distant_SVO_intro_1": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #1"
+ },
+ "distant_SVO_intro_2": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #2"
+ },
+ "distant_SVO_intro_3": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #3"
+ },
+ "distant_SVO_intro_4": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #4"
+ },
+ "distant_SVO_intro_5": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #5"
+ },
+ "distant_SVO_intro_6": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #6"
+ },
+ "distant_SVO_intro_7": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #7"
+ },
+ "distant_SVO_intro_8": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #8"
+ },
+ "distant_SVO_intro_9": {
+  "label": "Note that, once you click on one option, it will turn green. You have to click on the same option again to cancel your choice. Please be sure that there is only one marked option which shows your choice for each question.\n\n \n\nPlease study the example below and continue to start the task. - Region #9"
+ },
+ "SVO_one_1": {
+  "label": "SVO_one - Region #1"
+ },
+ "SVO_one_2": {
+  "label": "SVO_one - Region #2"
+ },
+ "SVO_one_3": {
+  "label": "SVO_one - Region #3"
+ },
+ "SVO_one_4": {
+  "label": "SVO_one - Region #4"
+ },
+ "SVO_one_5": {
+  "label": "SVO_one - Region #5"
+ },
+ "SVO_one_6": {
+  "label": "SVO_one - Region #6"
+ },
+ "SVO_one_7": {
+  "label": "SVO_one - Region #7"
+ },
+ "SVO_one_8": {
+  "label": "SVO_one - Region #8"
+ },
+ "SVO_one_9": {
+  "label": "SVO_one - Region #9"
+ },
+ "SVO_two_1": {
+  "label": "SVO_two - Region #1"
+ },
+ "SVO_two_2": {
+  "label": "SVO_two - Region #2"
+ },
+ "SVO_two_3": {
+  "label": "SVO_two - Region #3"
+ },
+ "SVO_two_4": {
+  "label": "SVO_two - Region #4"
+ },
+ "SVO_two_5": {
+  "label": "SVO_two - Region #5"
+ },
+ "SVO_two_6": {
+  "label": "SVO_two - Region #6"
+ },
+ "SVO_two_7": {
+  "label": "SVO_two - Region #7"
+ },
+ "SVO_two_8": {
+  "label": "SVO_two - Region #8"
+ },
+ "SVO_two_9": {
+  "label": "SVO_two - Region #9"
+ },
+ "SVO_three_1": {
+  "label": "SVO_three - Region #1"
+ },
+ "SVO_three_2": {
+  "label": "SVO_three - Region #2"
+ },
+ "SVO_three_3": {
+  "label": "SVO_three - Region #3"
+ },
+ "SVO_three_4": {
+  "label": "SVO_three - Region #4"
+ },
+ "SVO_three_5": {
+  "label": "SVO_three - Region #5"
+ },
+ "SVO_three_6": {
+  "label": "SVO_three - Region #6"
+ },
+ "SVO_three_7": {
+  "label": "SVO_three - Region #7"
+ },
+ "SVO_three_8": {
+  "label": "SVO_three - Region #8"
+ },
+ "SVO_three_9": {
+  "label": "SVO_three - Region #9"
+ },
+ "SVO_four_1": {
+  "label": "SVO_four - Region #1"
+ },
+ "SVO_four_2": {
+  "label": "SVO_four - Region #2"
+ },
+ "SVO_four_3": {
+  "label": "SVO_four - Region #3"
+ },
+ "SVO_four_4": {
+  "label": "SVO_four - Region #4"
+ },
+ "SVO_four_5": {
+  "label": "SVO_four - Region #5"
+ },
+ "SVO_four_6": {
+  "label": "SVO_four - Region #6"
+ },
+ "SVO_four_7": {
+  "label": "SVO_four - Region #7"
+ },
+ "SVO_four_8": {
+  "label": "SVO_four - Region #8"
+ },
+ "SVO_four_9": {
+  "label": "SVO_four - Region #9"
+ },
+ "SVO_five_1": {
+  "label": "SVO_five - Region #1"
+ },
+ "SVO_five_2": {
+  "label": "SVO_five - Region #2"
+ },
+ "SVO_five_3": {
+  "label": "SVO_five - Region #3"
+ },
+ "SVO_five_4": {
+  "label": "SVO_five - Region #4"
+ },
+ "SVO_five_5": {
+  "label": "SVO_five - Region #5"
+ },
+ "SVO_five_6": {
+  "label": "SVO_five - Region #6"
+ },
+ "SVO_five_7": {
+  "label": "SVO_five - Region #7"
+ },
+ "SVO_five_8": {
+  "label": "SVO_five - Region #8"
+ },
+ "SVO_five_9": {
+  "label": "SVO_five - Region #9"
+ },
+ "SVO_six_1": {
+  "label": "SVO_six - Region #1"
+ },
+ "SVO_six_2": {
+  "label": "SVO_six - Region #2"
+ },
+ "SVO_six_3": {
+  "label": "SVO_six - Region #3"
+ },
+ "SVO_six_4": {
+  "label": "SVO_six - Region #4"
+ },
+ "SVO_six_5": {
+  "label": "SVO_six - Region #5"
+ },
+ "SVO_six_6": {
+  "label": "SVO_six - Region #6"
+ },
+ "SVO_six_7": {
+  "label": "SVO_six - Region #7"
+ },
+ "SVO_six_8": {
+  "label": "SVO_six - Region #8"
+ },
+ "SVO_six_9": {
+  "label": "SVO_six - Region #9"
+ },
+ "Closeness_manipulati_1": {
+  "label": "In the scale below, please rate to what extent you feel close the following people from your list: - [QID397-ChoiceTextEntryValue]",
+  "values": {
+   "1": "1.\nNot close at all",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Very close"
+  }
+ },
+ "Q114_1": {
+  "label": "In the scale below, please rate to what extent you feel close the following people from your list: - [QID398-ChoiceTextEntryValue]",
+  "values": {
+   "1": "1.\nNot close at all",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7",
+   "8": "8",
+   "9": "9",
+   "10": "10. Very close"
+  }
+ },
+ "Device": {
+  "label": "To conclude, please answer these final questions:\n\nWhich kind of device did you use while participating in this study?",
+  "values": {
+   "1": "Smartphone",
+   "2": "Tablet",
+   "3": "Laptop",
+   "4": "Computer"
+  }
+ },
+ "Navigate": {
+  "label": "How did you navigate among choices?",
+  "values": {
+   "1": "By touchpad",
+   "2": "By mouse",
+   "3": "Other"
+  }
+ },
+ "Edu": {
+  "label": "What is the highest level of education you have attained?",
+  "values": {
+   "1": "Some high school",
+   "2": "High school degree",
+   "3": "Some college",
+   "4": "Bachelor's degree",
+   "5": "Master's degree",
+   "6": "PhD"
+  }
+ },
+ "Gender": {
+  "label": "What is your gender?",
+  "values": {
+   "1": "Male",
+   "2": "Female",
+   "3": "Other"
+  }
+ },
+ "Age": {
+  "label": "What is your age?"
+ },
+ "Native": {
+  "label": "Is English your native language?",
+  "values": {
+   "1": "Yes",
+   "2": "No"
+  }
+ },
+ "Q223": {
+  "label": "It is vital to our study that we only include responses from people that devoted their full attention to this study. Otherwise, years of effort (the researchers’ and the time of other participants) could be wasted. You will receive your compensation no matter what, however, please tell us how much effort you put forth towards this study.\n\nI put forth ____ effort towards this study.",
+  "values": {
+   "1": "almost no",
+   "2": "very little",
+   "3": "some",
+   "4": "quite a bit",
+   "5": "a lot of"
+  }
+ },
+ "Q224": {
+  "label": "Also, often there are several distractions present during studies (other people, TV, music, etc.). Please indicate how much attention you paid to this study. Again, you will receive your compensation no matter what. We appreciate your honesty!\n\n\n\nI gave this study ___ attention.",
+  "values": {
+   "1": "almost no",
+   "2": "very little of my",
+   "3": "some of my",
+   "4": "most of my",
+   "5": "my full"
+  }
+ },
+ "Q225": {
+  "label": "In your honest opinion, should we use your data in our analyses?\n(Again your response will not affect your compensation.)",
+  "values": {
+   "1": "yes",
+   "2": "no"
+  }
+ },
+ "trust": {
+  "label": "trust"
+ },
+ "close.0": {
+  "label": "close"
+ },
+ "sl_one_me_1": {
+  "label": ""
+ },
+ "sl_one_me_2": {
+  "label": ""
+ },
+ "sl_one_me_3": {
+  "label": ""
+ },
+ "sl_one_me_4": {
+  "label": ""
+ },
+ "sl_one_me_5": {
+  "label": ""
+ },
+ "sl_one_me_6": {
+  "label": ""
+ },
+ "sl_one_me_7": {
+  "label": ""
+ },
+ "sl_one_me_8": {
+  "label": ""
+ },
+ "sl_one_me_9": {
+  "label": ""
+ },
+ "sl_one_ot_1": {
+  "label": ""
+ },
+ "sl_one_ot_2": {
+  "label": ""
+ },
+ "sl_one_ot_3": {
+  "label": ""
+ },
+ "sl_one_ot_4": {
+  "label": ""
+ },
+ "sl_one_ot_5": {
+  "label": ""
+ },
+ "sl_one_ot_6": {
+  "label": ""
+ },
+ "sl_one_ot_7": {
+  "label": ""
+ },
+ "sl_one_ot_8": {
+  "label": ""
+ },
+ "sl_one_ot_9": {
+  "label": ""
+ },
+ "sl_two_me_1": {
+  "label": ""
+ },
+ "sl_two_me_2": {
+  "label": ""
+ },
+ "sl_two_me_3": {
+  "label": ""
+ },
+ "sl_two_me_4": {
+  "label": ""
+ },
+ "sl_two_me_5": {
+  "label": ""
+ },
+ "sl_two_me_6": {
+  "label": ""
+ },
+ "sl_two_me_7": {
+  "label": ""
+ },
+ "sl_two_me_8": {
+  "label": ""
+ },
+ "sl_two_me_9": {
+  "label": ""
+ },
+ "sl_two_ot_1": {
+  "label": ""
+ },
+ "sl_two_ot_2": {
+  "label": ""
+ },
+ "sl_two_ot_3": {
+  "label": ""
+ },
+ "sl_two_ot_4": {
+  "label": ""
+ },
+ "sl_two_ot_5": {
+  "label": ""
+ },
+ "sl_two_ot_6": {
+  "label": ""
+ },
+ "sl_two_ot_7": {
+  "label": ""
+ },
+ "sl_two_ot_8": {
+  "label": ""
+ },
+ "sl_two_ot_9": {
+  "label": ""
+ },
+ "sl_three_me_1": {
+  "label": ""
+ },
+ "sl_three_me_2": {
+  "label": ""
+ },
+ "sl_three_me_3": {
+  "label": ""
+ },
+ "sl_three_me_4": {
+  "label": ""
+ },
+ "sl_three_me_5": {
+  "label": ""
+ },
+ "sl_three_me_6": {
+  "label": ""
+ },
+ "sl_three_me_7": {
+  "label": ""
+ },
+ "sl_three_me_8": {
+  "label": ""
+ },
+ "sl_three_me_9": {
+  "label": ""
+ },
+ "sl_three_ot_1": {
+  "label": ""
+ },
+ "sl_three_ot_2": {
+  "label": ""
+ },
+ "sl_three_ot_3": {
+  "label": ""
+ },
+ "sl_three_ot_4": {
+  "label": ""
+ },
+ "sl_three_ot_5": {
+  "label": ""
+ },
+ "sl_three_ot_6": {
+  "label": ""
+ },
+ "sl_three_ot_7": {
+  "label": ""
+ },
+ "sl_three_ot_8": {
+  "label": ""
+ },
+ "sl_three_ot_9": {
+  "label": ""
+ },
+ "sl_four_me_1": {
+  "label": ""
+ },
+ "sl_four_me_2": {
+  "label": ""
+ },
+ "sl_four_me_3": {
+  "label": ""
+ },
+ "sl_four_me_4": {
+  "label": ""
+ },
+ "sl_four_me_5": {
+  "label": ""
+ },
+ "sl_four_me_6": {
+  "label": ""
+ },
+ "sl_four_me_7": {
+  "label": ""
+ },
+ "sl_four_me_8": {
+  "label": ""
+ },
+ "sl_four_me_9": {
+  "label": ""
+ },
+ "sl_four_ot_1": {
+  "label": ""
+ },
+ "sl_four_ot_2": {
+  "label": ""
+ },
+ "sl_four_ot_3": {
+  "label": ""
+ },
+ "sl_four_ot_4": {
+  "label": ""
+ },
+ "sl_four_ot_5": {
+  "label": ""
+ },
+ "sl_four_ot_6": {
+  "label": ""
+ },
+ "sl_four_ot_7": {
+  "label": ""
+ },
+ "sl_four_ot_8": {
+  "label": ""
+ },
+ "sl_four_ot_9": {
+  "label": ""
+ },
+ "sl_five_me_1": {
+  "label": ""
+ },
+ "sl_five_me_2": {
+  "label": ""
+ },
+ "sl_five_me_3": {
+  "label": ""
+ },
+ "sl_five_me_4": {
+  "label": ""
+ },
+ "sl_five_me_5": {
+  "label": ""
+ },
+ "sl_five_me_6": {
+  "label": ""
+ },
+ "sl_five_me_7": {
+  "label": ""
+ },
+ "sl_five_me_8": {
+  "label": ""
+ },
+ "sl_five_me_9": {
+  "label": ""
+ },
+ "sl_five_ot_1": {
+  "label": ""
+ },
+ "sl_five_ot_2": {
+  "label": ""
+ },
+ "sl_five_ot_3": {
+  "label": ""
+ },
+ "sl_five_ot_4": {
+  "label": ""
+ },
+ "sl_five_ot_5": {
+  "label": ""
+ },
+ "sl_five_ot_6": {
+  "label": ""
+ },
+ "sl_five_ot_7": {
+  "label": ""
+ },
+ "sl_five_ot_8": {
+  "label": ""
+ },
+ "sl_five_ot_9": {
+  "label": ""
+ },
+ "sl_six_me_1": {
+  "label": ""
+ },
+ "sl_six_me_2": {
+  "label": ""
+ },
+ "sl_six_me_3": {
+  "label": ""
+ },
+ "sl_six_me_4": {
+  "label": ""
+ },
+ "sl_six_me_5": {
+  "label": ""
+ },
+ "sl_six_me_6": {
+  "label": ""
+ },
+ "sl_six_me_7": {
+  "label": ""
+ },
+ "sl_six_me_8": {
+  "label": ""
+ },
+ "sl_six_me_9": {
+  "label": ""
+ },
+ "sl_six_ot_1": {
+  "label": ""
+ },
+ "sl_six_ot_2": {
+  "label": ""
+ },
+ "sl_six_ot_3": {
+  "label": ""
+ },
+ "sl_six_ot_4": {
+  "label": ""
+ },
+ "sl_six_ot_5": {
+  "label": ""
+ },
+ "sl_six_ot_6": {
+  "label": ""
+ },
+ "sl_six_ot_7": {
+  "label": ""
+ },
+ "sl_six_ot_8": {
+  "label": ""
+ },
+ "sl_six_ot_9": {
+  "label": ""
+ },
+ "as": {
+  "label": ""
+ },
+ "ao": {
+  "label": ""
+ },
+ "aomin": {
+  "label": ""
+ },
+ "asmin": {
+  "label": ""
+ },
+ "aomin_to_asmin": {
+  "label": ""
+ },
+ "filter_$": {
+  "label": "Native = 1 (FILTER)",
+  "values": {
+   "0": "Not Selected",
+   "1": "Selected"
+  }
+ },
+ "PA": {
+  "label": ""
+ },
+ "NA": {
+  "label": ""
+ }
+}

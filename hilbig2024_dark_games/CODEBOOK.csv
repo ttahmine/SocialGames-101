@@ -1,0 +1,14 @@
+Field,Meaning in this study,Source
+participant_id,"DG followed by the study number (02-10) and the participant's row (4 digits) in that study's data file. The authors' participant number is not used.",Row of <game>.csv
+session_status,"complete for everyone: the shared files hold the final samples.",<game>.csv
+role,"dictator, proposer, responder, trustor (faith game) or player (the three A/B games).",studies1-10_materials_complete.pdf
+game,"1: the one game of the study.",studies1-10_materials_complete.pdf
+stage,"choice: the decision.",studies1-10_materials_complete.pdf
+response_order,"0: the only decision.",
+question_id,"Source variable: GAME.",codebook.xlsx
+question,"The question and its two options as shown, German, typed from the authors' verbatim materials.",studies1-10_materials_complete.pdf
+response_set,"The two options, in the order shown.",studies1-10_materials_complete.pdf
+response,"The chosen option, in the words on the screen. GAME = 1 is the prosocial option, as coded in the article (Hilbig & Thielmann, 2025).",GAME
+age,"Age in years. Blank where missing.",age
+gender,"female, male or other.",sex
+country_of_residence,"ISO 3166-1 alpha-2 code (DE, AT, CH, ...). Blank where missing.",country

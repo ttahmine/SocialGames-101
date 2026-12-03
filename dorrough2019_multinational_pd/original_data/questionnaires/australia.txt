@@ -1,0 +1,372 @@
+Fragebogen
+1   Anfang
+Welcome and thank you for participating in our study conducted by the Max Planck Institute for Research on Collective Goods in Bonn in cooperation
+with the University of Siegen and the University of Göttingen.
+Please read the questions carefully and answer them honestly and as exactly as possible.
+The anonymity of all information provided is guaranteed and the data will only be used for scientific purposes.
+For your participation you will receive a fixed payment of 1 US Dollar*. In addition to that, you will receive a variable amount which will be paid as a
+bonus payment. The amount of this bonus payment depends on your decisions and the decisions of other participants during this study.
+At the end of the study, another participant will be randomly selected for you and the amount of your bonus payment will be calculated.
+You will need approximately 15 minutes to complete this study. The fixed and bonus payment can only be paid out if you have answered the
+questions completely and thoroughly.
+It is very important for our study and the scientific insights which we will gain from it that you answer the questions in our study in accordance with
+your personal opinions and convictions. Accordingly, nothing whatsoever that could help you is allowed to be used during the study. Please complete
+the study on your own!
+Please click on “continue” in order to start.
+We would like to thank you in advance for taking part!
+* The approximate current exchange rate is: 1 US Dollar = 1,40 Australian Dollar
+2   Informed_consent
+I confirm that I volunteered to participate in this research study as a participant. My data will be used for scientific purposes only. I am aware that I
+can quit the study at any time by closing the browser window. I’ve been assured complete anonymity. Data from this study will be analyzed and
+stored in a way that precludes anyone from drawing any inferences to individual persons. After completing the study, I am entitled to be informed
+about the background, the aim and the results of the study. I know that I have to claim this right by asking for the relevant information. The
+corresponding contact information will be given at the end of the study.
+If you do not want to participate in this study, please close your browser window now. By doing so, you lose all claims to get paid.
+I hereby confirm that I have read and understood the above text.
+3   Demographisches
+Please provide us with some personal information
+Sex
+male
+female
+Age
+Family status
+married
+living together as married
+divorced
+separated
+widowed
+single
+Highest educational degree
+Occupation
+How much money before all expenses do you have at your disposal every month?
+Please consider again the approximate current exchange rate of 1 Australian Dollar=0,70 US Dollars
+<250 US Dollars
+251-500 US Dollars
+501-1000 US Dollars
+1001-1500 US Dollars
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+1 von 9 11.10.2016 08:28
+
+1501-2000 US Dollars
+2001-3000 US Dollars
+>3001 US Dollars
+In which town do you live?
+Do you live in a town with more than 100 000 citizens?
+yes
+no
+In which country have you spent most of your life?
+Nationality
+Australia
+Chile
+England
+Austria
+Russia
+Venezuela
+3.1.1   Ende Quote
+Sorry, you do not meet all the requirements for participation. Thus, unfortunately, you cannot participate in this study.
+3.2.1   Ende Demographisches
+Sorry, you do not meet all the requirements for participation. Thus, unfortunately, you cannot participate in this study.
+4   Instruktionen
+In the following part of the study we introduce you to some situations. Please work on these tasks very carefully and take sufficient time to answer
+these questions conscientiously.
+You play the following game with several other persons. For your decisions you receive some information about the specific interaction partner and
+this interaction partner receives the same information about you.
+Please read the following description of the game carefully. Subsequently, you will have to answer four comprehension questions which you have to
+answer correctly to participate in the survey.
+Description of the game:
+You act as Person A, whereas the other person acts as Person B. You and Person B must make a similarly structured decision.
+For each decision Person A and Person B receive an initial endowment of one US Dollar. You have the opportunity to transfer any part of your
+endowment to Person B. You can only transfer amounts in steps of 10 cent - thus, you can only choose the following amounts [0, 10, 20, 30, 40, 50,
+60, 70, 80, 90, and 100 cent].
+The amount you transfer to Person B is doubled. That means that Person B receives twice the amount you have transferred to Person B. The other
+person acting as Person B has exactly the same alternatives that you have. Person B can also transfer any amount to you. The amount Person B
+transfers to you is also doubled. That means you receive twice the amount Person B has transferred to you.
+Of the 7 decisions that you will have to make during this game, one will be randomly selected at the end of the study, and your partner for that
+particular decision will be randomly selected as well. The amount of your bonus payment depends on your decision at a randomly selected question
+and the decision of your randomly selected partner for that question.
+Your bonus payment will be calculated as follows:
+Initial endowment
+- amount you choose to transfer to Person B
++ twice the amount Person B transferred to you
+= your personal bonus payment
+5   Verständnisfragen
+In the following part of the study you will be asked four comprehension questions to make sure you have understood the rules of the game.
+You will have three chances to answer each question correctly. If you do not succeed in answering each question correctly within these three
+attempts, you will not be able to participate in this study.
+6   V1
+1) What is your bonus payment if you transfer 1 US Dollar to person B and person B also transfers 1 US Dollar to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+2 von 9 11.10.2016 08:28
+
+7   V1.1
+You did not answer the question correctly. Please reconsider your answer.
+1) What is your bonus payment if you transfer 1 US Dollar to person B and person B also transfers 1 US Dollar to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+8   V1.2
+You did not answer the question correctly. Please reconsider your answer.
+1) What is your bonus payment if you transfer 1 US Dollar to person B and person B also transfers 1 US Dollar to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+9   Ende V1
+You have given too many incorrect answers. Thus, unfortunately, you cannot participate in this survey.
+10   V2
+2) What is your bonus payment if you transfer 0 US Dollars to person B and person B transfers 1 US Dollar to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+11   V2.1
+You did not answer the question correctly. Please reconsider your answer.
+2) What is your bonus payment if you transfer 0 US Dollars to person B and person B transfers 1 US Dollar to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+12   V2.2
+You did not answer the question correctly. Please reconsider your answer.
+2) What is your bonus payment if you transfer 0 US Dollars to person B and person B transfers 1 US Dollar to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+13   Ende V2
+You have given too many incorrect answers. Thus, unfortunately, you cannot participate in this survey.
+14   V3
+3) What is your bonus payment if you transfer 1 US Dollar to person B and person B transfers 0 US Dollars to you?
+0 US Dollars
+1 US Dollar
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+3 von 9 11.10.2016 08:28
+
+2 US Dollars
+3 US Dollars
+15   V3.1
+You did not answer the question correctly. Please reconsider your answer.
+3) What is your bonus payment if you transfer 1 US Dollar to person B and person B transfers 0 US Dollars to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+16   V3.2
+You did not answer the question correctly. Please reconsider your answer.
+3) What is your bonus payment if you transfer 1 US Dollar to person B and person B transfers 0 US Dollars to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+17   Ende V3
+You have given too many incorrect answers. Thus, unfortunately, you cannot participate in this survey.
+18   V4
+4) What is your bonus payment if you transfer 0 US Dollars to person B and person B also transfers 0 US Dollars to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+19   V4.1
+You did not answer the question correctly. Please reconsider your answer.
+4) What is your bonus payment if you transfer 0 US Dollars to person B and person B also transfers 0 US Dollars to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+20   V4.2
+You did not answer the question correctly. Please reconsider your answer.
+4) What is your bonus payment if you transfer 0 US Dollars to person B and person B also transfers 0 US Dollars to you?
+0 US Dollars
+1 US Dollar
+2 US Dollars
+3 US Dollars
+21   Ende V4
+You have given too many incorrect answers. Thus, unfortunately, you cannot participate in this survey.
+22   Prisoner's Dilemma
+On the following screens you will play the game described before with other persons. Each person is randomly selected. Additionally, we will ask you
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+4 von 9 11.10.2016 08:28
+
+to evaluate the behavior of your interaction partner.
+23   Zufällig a
+You play the game with a randomly chosen person from another country.
+a) Which amount would you like to transfer to this randomly chosen person?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24   Zufällig b
+b) What do you believe, which amount will this randomly chosen person transfer to you?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.1   Austria
+You play the game with a randomly chosen person from Austria.
+a) Which amount would you like to transfer to this randomly chosen person from Austria?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.1.1   Filler1-Fragen
+b) What do you believe, which amount will this randomly chosen person from Austria transfer to you?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.2   Venezuela
+You play the game with a randomly chosen person from Venezuela.
+a) Which amount would you like to transfer to this randomly chosen person from Venezuela?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.2.1   Filler1-Fragen
+b) What do you believe, which amount will this randomly chosen person from Venezuela transfer to you?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.3   Chile
+You play the game with a randomly chosen person from Chile.
+a) Which amount would you like to transfer to this randomly chosen person from Chile?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.3.1   Filler1-Fragen
+b) What do you believe, which amount will this randomly chosen person from Chile transfer to you?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.4   Australia
+You play the game with a randomly chosen person from Australia.
+a) Which amount would you like to transfer to this randomly chosen person from Australia?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.4.1   Filler1-Fragen
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+5 von 9 11.10.2016 08:28
+
+b) What do you believe, which amount will this randomly chosen person from Australia transfer to you?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.5   England
+You play the game with a randomly chosen person from England.
+a) Which amount would you like to transfer to this randomly chosen person from England?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.5.1   Filler1-Fragen
+b) What do you believe, which amount will this randomly chosen person from England transfer to you?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.6   Russia
+You play the game with a randomly chosen person from Russia.
+a) Which amount would you like to transfer to this randomly chosen person from Russia?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+24.1.6.1   Filler1-Fragen
+b) What do you believe, which amount will this randomly chosen person from Russia transfer to you?
+0 1 02 03 04 05 06 07 08 09 0 1 0 0
+25   Lieblingspartner
+When you reconsider the previous interactions - whom would you most like to interact with?
+A randomly chosen person from Venezuela.
+A randomly chosen person from Austria.
+A randomly chosen person from England.
+A randomly chosen person from Chile.
+A randomly chosen person from Russia.
+A randomly chosen person from Australia.
+26   Einschätzen
+In conclusion, we ask you to evaluate to which degree the following characteristics apply to various persons.
+27.1   Austria
+How do you evaluate an average person from Austria concerning the following characteristics?
+trustworthy untrustworthy
+unfriendly friendly
+athletic unathletic
+introverted extraverted
+generous stingy
+unattractive attractive
+spirited unspirited
+unlikeable likeable
+wealthy not wealthy
+27.2   Venezuela
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+6 von 9 11.10.2016 08:28
+
+How do you evaluate an average person from Venezuela concerning the following characteristics?
+trustworthy untrustworthy
+unfriendly friendly
+athletic unathletic
+introverted extraverted
+generous stingy
+unattractive attractive
+spirited unspirited
+unlikeable likeable
+wealthy not wealthy
+27.3   Chile
+How do you evaluate an average person from Chile concerning the following characteristics?
+trustworthy untrustworthy
+unfriendly friendly
+athletic unathletic
+introverted extraverted
+generous stingy
+unattractive attractive
+spirited unspirited
+unlikeable likeable
+wealthy not wealthy
+27.4   Australia
+How do you evaluate an average person from Australia concerning the following characteristics?
+trustworthy untrustworthy
+unfriendly friendly
+athletic unathletic
+introverted extraverted
+generous stingy
+unattractive attractive
+spirited unspirited
+unlikeable likeable
+wealthy not wealthy
+27.5   England
+How do you evaluate an average person from England concerning the following characteristics?
+trustworthy untrustworthy
+unfriendly friendly
+athletic unathletic
+introverted extraverted
+generous stingy
+unattractive attractive
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+7 von 9 11.10.2016 08:28
+
+spirited unspirited
+unlikeable likeable
+wealthy not wealthy
+27.6   Russia
+How do you evaluate an average person from Russia concerning the following characteristics?
+trustworthy untrustworthy
+unfriendly friendly
+athletic unathletic
+introverted extraverted
+generous stingy
+unattractive attractive
+spirited unspirited
+unlikeable likeable
+wealthy not wealthy
+28   Signalling
+Please imagine that you would play the previous game once again with different interaction partners from the respective countries.
+In each case you can decide whether you want to provide them with a single piece of information on your own nationality before they
+make their decision. Please indicate for each individual interaction partner whether you would like to provide this piece of
+information. If you decide not to do so, your interaction partner will only learn that you come from another country.
+Would you provide the respective interaction partners with a piece of information regarding your nationality?
+Yes No
+A randomly chosen person from Austria
+A randomly chosen person from
+Venezuela
+A randomly chosen person from Chile
+A randomly chosen person from Australia
+A randomly chosen person from Enland
+A randomly chosen person from Russia
+29   Anmerkungen
+Finally, you have the opportunity to express any thoughts about this study.
+Furthermore, we are interested in whether you have an idea of what the purpose of this study was.
+To get to the next page, please click on the “Continue” button.
+30   Ende
+You have answered all questions from the study.
+The fixed payment of 1 Dollar will be credited your account. Your bonus payment will be credited in the following days.
+If you have any questions concerning this study, please contact:
+Angela Dorrough
+Universität Siegen
+Adolf-Reichwein-Str. 2
+57068 Siegen
+Thank you for your participation!
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+8 von 9 11.10.2016 08:28
+
+Please click "continue" to finish the study!
+31   Endseite
+You have answered all questions from the study.
+The fixed payment of 1 Dollar will be credited your account. Your bonus payment will be credited in the following days.
+If you have any questions concerning this study, please contact:
+Angela Dorrough
+Universität Siegen
+Adolf-Reichwein-Str. 2
+57068 Siegen
+angela.dorrough@uni-siegen.de
+Thank you for your participation!
+Druckversion http://ww3.unipark.de/www/print_survey.php?syid=525987&__menu...
+9 von 9 11.10.2016 08:28

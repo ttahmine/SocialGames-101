@@ -1,0 +1,104 @@
+study,column,role,question,answer_labels
+cseb3_turkish,source_row,session,,
+cseb3_turkish,Status,session,Response Type,0=IP Address; 1=Survey Preview; 2=Survey Test; 4=Imported; 8=Spam; 9=Survey Preview Spam; 12=Imported Spam; 16=Offline; 17=Offline Survey Preview; 32=EX; 40=EX Spam; 48=EX Offline
+cseb3_turkish,Progress,session,Progress,
+cseb3_turkish,Duration__in_seconds_,session,Duration (in seconds),
+cseb3_turkish,Finished,session,Finished,0=False; 1=True
+cseb3_turkish,DistributionChannel,session,Distribution Channel,
+cseb3_turkish,UserLanguage,session,User Language,
+cseb3_turkish,Q27,consent,"Çalışma Hakkında Bilgilendirme Araştırmanın amacı: Bu çalışma, kişiler arası etkileşimlerde kaynak paylaşma biçimlerini incelemektedir. Bu çalışmada sizden varsayımsal olarak bazı kaynaklara sahip olduğunuzu düşünmenizi ve bu kaynakları kendiniz ve başka bir kişi arasında bölüştürmenizi isteyeceğiz. Kaynak paylaşma görevinden sonra, sizden gerçekleştirdiğiniz görev ve paylaştırma yaptığınız kişi ile ilgili düşüncelerinizi ve tutumlarınızı değerlendiren soruları yanıtlamanızı isteyeceğiz. Bu çalışma yaklaşık olarak 5-7 dakika sürecektir. Süreç: Çalışmaya katılımı onayladığınız durumda öncelikle kaynak paylaşımı görevi ile ilgili bilgilendirileceksiniz. Daha sonra katılımcıları gruplara ayırmak için size renk ve şekil tercihleri ile ilgili iki soru yöneltilecektir. Bu sorulara verdiğiniz cevaplara göre sizinle aynı gruba ve sizden farklı gruplara atanan kişilerle kaynak dağılımı görevini tamamlamanız i","1=Evet, 18 yaşında veya daha büyüğüm ve bu araştırmanın bir parçası olmak istiyorum.; 2=Hayır, bu araştırmaya katılmak istemiyorum."
+cseb3_turkish,Overview_First_Click,timing,Timing - First Click,
+cseb3_turkish,Overview_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Overview_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Overview_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,PD_ID_Inst_T_First_Click,timing,Timing - First Click,
+cseb3_turkish,PD_ID_Inst_T_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,PD_ID_Inst_T_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,PD_ID_Inst_T_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Q62,comprehension,Aşağıdaki soru kaynak paylaşımı görevini ne derece anladığınızı ölçmek için sorulmuştur. Şu iki durumda sizin kazancınız ne olur: a) ikiniz de 1000 liranın tamamını diğerinize vermeyi seçerseniz b) ikiniz de 1000 liranın tamamını kendinizde tutmaya karar verirseniz Lütfen hem (a) hem de (b) şıkkı için doğru olan cevabı seçiniz:,1=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.; 2=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım.; 4=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.; 5=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım.
+cseb3_turkish,Q64_First_Click,timing,Timing - First Click,
+cseb3_turkish,Q64_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Q64_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Q64_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Q65,comprehension,Aşağıdaki soru kaynak paylaşımı görevini ne derece anladığınızı ölçmek için sorulmuştur. Şu iki durumda sizin kazancınız ne olur: a) ikiniz de 1000 liranın tamamını diğerinize vermeyi seçerseniz b) ikiniz de 1000 liranın tamamını kendinizde tutmaya karar verirseniz Lütfen hem (a) hem de (b) şıkkı için doğru olan cevabı seçiniz:,1=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.; 2=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 1000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım.; 4=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 1000 TL kazanırım.; 5=(a) Eğer ikimiz de 1000 liranın tamamını diğerine verirsek ben 2000 TL kazanırım. (b) Eğer ikimiz de 1000 liranın tamamını kendimizde tutmaya karar verirsek ben 2000 TL kazanırım.
+cseb3_turkish,Q86_First_Click,timing,Timing - First Click,
+cseb3_turkish,Q86_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Q86_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Q86_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,own_shape,questionnaire,Aşağıdaki şekillerden hangisini tercih edersiniz?,1=a; 2=b
+cseb3_turkish,own_color,questionnaire,Aşağıdaki renklerden hangisini tercih edersiniz?,1=Yeşil; 2=Mavi
+cseb3_turkish,Q87_First_Click,timing,Timing - First Click,
+cseb3_turkish,Q87_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Q87_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Q87_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Contribution_BT_1,game_decision,"Aşağıdaki paylaşım sizinle ""Mavi Üçgenler"" grubundan bir kişi arasındadır. ""Mavi Üçgenler"" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1",
+cseb3_turkish,Contribution_BC_First_Click,timing,Timing - First Click,
+cseb3_turkish,Contribution_BC_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Contribution_BC_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Contribution_BC_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Q60_First_Click,timing,Timing - First Click,
+cseb3_turkish,Q60_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Q60_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Q60_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Contribution_GT_1,game_decision,"Aşağıdaki paylaşım sizinle ""Yeşil Üçgenler"" grubundaki bir kişi arasındadır. ""Yeşil Üçgenler"" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1",
+cseb3_turkish,ContributionT_BC_First_Click,timing,Timing - First Click,
+cseb3_turkish,ContributionT_BC_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,ContributionT_BC_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,ContributionT_BC_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Q62_First_Click,timing,Timing - First Click,
+cseb3_turkish,Q62_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Q62_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Q62_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Contribution_GS_1,game_decision,"Aşağıdaki paylaşım sizinle ""Yeşil Kareler"" grubundaki bir kişi arasındadır. ""Yeşil Kareler"" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1",
+cseb3_turkish,ContributionT_WL_First_Click,timing,Timing - First Click,
+cseb3_turkish,ContributionT_WL_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,ContributionT_WL_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,ContributionT_WL_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Q64_First_Click.0,timing,Timing - First Click,
+cseb3_turkish,Q64_Last_Click.0,timing,Timing - Last Click,
+cseb3_turkish,Q64_Page_Submit.0,timing,Timing - Page Submit,
+cseb3_turkish,Q64_Click_Count.0,timing,Timing - Click Count,
+cseb3_turkish,Contribution_BS_1,game_decision,"Aşağıdaki paylaşım sizinle ""Mavi Kareler"" grubundaki bir kişi arasındadır . ""Mavi Kareler"" grubundaki partnerinize kaç lira göndermek istiyorsunuz? - 1",
+cseb3_turkish,ContributionT_WC_First_Click,timing,Timing - First Click,
+cseb3_turkish,ContributionT_WC_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,ContributionT_WC_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,ContributionT_WC_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Q66_First_Click,timing,Timing - First Click,
+cseb3_turkish,Q66_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Q66_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Q66_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Closeness_GS,questionnaire,"Lütfen aşağıdaki çember çiftleri arasında sizinle ""Yeşil Kareler"" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7
+cseb3_turkish,Closeness_T_NL_First_Click,timing,Timing - First Click,
+cseb3_turkish,Closeness_T_NL_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Closeness_T_NL_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Closeness_T_NL_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Closeness_GT,questionnaire,"Lütfen aşağıdaki çember çiftleri arasında sizinle ""Yeşil Üçgenler"" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7
+cseb3_turkish,Closeness_T_BL_First_Click,timing,Timing - First Click,
+cseb3_turkish,Closeness_T_BL_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Closeness_T_BL_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Closeness_T_BL_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Closeness_BS,questionnaire,"Lütfen aşağıdaki çember çiftleri arasında sizinle ""Mavi Kareler"" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7
+cseb3_turkish,Closeness_T_WL_First_Click,timing,Timing - First Click,
+cseb3_turkish,Closeness_T_WL_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Closeness_T_WL_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Closeness_T_WL_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,Closeness_BT,questionnaire,"Lütfen aşağıdaki çember çiftleri arasında sizinle ""Mavi Üçgenler"" grubundaki diğer kişi arasındaki ilişkiyi en iyi ifade edeni seçiniz:",1=1; 2=2; 3=3; 4=4; 5=5; 6=6; 7=7
+cseb3_turkish,Closeness_T_WC_First_Click,timing,Timing - First Click,
+cseb3_turkish,Closeness_T_WC_Last_Click,timing,Timing - Last Click,
+cseb3_turkish,Closeness_T_WC_Page_Submit,timing,Timing - Page Submit,
+cseb3_turkish,Closeness_T_WC_Click_Count,timing,Timing - Click Count,
+cseb3_turkish,SCC_1,questionnaire,Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kendime ilişkin inançlarım sıklıkla birbiriyle çatışır.,1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_2,questionnaire,"Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kendim hakkında bir gün bir görüş, başka bir gün ise farklı bir görüşüm olabilir.",1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_3,questionnaire,Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Nasıl bir kişi olduğumu merak etmekle çok zaman geçiririm.,1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_4,questionnaire,"Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Bazen, gerçekten göründüğüm gibi birisi olmadığımı hissediyorum.",1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_5,questionnaire,"Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Geçmişte nasıl bir kişi olduğumu düşündüğümde, gerçekte nasıl biri olduğumdan emin değilim.",1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_6,questionnaire,Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kişiliğimin farklı yönleri arasında pek çelişki yoktur.,1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_7,questionnaire,Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Bazen başkalarını kendimi tanıdığımdan daha iyi tanıdığımı düşünüyorum,1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_8,questionnaire,Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kendim hakkındaki görüşlerim çok sık değişiyor gibi.,1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_9,questionnaire,"Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Kişiliğimi nasıl tanımladığım sorulsa, yapacağım tanım bir günden diğerine değişebilir.",1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_10,questionnaire,"Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - İstesem bile başka birine, gerçekten nasıl biri olduğumu anlatabileceğimi sanmıyorum.",1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_11,questionnaire,"Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Genelde, kim ve nasıl bir kişi olduğum konusundaki görüşlerim açıktır.",1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,SCC_12,questionnaire,"Lütfen aşağıdaki ifadelerin sizi ne derece tanımladığını belirtiniz. - Benim için, bir konu hakkında karara varmak oldukça güç, çünkü ne istediğimi gerçekten bilmiyorum.",1=1 Kesinlikle Katılmıyorum; 2=2 Katılmıyorum; 9=3 Ne Katılıyorum Ne Katılmıyorum; 4=4 Katılıyorum; 5=5 Kesinlikle Katılıyorum
+cseb3_turkish,age,background,Kaç yaşındasınız?,
+cseb3_turkish,gender,background,Cinsiyetinizi işaretleyiniz. - Selected Choice,1=Female; 2=Male; 3=Other
+cseb3_turkish,gender_3_TEXT,questionnaire,Cinsiyetinizi işaretleyiniz. - Diğer - Text,

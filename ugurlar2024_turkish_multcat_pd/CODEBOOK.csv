@@ -1,0 +1,16 @@
+Field,Meaning in this study,Source
+participant_id,"Participant code TR1_ followed by the row in the source extract (source_row). Rows without any decision (9) are left out.",source_row
+participant_type,"The participant's group: type_1 colour (Green = Yeşil, Blue = Mavi), type_2 shape (Square = kare, picture a; Triangle = üçgen, picture b).","own_color, own_shape"
+session_status,"complete if the survey was finished and all four decisions are recorded; incomplete otherwise.","Finished; Contribution_*_1"
+duration,Time in the survey in seconds.,Duration__in_seconds_
+game,"1-4: the decision with a member of Mavi Üçgenler, Yeşil Üçgenler, Yeşil Kareler, Mavi Kareler. ORDER ASSUMED: the four decisions were shown in random order, which the export does not record; the number is the survey-flow position, not the position shown. Blank for other rows.",CSEB_3_280920 - Turkish.qsf (survey flow)
+stage,"comprehension (first try), comprehension_retry (second try after a wrong answer), preferences (shape and colour, which assign the group), decision (the game response), closeness (to each group, after the decisions), self_concept (self-concept clarity scale).",CSEB_3_280920 - Turkish.qsf
+response_order,"0-3 for the recorded decisions, in the assumed order. Blank for other rows.",assumed (see game)
+partner_type,"Decision: the partner's group, coded as participant_type. Closeness: the group the question asks about.",Contribution_*; Closeness_*
+question_id,Column name in the source extract.,cseb3_turkish_source.csv
+question,"Wording the participant saw, in Turkish, from the export's question labels (checked against the .qsf). Decision: the two paragraphs of the decision page.",cseb3_turkish_question_labels.json; CSEB_3_280920 - Turkish.qsf
+response_set,"The options as labelled in the export, separated by |. Decision: a slider from 0 to 1000 TL. Shape: a and b are the two pictures (a square, b triangle). Closeness: seven pictures of overlapping circles, not available.",cseb3_turkish_question_labels.json; .qsf slider settings
+response,"Decision: TL given to the partner (0-1000; hypothetical, given amounts are doubled). Other rows: the answer as labelled in the export.","Contribution_*_1; Q62, Q65, own_shape, own_color, Closeness_*, SCC_*"
+rt,"Decision: time on the decision page until it was submitted, in milliseconds (the page timer's Page Submit, in seconds, times 1000).","Contribution_BC, ContributionT_BC, ContributionT_WL, ContributionT_WC (Page_Submit)"
+age,Age in years.,age
+gender,"female, male or other.",gender

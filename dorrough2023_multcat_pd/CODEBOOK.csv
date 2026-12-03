@@ -1,0 +1,17 @@
+Field,Meaning in this study,Source
+participant_id,"Participant code: MC1B_ (Study 1b, exp1.csv) or MC1A_ (Study 1a, exp2.csv) followed by the row number in the original data file.",Row number in the export
+participant_type,"Numbered dimensions from the participant's preference answers: type_1 is color, type_2 texture and type_3 shape; e.g. type_1=Green; type_2=Dot; type_3=Triangle. Constant within participant_id. Blank missingness is preserved.","own_color, own_texture, own_shape"
+session_status,complete or incomplete.,Finished
+duration,"Total survey duration, in seconds; original values retained without conversion.",Duration (in seconds)
+game,"1-8 for the eight separate one-shot allocation matches, in the fixed survey-flow order. The source calls them rounds, but each interaction ends after one allocation. Blank for comprehension, preference questions and later group-level questionnaires; these are not linked to a specific realized partner.",survey.docx: resource-allocation instructions and fixed decision blocks before BlockRandomizer: 2
+stage,"In order: comprehension; comprehension_retry if required; preferences (three answers); decision (eight matches). Later questionnaire stages: closeness and expectations (counterbalanced, exact order unavailable), then norm. Labels never embed match numbers.",Survey flow and question labels; questionnaire randomizers
+response_order,"Position of the eight allocation decisions (0-7), in the fixed survey order. Blank for comprehension, preference and questionnaire answers.",survey.docx fixed decision flow
+partner_type,"Same numbered dimensions as participant_type (type_1 color, type_2 texture, type_3 shape). On decisions these describe the named partner category; on questionnaires they describe the category asked about. No actual partner IDs are recorded, so partner_id is omitted.",Decision and questionnaire source columns and labels
+question_id,"Column name in the original export, e.g. Q62 (comprehension), own_color (preference), Contribution_BT_2 (decision).",Export column names
+question,Wording the participant saw.,survey.docx
+response_set,"Options in the order shown, separated by |. Decisions: a slider from 0 to 50 cents.",survey.docx
+response,The participant's answer. Decisions: cents given to the partner (0–50; the amount given is doubled).,Export
+age,Age.,age
+gender,Self-reported gender.,gender
+education,Education level.,Education
+country_of_residence,United States or Other.,Residency

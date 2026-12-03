@@ -1,0 +1,1268 @@
+id;condition;Condition.f;isRR;consent;sex.f;age;language.f;education.f;status.f;studies.f;trust_rrt;trust_dq;Response;return_tg;time_trust;TIME001;TIME002;TIME003;TIME004;TIME005;TIME006;TIME007;TIME_SUM
+174;3;DQ-incentivized;0;1;f;61;native;University;in employment;NA;NA;1;0;NA;NA;39;50;34;68;NA;11;NA;202
+175;1;RRT;1;1;m;19;very good;Abitur;university student;engineering;2;NA;1;NA;NA;4;28;37;12;NA;5;NA;86
+176;1;RRT;1;1;m;46;native;Realschule;in employment;NA;1;NA;0;NA;NA;25;26;27;147;NA;15;NA;240
+177;3;DQ-incentivized;0;1;m;56;native;Realschule;in employment;NA;NA;2;1;NA;NA;10;6;28;68;NA;11;NA;123
+178;2;DQ-hypothetical;0;1;m;34;native;Realschule;in employment;NA;NA;2;1;6;NA;58;173;32;127;NA;110;14;259
+179;1;RRT;1;1;m;30;native;Abitur;NA;NA;1;NA;0;NA;NA;7;6;27;121;NA;22;NA;183
+180;1;RRT;1;1;m;19;native;Abitur;university student;engineering;1;NA;0;NA;NA;2;24;23;224;NA;3;NA;276
+183;3;DQ-incentivized;0;1;f;42;native;University;in employment;NA;NA;2;1;NA;NA;251;14;28;42;NA;10;NA;106
+184;2;DQ-hypothetical;0;1;m;49;native;Realschule;in employment;NA;NA;2;1;3;NA;37;35;53;85;NA;96;19;240
+185;3;DQ-incentivized;0;1;m;35;native;Realschule;in employment;NA;NA;1;0;NA;NA;170;42;18;69;NA;7;NA;148
+186;1;RRT;1;1;m;49;native;Realschule;retired;NA;2;NA;1;NA;NA;9;7;21;89;NA;3;NA;129
+187;2;DQ-hypothetical;0;1;m;25;very good;Abitur;in employment;law;NA;1;0;1;NA;41;17;36;77;NA;21;19;211
+188;1;RRT;1;1;f;34;native;Realschule;in employment;NA;1;NA;0;NA;NA;1834;35;21;127;NA;8;NA;203
+189;2;DQ-hypothetical;0;1;m;26;native;Abitur;university student;Other;NA;2;1;5;NA;2;6;28;58;NA;22;4;120
+190;3;DQ-incentivized;0;1;m;20;native;Abitur;university student;natural sciences;NA;2;1;NA;NA;66;12;25;67;NA;11;NA;181
+191;1;RRT;1;1;m;44;native;Realschule;in employment;NA;2;NA;1;NA;NA;2;3;22;101;NA;4;NA;132
+192;1;RRT;1;1;m;35;native;University;in employment;NA;1;NA;0;NA;NA;3;3;21;55;NA;3;NA;85
+193;2;DQ-hypothetical;0;1;f;33;native;University;in employment;NA;NA;2;1;4.5;NA;6;27;31;58;NA;57;11;190
+194;3;DQ-incentivized;0;1;m;63;native;Realschule;in employment;NA;NA;2;1;NA;NA;9;7;33;61;NA;13;NA;123
+195;1;RRT;1;1;f;22;native;Abitur;other;NA;1;NA;0;NA;NA;19;37;53;202;NA;16;NA;327
+196;1;RRT;1;1;m;42;native;University;in employment;economics;2;NA;1;NA;NA;3;2;15;59;NA;5;NA;84
+197;1;RRT;1;1;m;41;native;Abitur;retired;NA;1;NA;0;NA;NA;3;10;28;114;NA;15;NA;170
+198;2;DQ-hypothetical;0;1;f;45;native;Abitur;in employment;NA;NA;2;1;9;NA;20;25;27;47;NA;69;7;195
+199;3;DQ-incentivized;0;1;m;29;native;University;in employment;NA;NA;2;1;NA;NA;4;5;21;45;NA;6;NA;81
+200;1;RRT;1;1;m;19;native;Abitur;university student;mathematics/computer sciences;1;NA;0;NA;NA;5;20;22;46;NA;4;NA;97
+201;3;DQ-incentivized;0;1;m;59;native;University;in employment;NA;NA;1;0;NA;NA;24;55;51;113;NA;19;NA;262
+202;1;RRT;1;1;m;37;native;University;in employment;NA;1;NA;0;NA;NA;12;21;37;56;152;8;NA;165
+203;1;RRT;1;1;m;39;native;Abitur;in employment;NA;2;NA;1;NA;NA;6;12;24;54;NA;7;NA;103
+204;2;DQ-hypothetical;0;1;f;29;native;Abitur;in employment;NA;NA;1;0;4.5;NA;43;65;24;73;NA;119;26;242
+205;1;RRT;1;1;f;26;native;Abitur;in employment;NA;2;NA;1;NA;NA;6;5;30;115;NA;7;NA;163
+207;2;DQ-hypothetical;0;1;f;37;native;Realschule;in employment;NA;NA;2;1;6;NA;38;40;18;41;NA;77;9;223
+208;3;DQ-incentivized;0;1;f;20;native;Abitur;university student;social/political sciences;NA;2;1;NA;NA;4;11;34;70;NA;4;NA;123
+209;3;DQ-incentivized;0;1;m;34;native;University;in employment;mathematics/computer sciences;NA;1;0;NA;NA;144;16;32;17;NA;7;NA;84
+210;2;DQ-hypothetical;0;1;f;39;native;University;in employment;NA;NA;2;1;4;NA;12;5;24;31;NA;28;6;106
+211;1;RRT;1;1;m;36;native;University;in employment;NA;2;NA;1;NA;NA;11;66;32;362;NA;11;NA;482
+212;1;RRT;1;1;m;44;native;Realschule;in employment;NA;2;NA;1;NA;NA;5;9;30;52;NA;5;NA;101
+213;2;DQ-hypothetical;0;1;m;42;native;Realschule;in employment;NA;NA;2;1;4.5;NA;41;173;145;81;NA;110;17;312
+214;1;RRT;1;1;m;42;native;Abitur;in employment;NA;1;NA;0;NA;NA;7;26;36;178;NA;7;NA;254
+215;1;RRT;1;1;f;40;native;Abitur;in employment;NA;2;NA;1;NA;NA;5;13;36;55;NA;11;NA;120
+216;3;DQ-incentivized;0;1;m;64;native;Realschule;in employment;NA;NA;2;1;NA;NA;5;11;23;96;NA;17;NA;152
+217;1;RRT;1;1;m;42;native;Abitur;retired;NA;1;NA;0;NA;NA;4;9;40;29;49;7;NA;138
+218;2;DQ-hypothetical;0;1;m;42;native;Realschule;in employment;NA;NA;2;1;9;NA;15;13;30;58;NA;27;7;150
+219;3;DQ-incentivized;0;1;m;54;native;Realschule;in employment;NA;NA;2;1;NA;NA;2;8;20;56;NA;8;NA;94
+220;1;RRT;1;1;m;30;native;Realschule;in employment;NA;1;NA;0;NA;NA;8;9;17;139;NA;7;NA;180
+221;3;DQ-incentivized;0;1;m;31;native;University;in employment;NA;NA;1;0;NA;NA;3;17;30;45;NA;7;NA;102
+222;1;RRT;1;1;f;30;native;University;in employment;NA;2;NA;1;NA;NA;16;20;19;85;NA;8;NA;148
+223;1;RRT;1;1;m;37;native;Realschule;in employment;NA;1;NA;0;NA;NA;5;9;25;8;NA;6;NA;53
+225;1;RRT;1;1;f;57;native;Realschule;retired;NA;2;NA;1;NA;NA;18;53;32;72;NA;11;NA;186
+226;3;DQ-incentivized;0;1;f;52;native;Abitur;other;NA;NA;2;1;NA;NA;10;55;96;101;NA;35;NA;297
+227;1;RRT;1;1;m;33;native;Abitur;in employment;NA;2;NA;1;NA;NA;2;4;18;26;NA;7;NA;57
+228;2;DQ-hypothetical;0;1;m;49;native;Realschule;in employment;NA;NA;1;0;4;NA;21;5;34;50;NA;61;11;182
+229;1;RRT;1;1;f;63;native;University;retired;NA;2;NA;1;NA;NA;24;39;62;125;NA;16;NA;266
+231;1;RRT;1;1;m;46;native;Realschule;in employment;Other;2;NA;1;NA;NA;14;6;24;109;NA;5;NA;158
+232;2;DQ-hypothetical;0;1;f;28;native;University;university student;NA;NA;2;1;3;NA;14;11;24;1014;NA;25;7;154
+234;1;RRT;1;1;m;32;native;Realschule;in employment;NA;1;NA;0;NA;NA;3;8;24;83;13;5;NA;136
+235;2;DQ-hypothetical;0;1;m;29;native;Realschule;in employment;Other;NA;1;0;0;NA;2;3;29;8;NA;19;3;64
+236;3;DQ-incentivized;0;1;m;50;native;Abitur;in employment;NA;NA;2;1;NA;NA;70;34;34;129;NA;11;NA;278
+237;3;DQ-incentivized;0;1;m;52;native;Realschule;in employment;NA;NA;2;1;NA;NA;864;14;34;32;NA;7;NA;99
+238;1;RRT;1;1;m;48;native;Abitur;in employment;NA;1;NA;0;NA;NA;11;7;40;73;NA;3;NA;134
+239;1;RRT;1;1;f;27;native;University;in employment;Other;1;NA;0;NA;NA;22;18;52;121;NA;5;NA;218
+240;2;DQ-hypothetical;0;1;f;53;native;University;housewife/-man;NA;NA;2;1;3;NA;18;32;38;31;NA;77;6;202
+241;1;RRT;1;1;m;56;native;Realschule;in employment;NA;2;NA;1;NA;NA;26;9;25;77;98;5;NA;240
+243;3;DQ-incentivized;0;1;f;52;native;University;in employment;NA;NA;2;1;NA;NA;18;38;27;36;NA;8;NA;127
+244;1;RRT;1;1;m;51;native;University;in employment;NA;2;NA;1;NA;NA;7;9;28;138;NA;11;NA;193
+245;1;RRT;1;1;f;45;native;Realschule;other;NA;1;NA;0;NA;NA;3;21;36;121;NA;11;NA;192
+246;3;DQ-incentivized;0;1;f;56;native;Realschule;in employment;NA;NA;1;0;NA;NA;10;28;92;60;NA;12;NA;202
+247;1;RRT;1;1;m;28;native;University;in employment;economics;1;NA;0;NA;NA;23;4;37;153;NA;16;NA;233
+248;2;DQ-hypothetical;0;1;m;53;native;Abitur;in employment;NA;NA;1;0;4.5;NA;12;13;37;52;NA;63;12;189
+249;3;DQ-incentivized;0;1;m;62;native;Abitur;retired;NA;NA;2;1;NA;NA;4;12;40;59;NA;15;NA;130
+250;1;RRT;1;1;m;39;native;Abitur;in employment;NA;2;NA;1;NA;NA;15;42;25;98;NA;4;NA;184
+251;1;RRT;1;1;m;37;native;University;in employment;NA;2;NA;1;NA;NA;2;7;281;188;NA;7;NA;235
+252;2;DQ-hypothetical;0;1;m;38;native;Realschule;retired;NA;NA;1;0;5;NA;13;13;24;63;NA;39;7;159
+253;1;RRT;1;1;m;44;native;Realschule;in employment;NA;2;NA;1;NA;NA;10;36;24;64;NA;3;NA;137
+254;2;DQ-hypothetical;0;1;m;20;native;Abitur;university student;Other;NA;2;1;4.77;NA;72;13;63;85;NA;158;23;267
+255;3;DQ-incentivized;0;1;m;43;native;Realschule;in employment;NA;NA;1;0;NA;NA;3;8;25;15;NA;2;NA;53
+256;1;RRT;1;1;f;31;native;Realschule;in employment;NA;1;NA;0;NA;NA;20;45;21;36;NA;3;NA;125
+257;3;DQ-incentivized;0;1;m;39;native;Abitur;in employment;NA;NA;1;0;NA;NA;12;157;28;79;NA;13;NA;149
+258;1;RRT;1;1;f;35;native;Abitur;in employment;NA;2;NA;1;NA;NA;12;36;31;147;NA;5;NA;231
+260;2;DQ-hypothetical;0;1;m;23;native;University;university student;Other;NA;2;1;6;NA;33;37;42;288;NA;126;9;420
+261;2;DQ-hypothetical;0;1;f;51;native;Realschule;in employment;NA;NA;2;1;6;NA;3;5;28;45;NA;26;7;114
+262;1;RRT;1;1;m;33;native;Abitur;in employment;Other;2;NA;1;NA;NA;10;21;21;68;NA;5;NA;125
+263;1;RRT;1;1;m;24;native;University;in employment;NA;1;NA;0;NA;NA;29;17;29;112;NA;27;NA;214
+264;3;DQ-incentivized;0;1;m;41;native;University;in employment;NA;NA;2;1;NA;NA;21;8;22;66;NA;7;NA;124
+265;1;RRT;1;1;m;44;native;Realschule;unemployed;Other;2;NA;1;NA;NA;2;43;29;40;NA;7;NA;121
+266;3;DQ-incentivized;0;1;m;29;native;University;in employment;NA;NA;2;1;NA;NA;13;8;49;29;NA;7;NA;106
+267;2;DQ-hypothetical;0;1;m;30;native;Abitur;university student;Other;NA;2;1;6;NA;8;29;103;36;NA;61;8;245
+268;1;RRT;1;1;f;57;very good;University;in employment;NA;2;NA;1;NA;NA;33;59;65;161;NA;14;NA;332
+269;3;DQ-incentivized;0;1;m;51;native;University;in employment;NA;NA;1;0;NA;NA;110;35;29;80;NA;12;NA;168
+270;1;RRT;1;1;m;53;native;Realschule;in employment;NA;1;NA;0;NA;NA;8;4;22;83;NA;6;NA;123
+271;1;RRT;1;1;f;46;native;Abitur;in employment;NA;2;NA;1;NA;NA;5;4;20;84;NA;7;NA;120
+272;2;DQ-hypothetical;0;1;f;46;native;University;in employment;NA;NA;1;0;6;NA;16;32;31;49;NA;70;2;200
+273;1;RRT;1;1;f;36;very good;University;in employment;Other;1;NA;0;NA;NA;115;36;35;240;NA;16;NA;339
+274;2;DQ-hypothetical;0;1;f;40;native;Abitur;unemployed;NA;NA;2;1;3;NA;14;20;27;27;NA;34;3;125
+276;1;RRT;1;1;f;30;very good;Realschule;in employment;NA;1;NA;0;NA;NA;58;121;62;236;NA;34;NA;407
+277;2;DQ-hypothetical;0;1;f;48;native;Abitur;retired;NA;NA;2;1;4.5;NA;38;49;38;44;NA;67;5;241
+279;1;RRT;1;1;m;36;native;Realschule;in employment;NA;2;NA;1;NA;NA;11;24;38;118;NA;10;NA;201
+280;3;DQ-incentivized;0;1;m;22;native;Abitur;university student;engineering;NA;2;1;NA;NA;2;7;36;71;NA;6;NA;122
+281;1;RRT;1;1;f;32;native;University;in employment;NA;2;NA;1;NA;NA;2;12;26;102;NA;11;NA;153
+282;3;DQ-incentivized;0;1;m;53;native;Abitur;retired;NA;NA;1;0;NA;NA;29;9;25;47;NA;7;NA;117
+283;2;DQ-hypothetical;0;1;m;51;native;Abitur;retired;NA;NA;2;1;2;NA;33;10;24;52;NA;50;9;178
+285;1;RRT;1;1;m;55;native;University;in employment;economics;1;NA;0;NA;NA;9;6;38;87;NA;9;NA;149
+286;1;RRT;1;1;m;45;native;University;in employment;NA;2;NA;1;NA;NA;3;8;23;153;NA;6;NA;193
+287;2;DQ-hypothetical;0;1;f;65;native;University;retired;NA;NA;2;1;9;NA;10;15;25;36;NA;38;9;133
+288;3;DQ-incentivized;0;1;f;40;native;Realschule;in employment;NA;NA;1;0;NA;NA;6;8;29;52;NA;14;NA;109
+289;2;DQ-hypothetical;0;1;m;53;native;Abitur;in employment;NA;NA;2;1;3;1275;19;20;27;1275;NA;19;8;166
+290;1;RRT;1;1;m;24;very good;Abitur;university student;engineering;1;NA;0;NA;243;16;12;32;243;NA;9;NA;312
+291;1;RRT;1;1;m;53;native;University;in employment;economics;2;NA;1;NA;NA;3;8;24;38;NA;3;NA;76
+292;3;DQ-incentivized;0;1;f;50;native;Realschule;in employment;NA;NA;2;1;NA;NA;24;9;42;79;NA;19;NA;173
+293;3;DQ-incentivized;0;1;f;52;native;Abitur;retired;NA;NA;2;1;NA;NA;8;20;23;52;NA;10;NA;113
+294;1;RRT;1;1;m;40;native;University;in employment;NA;1;NA;0;NA;NA;3;9;20;108;NA;5;NA;145
+295;2;DQ-hypothetical;0;1;m;24;native;Abitur;apprentice;NA;NA;2;1;4.5;112;66;48;25;112;NA;131;12;274
+296;1;RRT;1;1;m;55;native;Abitur;in employment;NA;2;NA;1;NA;NA;4;3;30;113;NA;6;NA;156
+297;2;DQ-hypothetical;0;1;m;59;native;University;in employment;NA;NA;2;1;6;NA;31;26;33;42;NA;58;6;196
+298;3;DQ-incentivized;0;1;f;40;native;Realschule;in employment;NA;NA;2;1;NA;54;6;14;24;54;NA;5;NA;103
+299;1;RRT;1;1;f;34;native;University;in employment;NA;2;NA;1;NA;127;11;25;24;127;NA;7;NA;194
+300;1;RRT;1;1;f;57;native;Abitur;housewife/-man;NA;1;NA;0;NA;82;411;46;18;111;82;9;NA;278
+301;3;DQ-incentivized;0;1;f;52;native;University;retired;Other;NA;1;0;NA;24;3;7;31;24;NA;5;NA;70
+302;1;RRT;1;1;m;24;native;Realschule;in employment;Other;1;NA;0;NA;5;2;4;25;5;NA;2;NA;38
+303;2;DQ-hypothetical;0;1;m;48;native;Realschule;housewife/-man;NA;NA;1;0;4;100;64;71;35;100;NA;99;16;297
+304;1;RRT;1;1;m;50;native;University;in employment;mathematics/computer sciences;2;NA;1;NA;104;3;13;30;104;NA;10;NA;160
+305;3;DQ-incentivized;0;1;m;34;native;Realschule;unemployed;NA;NA;1;0;NA;28;1;14;20;28;NA;13;NA;76
+306;2;DQ-hypothetical;0;1;m;19;native;Abitur;university student;Other;NA;1;0;4.5;61;5;8;26;61;NA;56;8;164
+307;1;RRT;1;1;m;56;native;Abitur;other;NA;1;NA;0;NA;158;32;38;27;158;NA;6;NA;261
+308;1;RRT;1;1;m;38;native;Abitur;in employment;NA;1;NA;0;NA;75;5;6;42;75;NA;11;NA;139
+311;2;DQ-hypothetical;0;1;f;32;native;University;in employment;NA;NA;2;1;6;44;43;52;34;44;NA;88;10;194
+312;3;DQ-incentivized;0;1;f;53;native;University;in employment;NA;NA;2;1;NA;52;6;9;34;52;NA;11;NA;112
+313;3;DQ-incentivized;0;1;m;41;native;University;in employment;NA;NA;2;1;NA;53;14;22;34;53;NA;10;NA;133
+314;2;DQ-hypothetical;0;1;m;50;native;Abitur;in employment;NA;NA;1;0;0;24;15;14;30;24;NA;41;6;130
+315;1;RRT;1;1;f;36;native;Abitur;retired;NA;2;NA;1;NA;137;9;98;56;137;NA;16;NA;316
+317;2;DQ-hypothetical;0;1;m;25;native;University;Ph.D. student;natural sciences;NA;1;0;4.5;76;3;14;32;76;NA;42;8;175
+318;1;RRT;1;1;f;42;native;Abitur;in employment;NA;2;NA;1;NA;35;3;14;28;35;NA;3;NA;83
+319;1;RRT;1;1;m;58;native;University;in employment;NA;2;NA;1;NA;129;4;16;55;129;NA;7;NA;211
+320;3;DQ-incentivized;0;1;m;40;native;Abitur;in employment;NA;NA;2;1;NA;64;44;48;33;64;NA;12;NA;201
+321;1;RRT;1;1;m;34;native;University;in employment;economics;1;NA;0;NA;115;19;31;30;115;NA;8;NA;203
+322;3;DQ-incentivized;0;1;f;27;native;Realschule;apprentice;NA;NA;2;1;NA;6401;3;19;82;6401;NA;13;NA;190
+323;2;DQ-hypothetical;0;1;m;28;native;Realschule;in employment;NA;NA;2;1;4.5;55;25;8;30;55;NA;66;9;193
+324;1;RRT;1;1;m;57;native;Abitur;in employment;NA;1;NA;0;NA;99;33;19;29;99;NA;8;NA;188
+325;2;DQ-hypothetical;0;1;m;46;native;Hauptschule;in employment;NA;NA;2;1;3;50;31;38;45;50;NA;71;16;251
+327;3;DQ-incentivized;0;1;m;58;native;Abitur;unemployed;NA;NA;1;0;NA;17;21;20;45;17;NA;14;NA;117
+328;1;RRT;1;1;m;52;native;University;in employment;natural sciences;1;NA;0;NA;100;23;18;40;100;NA;9;NA;190
+330;1;RRT;1;1;m;51;native;University;in employment;engineering;1;NA;0;NA;58;3;19;30;58;NA;6;NA;116
+331;1;RRT;1;1;f;21;very good;Abitur;university student;Other;2;NA;1;NA;162;6;3;39;162;NA;11;NA;221
+332;3;DQ-incentivized;0;1;f;43;native;Realschule;in employment;NA;NA;2;1;NA;53;16;30;41;53;NA;10;NA;150
+333;1;RRT;1;1;m;57;native;University;in employment;NA;2;NA;1;NA;146;11;15;39;146;NA;4;NA;215
+334;1;RRT;1;1;m;45;native;Abitur;in employment;NA;1;NA;0;NA;144;9;6;29;144;NA;5;NA;193
+335;3;DQ-incentivized;0;1;m;20;native;Abitur;university student;mathematics/computer sciences;NA;2;1;NA;78;42;72;26;78;NA;9;NA;227
+336;2;DQ-hypothetical;0;1;m;38;native;Abitur;in employment;NA;NA;2;1;4.5;105;39;42;43;105;NA;121;12;252
+337;2;DQ-hypothetical;0;1;m;59;native;Abitur;housewife/-man;Other;NA;2;1;4.5;76;31;42;86;76;NA;108;25;271
+338;3;DQ-incentivized;0;1;f;34;native;Abitur;in employment;NA;NA;2;1;NA;40;37;12;21;40;NA;8;NA;118
+339;1;RRT;1;1;f;52;native;Abitur;retired;NA;2;NA;1;NA;61;24;23;42;61;NA;7;NA;157
+340;1;RRT;1;1;m;28;native;Realschule;in employment;Other;2;NA;1;NA;91;2;10;73;91;NA;7;NA;183
+341;3;DQ-incentivized;0;1;m;49;native;Hauptschule;in employment;NA;NA;1;0;NA;67;26;27;46;67;NA;12;NA;178
+342;1;RRT;1;1;f;52;native;Realschule;in employment;NA;2;NA;1;NA;153;13;49;55;153;NA;19;NA;289
+343;1;RRT;1;1;f;46;native;Abitur;in employment;NA;2;NA;1;NA;76;46;34;32;76;NA;12;NA;200
+344;2;DQ-hypothetical;0;1;m;62;native;Realschule;retired;NA;NA;1;0;3;53;3;7;28;53;NA;22;4;117
+345;3;DQ-incentivized;0;1;m;56;native;University;in employment;NA;NA;1;0;NA;37;6;19;51;37;NA;10;NA;123
+346;1;RRT;1;1;f;56;native;Abitur;in employment;NA;1;NA;0;NA;129;24;36;35;129;NA;17;NA;241
+347;1;RRT;1;1;m;26;very good;Abitur;university student;NA;2;NA;1;NA;9;2;4;17;15;9;2;NA;49
+348;2;DQ-hypothetical;0;1;m;51;native;Realschule;in employment;NA;NA;2;1;4.5;58;5;23;26;58;NA;36;22;170
+349;3;DQ-incentivized;0;1;m;21;native;Abitur;university student;Other;NA;2;1;NA;66;11;23;37;66;NA;7;NA;144
+350;1;RRT;1;1;m;21;native;Realschule;in employment;NA;1;NA;0;NA;182;39;12;25;182;NA;11;NA;269
+351;2;DQ-hypothetical;0;1;m;49;native;University;in employment;NA;NA;1;0;5;115;34;33;39;115;NA;68;8;297
+352;1;RRT;1;1;m;38;native;University;in employment;NA;1;NA;0;NA;38;3;4;25;38;NA;6;NA;76
+353;2;DQ-hypothetical;0;1;m;29;native;Realschule;in employment;NA;NA;2;1;9;85;21;57;31;85;NA;52;6;252
+354;1;RRT;1;1;f;49;native;University;in employment;NA;2;NA;1;NA;163;23;25;42;163;NA;12;NA;265
+355;1;RRT;1;1;m;32;native;Abitur;in employment;NA;2;NA;1;NA;101;11;45;77;101;NA;6;NA;240
+356;3;DQ-incentivized;0;1;m;19;native;Abitur;university student;economics;NA;2;1;NA;47;3;4;30;7;47;8;NA;99
+357;1;RRT;1;1;m;38;native;Realschule;other;NA;2;NA;1;NA;105;13;32;43;105;NA;4;NA;197
+358;2;DQ-hypothetical;0;1;f;51;native;University;in employment;NA;NA;1;0;6;49;17;23;31;49;NA;48;9;177
+359;3;DQ-incentivized;0;1;m;51;native;Realschule;in employment;NA;NA;2;1;NA;45;26;24;47;45;NA;11;NA;153
+360;1;RRT;1;1;f;41;native;University;in employment;NA;2;NA;1;NA;60;6;11;27;60;NA;6;NA;110
+361;3;DQ-incentivized;0;1;f;45;native;University;in employment;NA;NA;2;1;NA;47;5;18;25;47;NA;8;NA;103
+362;1;RRT;1;1;m;65;native;Abitur;retired;engineering;1;NA;0;NA;61;4;25;62;15;61;8;NA;175
+363;1;RRT;1;1;m;24;native;University;other;mathematics/computer sciences;2;NA;1;NA;133;6;8;30;133;NA;16;NA;193
+364;2;DQ-hypothetical;0;1;f;55;native;Realschule;housewife/-man;Other;NA;1;0;4;9;2;9;16;9;NA;14;3;53
+365;3;DQ-incentivized;0;1;m;62;native;University;retired;economics;NA;1;0;NA;50;8;16;41;50;NA;8;NA;123
+366;2;DQ-hypothetical;0;1;m;61;native;Realschule;in employment;NA;NA;1;0;4.5;85;39;46;40;85;NA;95;12;233
+367;1;RRT;1;1;f;33;native;Abitur;in employment;NA;1;NA;0;NA;39;12;7;24;39;NA;6;NA;88
+368;1;RRT;1;1;f;29;native;Abitur;housewife/-man;NA;1;NA;0;NA;100;6;11;21;100;NA;7;NA;145
+369;1;RRT;1;1;m;26;native;University;Ph.D. student;natural sciences;1;NA;0;NA;96;3;38;25;96;NA;6;NA;168
+370;2;DQ-hypothetical;0;1;m;32;native;Realschule;in employment;Other;NA;1;0;3;11;6;10;34;11;NA;18;8;87
+371;1;RRT;1;1;m;44;native;University;in employment;NA;2;NA;1;NA;6656;13;15;27;6656;NA;9;NA;137
+372;3;DQ-incentivized;0;1;m;49;native;Realschule;in employment;NA;NA;2;1;NA;75;10;41;52;75;NA;15;NA;193
+374;1;RRT;1;1;m;49;native;University;in employment;NA;2;NA;1;NA;48;10;44;35;48;NA;7;NA;144
+375;3;DQ-incentivized;0;1;f;42;native;Realschule;housewife/-man;NA;NA;1;0;NA;14;2;9;24;14;NA;3;NA;52
+377;1;RRT;1;1;f;20;native;Abitur;university student;natural sciences;2;NA;1;NA;111;18;3;22;111;NA;7;NA;161
+378;2;DQ-hypothetical;0;1;m;48;native;Realschule;retired;NA;NA;2;1;6;48;3;8;22;48;NA;21;4;106
+379;1;RRT;1;1;m;29;native;Realschule;in employment;NA;1;NA;0;NA;164;20;8;27;164;NA;10;NA;229
+380;3;DQ-incentivized;0;1;f;62;native;University;in employment;NA;NA;1;0;NA;136;73;106;68;136;NA;9;NA;392
+381;2;DQ-hypothetical;0;1;f;37;native;Realschule;in employment;NA;NA;1;0;4.5;69;13;44;26;69;NA;61;19;232
+382;3;DQ-incentivized;0;1;m;63;native;Realschule;retired;NA;NA;2;1;NA;40;41;50;41;40;NA;18;NA;190
+383;1;RRT;1;1;f;31;native;University;in employment;NA;1;NA;0;NA;14;1;5;20;14;NA;2;NA;42
+384;1;RRT;1;1;m;31;native;Realschule;in employment;NA;2;NA;1;NA;24;2;3;21;9;24;3;NA;62
+385;2;DQ-hypothetical;0;1;m;25;native;Abitur;university student;engineering;NA;1;0;3;86;3;32;35;86;NA;70;4;230
+386;3;DQ-incentivized;0;1;m;32;native;Abitur;in employment;NA;NA;1;0;NA;56;14;22;19;56;NA;6;NA;117
+387;1;RRT;1;1;m;63;native;University;in employment;NA;2;NA;1;NA;130;4;5;35;130;NA;11;NA;185
+388;1;RRT;1;1;m;49;native;Realschule;in employment;NA;2;NA;1;NA;79;6;37;20;79;NA;7;NA;149
+389;1;RRT;1;1;m;23;native;Abitur;university student;Other;2;NA;1;NA;15;8;4;17;15;NA;6;NA;50
+390;3;DQ-incentivized;0;1;m;65;good;Abitur;retired;NA;NA;2;1;NA;53;36;30;41;53;NA;16;NA;176
+391;2;DQ-hypothetical;0;1;m;44;native;Abitur;in employment;NA;NA;2;1;3;31;2;4;27;31;NA;12;3;79
+392;1;RRT;1;1;m;32;very good;University;in employment;economics;2;NA;1;NA;85;60;4;25;85;NA;37;NA;211
+393;3;DQ-incentivized;0;1;m;47;native;University;in employment;NA;NA;2;1;NA;66;1;10;38;66;NA;13;NA;128
+394;2;DQ-hypothetical;0;1;f;29;good;University;other;economics;NA;2;1;9;112;8;32;217;112;NA;143;51;203
+395;1;RRT;1;1;m;61;native;Abitur;in employment;NA;1;NA;0;NA;116;34;33;43;116;NA;10;NA;236
+396;1;RRT;1;1;m;58;native;University;in employment;NA;1;NA;0;NA;186;461;13;30;186;NA;4;NA;245
+397;1;RRT;1;1;m;40;very good;Realschule;unemployed;NA;2;NA;1;NA;28;19;17;43;28;NA;8;NA;115
+398;1;RRT;1;1;m;38;native;Realschule;in employment;NA;2;NA;1;NA;49;56;3;22;49;NA;7;NA;137
+399;3;DQ-incentivized;0;1;f;56;native;University;in employment;NA;NA;2;1;NA;92;10;13;32;92;NA;8;NA;155
+400;2;DQ-hypothetical;0;1;m;27;native;Realschule;in employment;NA;NA;1;0;4.5;59;626;12;17;59;NA;28;4;132
+401;3;DQ-incentivized;0;1;m;58;native;Realschule;in employment;NA;NA;2;1;NA;70;2;9;28;70;NA;7;NA;116
+403;1;RRT;1;1;m;26;native;Abitur;in employment;mathematics/computer sciences;1;NA;0;NA;122;6;19;31;122;NA;6;NA;184
+404;2;DQ-hypothetical;0;1;m;59;native;University;in employment;NA;NA;2;1;4.5;75;27;47;37;75;NA;72;16;274
+405;1;RRT;1;1;f;62;native;Realschule;retired;NA;2;NA;1;NA;180;5;45;39;180;NA;16;NA;285
+406;1;RRT;1;1;m;28;native;Realschule;in employment;NA;2;NA;1;NA;12;3;36;29;107;12;9;NA;196
+407;3;DQ-incentivized;0;1;f;48;native;Abitur;in employment;NA;NA;2;1;NA;50;18;46;26;50;NA;14;NA;154
+408;2;DQ-hypothetical;0;1;m;49;native;Abitur;in employment;Other;NA;2;1;1;128;11;31;54;128;NA;120;10;245
+409;3;DQ-incentivized;0;1;f;37;native;Abitur;in employment;NA;NA;2;1;NA;51;7;14;57;51;NA;4;NA;133
+412;1;RRT;1;1;f;46;native;University;in employment;NA;1;NA;0;NA;93;9;21;38;93;NA;15;NA;176
+413;2;DQ-hypothetical;0;1;f;27;native;Realschule;unemployed;NA;NA;2;1;4.5;63;202;72;32;63;NA;73;23;275
+414;1;RRT;1;1;m;51;native;University;in employment;NA;1;NA;0;NA;119;11;23;35;119;NA;6;NA;194
+415;1;RRT;1;1;m;36;native;University;in employment;NA;2;NA;1;NA;217;25;75;34;217;NA;19;NA;370
+416;3;DQ-incentivized;0;1;f;49;native;Abitur;in employment;NA;NA;2;1;NA;47;8;43;30;47;NA;12;NA;140
+417;2;DQ-hypothetical;0;1;f;52;native;Realschule;retired;NA;NA;2;1;4.5;40;31;31;29;40;NA;53;13;197
+418;1;RRT;1;1;m;47;native;Realschule;in employment;NA;1;NA;0;NA;42;6;4;23;42;NA;5;NA;80
+419;1;RRT;1;1;f;28;very good;University;housewife/-man;NA;2;NA;1;NA;77;7;19;28;77;NA;12;NA;143
+420;3;DQ-incentivized;0;1;m;32;native;University;in employment;NA;NA;1;0;NA;79;3;7;27;79;NA;5;NA;121
+421;1;RRT;1;1;m;31;native;University;other;NA;1;NA;0;NA;39;9;4;27;39;NA;14;NA;93
+422;2;DQ-hypothetical;0;1;m;35;very good;University;in employment;economics;NA;2;1;4;49;8;6;25;49;NA;32;7;127
+423;1;RRT;1;1;m;45;native;Realschule;in employment;NA;2;NA;1;NA;105;21;29;24;101;105;10;NA;216
+424;3;DQ-incentivized;0;1;m;61;native;University;in employment;NA;NA;2;1;NA;49;2;21;36;49;NA;7;NA;115
+425;2;DQ-hypothetical;0;1;m;52;native;Realschule;in employment;NA;NA;2;1;4.5;65;42;26;34;65;NA;79;6;184
+426;1;RRT;1;1;m;29;native;University;university student;natural sciences;2;NA;1;NA;75;3;16;22;75;NA;6;NA;122
+427;3;DQ-incentivized;0;1;m;65;native;Abitur;retired;NA;NA;2;1;NA;42;24;33;30;42;NA;10;NA;139
+428;1;RRT;1;1;f;63;native;University;in employment;NA;1;NA;0;NA;22;6;6;29;22;NA;5;NA;68
+429;1;RRT;1;1;m;53;native;University;in employment;NA;1;NA;0;NA;148;10;53;37;148;NA;13;NA;261
+430;1;RRT;1;1;f;37;very good;Realschule;in employment;NA;2;NA;1;NA;102;9;7;34;102;NA;12;NA;164
+431;2;DQ-hypothetical;0;1;m;23;native;Abitur;university student;engineering;NA;2;1;3;44;4;3;33;44;NA;35;5;124
+432;3;DQ-incentivized;0;1;f;44;native;Abitur;in employment;NA;NA;2;1;NA;74;3;15;28;74;NA;16;NA;136
+433;3;DQ-incentivized;0;1;m;39;native;Realschule;in employment;NA;NA;2;1;NA;95;37;33;23;95;NA;13;NA;201
+434;1;RRT;1;1;m;35;native;Realschule;other;NA;1;NA;0;NA;21;3;7;31;21;NA;3;NA;65
+436;2;DQ-hypothetical;0;1;m;44;native;Realschule;in employment;NA;NA;2;1;4;51;9;14;78;51;NA;20;12;184
+437;3;DQ-incentivized;0;1;f;60;native;Realschule;in employment;NA;NA;2;1;NA;142;112;114;62;142;NA;26;NA;259
+438;2;DQ-hypothetical;0;1;m;62;native;University;in employment;engineering;NA;2;1;6;76;34;59;31;76;NA;154;15;226
+439;1;RRT;1;1;m;62;native;Realschule;retired;NA;2;NA;1;NA;121;21;55;36;121;NA;15;NA;248
+440;1;RRT;1;1;f;61;native;Realschule;other;NA;1;NA;0;NA;85;15;19;42;85;NA;10;NA;171
+441;3;DQ-incentivized;0;1;m;28;native;University;in employment;NA;NA;1;0;NA;87;4;18;25;87;NA;10;NA;144
+442;2;DQ-hypothetical;0;1;f;58;native;Realschule;housewife/-man;NA;NA;2;1;5;44;29;33;28;44;NA;54;9;197
+443;1;RRT;1;1;f;48;native;University;in employment;NA;1;NA;0;NA;2477;86522;5;28;2477;NA;13;NA;131
+444;1;RRT;1;1;f;40;good;University;in employment;NA;1;NA;0;NA;342;104;21;48;342;NA;16;NA;439
+445;3;DQ-incentivized;0;1;m;58;very good;University;retired;NA;NA;1;0;NA;24;5;7;56;24;NA;32;NA;124
+446;2;DQ-hypothetical;0;1;f;52;native;University;in employment;NA;NA;2;1;NA;47;30;48;32;47;NA;NA;NA;157
+448;1;RRT;1;1;m;45;native;Realschule;unemployed;NA;1;NA;0;NA;1885;218;601;30;1885;NA;9;NA;141
+449;2;DQ-hypothetical;0;1;m;20;native;Realschule;apprentice;NA;NA;2;1;4.5;92;120;13;16;92;NA;84;5;149
+450;3;DQ-incentivized;0;1;m;49;native;Abitur;in employment;NA;NA;2;1;NA;65;36;18;44;65;NA;9;NA;172
+451;1;RRT;1;1;f;48;native;University;in employment;NA;2;NA;1;NA;143;2;4;23;143;NA;7;NA;179
+452;1;RRT;1;1;f;48;native;Abitur;in employment;NA;2;NA;1;NA;61;15;6;20;61;NA;9;NA;111
+453;3;DQ-incentivized;0;1;m;27;native;University;Ph.D. student;natural sciences;NA;2;1;NA;53;2;9;25;53;NA;8;NA;97
+454;2;DQ-hypothetical;0;1;f;50;native;Hauptschule;in employment;Other;NA;1;0;1.5;30;9;7;39;30;NA;56;11;152
+455;1;RRT;1;1;m;24;native;Abitur;university student;natural sciences;2;NA;1;NA;146;7;16;22;146;NA;8;NA;199
+456;1;RRT;1;1;f;60;native;University;in employment;NA;1;NA;0;NA;92;17;13;30;92;NA;11;NA;163
+457;1;RRT;1;1;f;21;native;Abitur;university student;Other;2;NA;1;NA;92;3;7;34;92;NA;11;NA;147
+458;2;DQ-hypothetical;0;1;f;31;native;University;in employment;NA;NA;2;1;3;103;39;305;38;103;NA;102;13;221
+459;1;RRT;1;1;m;30;native;Realschule;in employment;engineering;1;NA;0;NA;266;4249;187;95;266;NA;8;NA;398
+460;3;DQ-incentivized;0;1;m;59;native;University;in employment;NA;NA;2;1;NA;96;4;15;58;96;NA;17;NA;190
+461;2;DQ-hypothetical;0;1;m;55;native;Realschule;in employment;NA;NA;2;1;4.5;51;26;4;39;51;NA;66;8;194
+462;1;RRT;1;1;f;44;very good;University;housewife/-man;NA;2;NA;1;NA;171;15;12;33;171;NA;11;NA;242
+463;3;DQ-incentivized;0;1;f;19;native;Abitur;university student;economics;NA;2;1;NA;11;2;35;24;11;NA;6;NA;78
+464;1;RRT;1;1;f;38;native;University;in employment;economics;1;NA;0;NA;5;18;14;917;5;NA;3;NA;71
+465;1;RRT;1;1;m;61;native;Realschule;in employment;NA;1;NA;0;NA;36;3;6;30;36;NA;6;NA;81
+466;3;DQ-incentivized;0;1;f;28;native;Realschule;in employment;NA;NA;1;0;NA;39;30;11;34;39;NA;16;NA;130
+468;2;DQ-hypothetical;0;1;m;49;native;Realschule;in employment;NA;NA;1;0;4;62;30;16;28;62;NA;19;9;164
+469;1;RRT;1;1;f;19;native;Abitur;university student;Other;2;NA;1;NA;151;6;7;29;151;NA;9;NA;202
+471;3;DQ-incentivized;0;1;m;61;native;Realschule;in employment;NA;NA;2;1;NA;95;15;33;36;95;NA;14;NA;193
+472;2;DQ-hypothetical;0;1;m;23;native;Realschule;in employment;NA;NA;2;1;6;71;36;11;27;71;NA;153;7;163
+473;1;RRT;1;1;m;53;native;Realschule;in employment;mathematics/computer sciences;2;NA;1;NA;86;3;8;38;86;NA;9;NA;144
+474;1;RRT;1;1;m;50;native;Abitur;in employment;NA;1;NA;0;NA;46;65;43;192;46;NA;32;NA;217
+475;3;DQ-incentivized;0;1;m;38;native;University;in employment;NA;NA;2;1;NA;55;16;14;33;55;NA;6;NA;124
+476;2;DQ-hypothetical;0;1;f;46;native;Realschule;in employment;NA;NA;1;0;5;40;207;133;21;40;NA;63;3;156
+477;1;RRT;1;1;m;36;native;University;in employment;economics;2;NA;1;NA;125;10;42;41;125;NA;12;NA;230
+478;2;DQ-hypothetical;0;1;m;39;native;University;in employment;natural sciences;NA;2;1;4.5;32;16;10;27;32;NA;23;10;118
+479;1;RRT;1;1;m;58;native;Realschule;other;NA;2;NA;1;NA;209;49;49;70;209;NA;20;NA;397
+480;3;DQ-incentivized;0;1;f;33;native;University;housewife/-man;NA;NA;2;1;NA;69;12;25;26;69;NA;19;NA;151
+481;1;RRT;1;1;m;25;native;Realschule;in employment;NA;2;NA;1;NA;174;232;46;42;174;NA;21;NA;295
+482;1;RRT;1;1;f;58;very good;University;in employment;NA;1;NA;0;NA;124;24;9;40;124;NA;9;NA;206
+483;3;DQ-incentivized;0;1;m;51;native;Realschule;in employment;NA;NA;2;1;NA;280;3;29;31;280;NA;10;NA;353
+484;2;DQ-hypothetical;0;1;m;50;very good;Realschule;in employment;NA;NA;2;1;4.5;77;30;28;39;77;NA;105;22;207
+485;3;DQ-incentivized;0;1;f;52;very good;University;in employment;NA;NA;2;1;NA;69;11;18;43;69;NA;23;NA;164
+487;1;RRT;1;1;m;59;native;University;retired;NA;2;NA;1;NA;169;16;12;77;169;NA;4;NA;278
+488;2;DQ-hypothetical;0;1;m;52;native;Abitur;in employment;NA;NA;2;1;5;61;22;30;31;61;NA;119;18;173
+489;1;RRT;1;1;m;40;native;Realschule;in employment;NA;1;NA;0;NA;47;10;8;18;47;NA;9;NA;92
+490;2;DQ-hypothetical;0;1;m;53;native;University;in employment;mathematics/computer sciences;NA;1;0;3;46;10;15;34;46;NA;74;13;192
+491;1;RRT;1;1;m;54;native;Realschule;in employment;NA;1;NA;0;NA;32;6;14;28;32;NA;4;NA;84
+492;3;DQ-incentivized;0;1;f;49;native;Realschule;in employment;NA;NA;2;1;NA;68;29;48;32;68;NA;10;NA;187
+493;1;RRT;1;1;f;56;native;Abitur;retired;NA;2;NA;1;NA;79;4;45;23;79;NA;7;NA;158
+494;3;DQ-incentivized;0;1;m;36;native;Abitur;in employment;NA;NA;1;0;NA;78;25;4;24;78;NA;7;NA;138
+495;2;DQ-hypothetical;0;1;m;41;native;University;in employment;NA;NA;2;1;3;8;6;6;30;8;NA;10;8;68
+496;1;RRT;1;1;m;46;native;University;in employment;NA;2;NA;1;NA;28;5;6;36;28;NA;4;NA;79
+497;1;RRT;1;1;m;34;native;University;in employment;NA;1;NA;0;NA;247;3;7;42;247;NA;7;NA;306
+498;1;RRT;1;1;m;48;native;Abitur;in employment;economics;1;NA;0;NA;48;13;4;31;8;48;2;NA;106
+499;3;DQ-incentivized;0;1;m;32;native;University;in employment;NA;NA;2;1;NA;64;48;5;28;64;NA;17;NA;162
+500;2;DQ-hypothetical;0;1;m;45;native;University;in employment;Other;NA;2;1;5;98;3;8;35;98;NA;103;7;162
+501;2;DQ-hypothetical;0;1;m;24;native;Realschule;apprentice;NA;NA;1;0;3;73;46;43;37;73;NA;61;16;276
+502;1;RRT;1;1;f;45;native;Realschule;in employment;NA;1;NA;0;NA;201;21;25;35;201;NA;14;NA;296
+503;3;DQ-incentivized;0;1;m;44;native;University;in employment;NA;NA;1;0;NA;52;9;27;30;52;NA;9;NA;127
+504;1;RRT;1;1;f;51;native;Realschule;in employment;NA;1;NA;0;NA;60;6;29;72;60;NA;11;NA;178
+505;1;RRT;1;1;m;35;native;Realschule;in employment;NA;1;NA;0;NA;67;10;5;26;67;NA;8;NA;116
+506;2;DQ-hypothetical;0;1;f;57;native;Abitur;in employment;NA;NA;2;1;5;38;7;6;25;38;NA;43;9;128
+507;3;DQ-incentivized;0;1;m;63;native;University;in employment;NA;NA;1;0;NA;49;7;9;35;49;NA;9;NA;109
+509;3;DQ-incentivized;0;1;m;29;native;University;in employment;NA;NA;1;0;NA;39;39;29;22;39;NA;5;NA;134
+510;1;RRT;1;1;f;27;native;Realschule;in employment;Other;2;NA;1;NA;43;23;3;15;43;NA;2;NA;86
+511;1;RRT;1;1;m;47;native;Realschule;in employment;NA;1;NA;0;NA;116;16;1055;54;116;NA;36;NA;239
+512;2;DQ-hypothetical;0;1;m;52;native;Realschule;in employment;NA;NA;2;1;4.5;58;16;16;51;58;NA;102;25;177
+513;1;RRT;1;1;f;24;native;University;university student;economics;2;NA;1;NA;99;1;4;37;99;NA;5;NA;146
+515;2;DQ-hypothetical;0;1;f;58;native;Abitur;in employment;NA;NA;2;1;4.5;35;3;12;32;35;NA;15;4;101
+516;1;RRT;1;1;m;59;native;University;unemployed;NA;2;NA;1;NA;156;21;45;30;156;NA;7;NA;259
+517;2;DQ-hypothetical;0;1;m;63;native;University;in employment;NA;NA;2;1;4.5;98;37;12;69;98;NA;70;14;300
+518;3;DQ-incentivized;0;1;m;37;native;University;in employment;NA;NA;2;1;NA;88;16;32;20;88;NA;6;NA;162
+519;1;RRT;1;1;m;47;very good;Abitur;in employment;NA;2;NA;1;NA;481;25;22;66;481;NA;5;NA;191
+520;1;RRT;1;1;m;40;native;University;in employment;mathematics/computer sciences;2;NA;1;NA;83;16;39;27;83;NA;12;NA;177
+521;1;RRT;1;1;f;21;native;Abitur;university student;Other;2;NA;1;NA;106;16;3092;34;106;NA;7;NA;180
+522;1;RRT;1;1;f;42;native;Abitur;in employment;NA;2;NA;1;NA;479;11;17;38;479;NA;26;NA;165
+523;3;DQ-incentivized;0;1;f;46;native;University;in employment;NA;NA;1;0;NA;17;8;20;42;17;NA;13;NA;100
+525;1;RRT;1;1;m;52;native;University;in employment;NA;2;NA;1;NA;102;4;7;27;102;NA;7;NA;147
+526;2;DQ-hypothetical;0;1;f;58;native;Realschule;housewife/-man;NA;NA;2;1;4.5;65;27;7;35;65;NA;71;11;216
+527;1;RRT;1;1;f;31;native;University;in employment;natural sciences;2;NA;1;NA;135;5;13;27;135;NA;12;NA;192
+528;3;DQ-incentivized;0;1;m;24;native;Realschule;in employment;NA;NA;2;1;NA;39;19;37;27;39;NA;NA;NA;122
+529;2;DQ-hypothetical;0;1;m;27;native;University;in employment;NA;NA;2;1;6;245;9;59;59;245;NA;146;43;392
+530;1;RRT;1;1;m;24;native;Realschule;in employment;NA;1;NA;0;NA;53;2;3;14;53;NA;3;NA;75
+531;1;RRT;1;1;m;38;native;University;NA;economics;1;NA;0;NA;48;4;15;23;48;NA;7;NA;97
+533;1;RRT;1;1;m;50;native;Abitur;in employment;NA;1;NA;0;NA;279;20;12;54;279;NA;9;NA;374
+534;1;RRT;1;1;f;33;native;Realschule;in employment;Other;2;NA;1;NA;108;20;11;47;108;NA;12;NA;198
+535;3;DQ-incentivized;0;1;f;63;native;Realschule;retired;NA;NA;2;1;NA;102;401;31;28;102;NA;21;NA;194
+536;2;DQ-hypothetical;0;1;m;57;native;Abitur;unemployed;NA;NA;1;0;6;69;62;105;38;69;NA;109;22;307
+537;3;DQ-incentivized;0;1;m;31;native;University;in employment;economics;NA;1;0;NA;46;2;12;35;46;NA;8;NA;103
+538;2;DQ-hypothetical;0;1;f;32;native;Realschule;in employment;NA;NA;1;0;4;86;49;63;58;86;NA;115;17;284
+539;1;RRT;1;1;f;47;native;Abitur;in employment;NA;1;NA;0;NA;218;23;41;59;218;NA;9;NA;350
+540;1;RRT;1;1;f;45;native;Other;in employment;NA;1;NA;0;NA;115;11;8;40;115;NA;4;NA;178
+541;3;DQ-incentivized;0;1;f;43;native;University;in employment;NA;NA;1;0;NA;20;4;5;22;20;NA;3;NA;54
+542;2;DQ-hypothetical;0;1;m;24;native;University;university student;economics;NA;2;1;4.5;176;22;23;21;176;NA;77;15;334
+544;1;RRT;1;1;f;26;native;Hauptschule;in employment;Other;1;NA;0;NA;62;4;20;37;62;NA;3;NA;126
+545;2;DQ-hypothetical;0;1;f;55;native;University;in employment;NA;NA;2;1;9;78;23;32;36;78;NA;52;9;230
+546;3;DQ-incentivized;0;1;m;65;native;University;retired;NA;NA;2;1;NA;80;52;11;52;80;NA;23;NA;218
+547;1;RRT;1;1;m;27;native;Abitur;in employment;Other;1;NA;0;NA;17;3;10;42;17;NA;10;NA;82
+548;1;RRT;1;1;m;21;native;Realschule;apprentice;NA;1;NA;0;NA;148;5;9;20;148;NA;10;NA;192
+549;2;DQ-hypothetical;0;1;f;22;native;Abitur;university student;Other;NA;1;0;3;93;34;49;88;93;NA;124;14;289
+550;3;DQ-incentivized;0;1;m;39;native;University;in employment;NA;NA;2;1;NA;92;40;106;61;92;NA;19;NA;318
+551;1;RRT;1;1;f;32;native;University;Ph.D. student;Other;2;NA;1;NA;109;18;30;21;109;NA;6;NA;184
+552;1;RRT;1;1;m;26;native;Realschule;in employment;NA;1;NA;0;NA;122;6;15;25;122;NA;8;NA;176
+553;2;DQ-hypothetical;0;1;m;52;native;Realschule;retired;NA;NA;2;1;4;86;41;67;48;86;NA;76;28;346
+554;1;RRT;1;1;f;60;native;Realschule;in employment;NA;1;NA;0;NA;181;19;82;86;181;NA;37;NA;405
+555;3;DQ-incentivized;0;1;f;53;native;University;NA;NA;NA;2;1;NA;48;18;21;37;48;NA;10;NA;134
+556;1;RRT;1;1;f;40;native;Abitur;in employment;NA;2;NA;1;NA;99;6;25;26;99;NA;6;NA;162
+557;1;RRT;1;1;m;43;native;Abitur;in employment;NA;2;NA;1;NA;47;8;10;23;47;NA;6;NA;94
+558;2;DQ-hypothetical;0;1;f;59;native;Abitur;in employment;NA;NA;1;0;5;47;13;20;27;47;NA;19;4;130
+559;3;DQ-incentivized;0;1;m;35;native;University;in employment;NA;NA;2;1;NA;52;2;923;34;52;NA;5;NA;110
+560;1;RRT;1;1;f;57;native;Realschule;unemployed;NA;1;NA;0;NA;180;63;77;105;180;NA;21;NA;446
+561;1;RRT;1;1;f;43;native;University;in employment;Other;1;NA;0;NA;154;16;12;28;154;NA;8;NA;218
+562;2;DQ-hypothetical;0;1;f;63;native;Abitur;in employment;NA;NA;1;0;0;161;39;55;57;161;NA;191;16;339
+563;3;DQ-incentivized;0;1;f;44;very good;Abitur;in employment;NA;NA;2;1;NA;113;60;30;36;113;NA;25;NA;264
+564;1;RRT;1;1;f;43;native;Realschule;in employment;NA;2;NA;1;NA;91;17;39;28;91;NA;20;NA;195
+565;1;RRT;1;1;f;31;native;Other;in employment;NA;2;NA;1;NA;167;28;77;70;167;NA;12;NA;354
+566;3;DQ-incentivized;0;1;f;37;native;Abitur;in employment;NA;NA;2;1;NA;30;16;25;39;30;NA;10;NA;120
+567;2;DQ-hypothetical;0;1;f;47;native;Abitur;other;NA;NA;2;1;7;59;21;16;41;59;NA;62;7;206
+568;1;RRT;1;1;m;54;native;University;in employment;NA;1;NA;0;NA;41;7;8;25;41;NA;5;NA;86
+569;2;DQ-hypothetical;0;1;f;64;native;Realschule;retired;NA;NA;2;1;4;38;25;27;31;38;NA;110;19;151
+570;1;RRT;1;1;f;41;native;Realschule;in employment;NA;2;NA;1;NA;106;17;15;28;106;NA;6;NA;172
+571;1;RRT;1;1;m;45;very good;Realschule;in employment;NA;2;NA;1;NA;130;3;8;26;130;NA;9;NA;176
+572;3;DQ-incentivized;0;1;m;58;native;Realschule;in employment;NA;NA;1;0;NA;41;3;5;41;41;NA;6;NA;96
+573;2;DQ-hypothetical;0;1;m;30;native;University;in employment;Other;NA;2;1;3;28;6;4;57;28;NA;22;6;123
+574;1;RRT;1;1;m;55;native;University;in employment;NA;2;NA;1;NA;7;3;35;36;148;7;8;NA;237
+575;3;DQ-incentivized;0;1;f;50;native;Realschule;in employment;NA;NA;2;1;NA;95;61;26;44;95;NA;16;NA;242
+576;1;RRT;1;1;m;48;native;Abitur;other;NA;2;NA;1;NA;19;4;15;28;19;NA;5;NA;71
+577;1;RRT;1;1;f;44;native;University;in employment;NA;1;NA;0;NA;119;4;10;26;119;NA;13;NA;172
+578;1;RRT;1;1;m;41;native;Realschule;in employment;NA;1;NA;0;NA;131;2;53;36;131;NA;13;NA;235
+579;3;DQ-incentivized;0;1;m;40;native;University;in employment;NA;NA;2;1;NA;71;126;18;30;71;NA;3;NA;134
+580;2;DQ-hypothetical;0;1;m;36;native;University;in employment;NA;NA;2;1;5;124;208;5;20;124;NA;43;2;206
+581;2;DQ-hypothetical;0;1;f;38;native;University;Ph.D. student;NA;NA;2;1;8;84;59;14;61;84;NA;151;16;245
+582;1;RRT;1;1;f;64;native;University;in employment;NA;1;NA;0;NA;342;8;23;53;342;NA;8;NA;434
+583;3;DQ-incentivized;0;1;f;48;native;Realschule;in employment;NA;NA;2;1;NA;103;27;37;51;103;NA;23;NA;241
+584;1;RRT;1;1;f;58;native;University;housewife/-man;Other;2;NA;1;NA;169;431;44;40;169;NA;14;NA;279
+585;1;RRT;1;1;m;32;native;Abitur;in employment;NA;1;NA;0;NA;66;2;4;25;66;NA;9;NA;106
+586;2;DQ-hypothetical;0;1;f;65;native;Realschule;retired;NA;NA;2;1;6;74;18;620;128;74;NA;122;81;257
+587;3;DQ-incentivized;0;1;m;43;native;University;in employment;NA;NA;2;1;NA;53;26;47;50;53;NA;13;NA;189
+588;1;RRT;1;1;f;19;native;Abitur;university student;Other;1;NA;0;NA;147;91;18;27;147;NA;9;NA;213
+589;3;DQ-incentivized;0;1;m;25;native;Realschule;in employment;NA;NA;1;0;NA;41;4;5;14;41;NA;3;NA;67
+590;1;RRT;1;1;m;42;native;University;in employment;engineering;1;NA;0;NA;20;4;3;19;20;NA;3;NA;49
+591;1;RRT;1;1;f;35;native;Realschule;in employment;Other;1;NA;0;NA;13;3;4;21;13;NA;2;NA;43
+592;2;DQ-hypothetical;0;1;m;18;native;Realschule;school student;NA;NA;2;1;NA;123;7;14;38;123;NA;NA;NA;182
+593;1;RRT;1;1;m;36;native;University;in employment;NA;1;NA;0;NA;29;19;7;28;109;29;10;NA;202
+594;3;DQ-incentivized;0;1;f;34;native;Abitur;in employment;NA;NA;1;0;NA;111;86;27;17;111;NA;6;NA;173
+595;1;RRT;1;1;m;45;native;University;in employment;NA;1;NA;0;NA;171;24;24;63;171;NA;18;NA;300
+597;3;DQ-incentivized;0;1;f;46;native;University;in employment;economics;NA;2;1;NA;83;33;37;35;83;NA;18;NA;206
+598;2;DQ-hypothetical;0;1;m;41;native;Realschule;in employment;NA;NA;1;0;0;50;63;16;29;50;NA;40;5;203
+599;1;RRT;1;1;m;31;native;University;in employment;economics;1;NA;0;NA;132;15;58;26;132;NA;11;NA;242
+600;1;RRT;1;1;f;50;native;Realschule;in employment;NA;1;NA;0;NA;115;16;23;30;115;NA;6;NA;190
+601;3;DQ-incentivized;0;1;f;55;native;Realschule;in employment;NA;NA;2;1;NA;83;59;85;40;83;NA;18;NA;285
+602;1;RRT;1;1;f;32;very good;Realschule;in employment;NA;1;NA;0;NA;31;5;31;33;31;NA;4;NA;104
+603;1;RRT;1;1;m;47;native;Realschule;in employment;NA;2;NA;1;NA;175;7;24;31;175;NA;8;NA;245
+604;2;DQ-hypothetical;0;1;m;55;native;Realschule;retired;NA;NA;2;1;4.5;90;10;11;40;90;NA;32;12;195
+605;1;RRT;1;1;m;45;native;University;in employment;NA;2;NA;1;NA;142;7;13;25;142;NA;13;NA;200
+606;1;RRT;1;1;f;39;native;Abitur;in employment;NA;1;NA;0;NA;342;17;22;41;342;NA;4;NA;426
+607;3;DQ-incentivized;0;1;f;64;native;Realschule;in employment;NA;NA;1;0;NA;19;34;17;42;19;NA;10;NA;122
+608;2;DQ-hypothetical;0;1;f;31;native;Abitur;in employment;NA;NA;2;1;6;47;30;7;22;47;NA;96;9;126
+609;3;DQ-incentivized;0;1;f;38;native;Realschule;retired;NA;NA;1;0;NA;34;10;26;24;34;NA;5;NA;99
+610;1;RRT;1;1;m;37;native;Realschule;unemployed;NA;1;NA;0;NA;1386;7;5;18;1386;NA;9;NA;112
+611;1;RRT;1;1;m;52;native;University;in employment;NA;1;NA;0;NA;155;10;17;39;155;NA;10;NA;231
+612;2;DQ-hypothetical;0;1;f;24;native;Abitur;apprentice;NA;NA;2;1;6;81;38;15;22;81;NA;119;17;184
+613;2;DQ-hypothetical;0;1;m;44;native;Abitur;housewife/-man;NA;NA;1;0;4.5;52;2;4;20;52;NA;87;3;92
+614;3;DQ-incentivized;0;1;f;33;native;Realschule;in employment;NA;NA;2;1;NA;52;19;40;30;52;NA;12;NA;153
+615;1;RRT;1;1;f;25;native;Realschule;in employment;NA;1;NA;0;NA;93;9;7;20;93;NA;4;NA;133
+616;1;RRT;1;1;m;27;native;Realschule;in employment;NA;1;NA;0;NA;95;3;7;25;95;NA;7;NA;137
+617;1;RRT;1;1;f;53;native;Abitur;housewife/-man;NA;1;NA;0;NA;105;27;42;29;105;NA;19;NA;222
+618;2;DQ-hypothetical;0;1;m;33;native;Realschule;in employment;NA;NA;2;1;3;52;2;7;21;52;NA;15;4;101
+619;3;DQ-incentivized;0;1;f;41;native;Hauptschule;in employment;NA;NA;2;1;NA;80;68;85;61;80;NA;15;NA;309
+620;1;RRT;1;1;f;37;native;Abitur;in employment;NA;1;NA;0;NA;75;94;8;20;75;NA;3;NA;118
+621;1;RRT;1;1;f;33;native;Realschule;in employment;NA;2;NA;1;NA;113;7;5;26;113;NA;6;NA;157
+622;2;DQ-hypothetical;0;1;f;39;native;Abitur;housewife/-man;NA;NA;2;1;4.5;49;26;84;30;49;NA;73;18;280
+623;1;RRT;1;1;m;36;native;Realschule;in employment;NA;1;NA;0;NA;110;4;4;17;110;NA;6;NA;141
+624;3;DQ-incentivized;0;1;f;39;native;Realschule;in employment;NA;NA;2;1;NA;38;12;9;27;3;38;6;NA;95
+625;2;DQ-hypothetical;0;1;f;31;native;University;in employment;economics;NA;2;1;6;31;16;11;46;31;NA;28;22;154
+626;3;DQ-incentivized;0;1;f;50;native;Realschule;in employment;NA;NA;1;0;NA;83;41;46;22;83;NA;7;NA;199
+627;1;RRT;1;1;m;28;native;Abitur;in employment;law;1;NA;0;NA;87;2;5;38;87;NA;3;NA;135
+628;1;RRT;1;1;f;26;native;University;in employment;NA;2;NA;1;NA;49;2;10;17;49;NA;4;NA;82
+629;1;RRT;1;1;f;55;native;Realschule;in employment;NA;2;NA;1;NA;17;16;19;29;17;NA;3;NA;84
+630;1;RRT;1;1;m;40;native;University;in employment;NA;2;NA;1;NA;20;2;3;19;25;20;4;NA;73
+631;2;DQ-hypothetical;0;1;m;54;native;Realschule;in employment;NA;NA;1;0;9;9;22;20;66;44;9;54;15;230
+632;3;DQ-incentivized;0;1;m;51;native;Realschule;in employment;NA;NA;2;1;NA;82;15;20;43;82;NA;16;NA;176
+633;2;DQ-hypothetical;0;1;m;38;native;Realschule;in employment;NA;NA;2;1;3.5;67;3;11;30;67;NA;37;6;154
+634;1;RRT;1;1;m;28;native;Abitur;in employment;NA;1;NA;0;NA;369;10;53;53;369;NA;29;NA;514
+635;3;DQ-incentivized;0;1;m;55;native;Realschule;retired;NA;NA;2;1;NA;99;17;37;41;99;NA;25;NA;219
+637;2;DQ-hypothetical;0;1;f;47;native;Realschule;in employment;NA;NA;2;1;3;32;26;13;24;32;NA;76;8;179
+638;1;RRT;1;1;m;47;native;Hauptschule;in employment;NA;1;NA;0;NA;74;7;15;28;74;NA;7;NA;131
+639;3;DQ-incentivized;0;1;m;62;native;University;in employment;NA;NA;2;1;NA;45;8;9;28;45;NA;9;NA;99
+640;1;RRT;1;1;m;30;native;Realschule;in employment;NA;1;NA;0;NA;65;26;6;22;65;NA;2;NA;121
+641;2;DQ-hypothetical;0;1;f;61;very good;Realschule;retired;Other;NA;2;1;6;211;99;52;45;211;NA;190;13;344
+642;1;RRT;1;1;m;24;native;Abitur;university student;Other;2;NA;1;NA;224;3;18;54;224;NA;8;NA;307
+643;1;RRT;1;1;m;41;native;Realschule;in employment;NA;2;NA;1;NA;54;11;17;30;54;NA;6;NA;118
+644;3;DQ-incentivized;0;1;f;35;native;University;in employment;NA;NA;1;0;NA;67;43;55;34;67;NA;110;NA;210
+645;2;DQ-hypothetical;0;1;f;26;native;University;university student;mathematics/computer sciences;NA;2;1;6;56;6;4;29;56;NA;65;8;168
+646;1;RRT;1;1;f;37;very good;University;housewife/-man;NA;2;NA;1;NA;157;9;8;26;157;NA;14;NA;214
+648;3;DQ-incentivized;0;1;f;34;very good;Abitur;in employment;NA;NA;1;0;NA;77;3;3;344;77;NA;29;NA;143
+649;1;RRT;1;1;m;28;native;Realschule;in employment;NA;1;NA;0;NA;33;186;30;24;33;NA;12;NA;111
+650;3;DQ-incentivized;0;1;f;52;good;University;retired;economics;NA;2;1;NA;100;42;66;46;100;NA;21;NA;275
+651;1;RRT;1;1;f;28;native;Realschule;in employment;NA;2;NA;1;NA;145;14;15;32;145;NA;18;NA;224
+652;2;DQ-hypothetical;0;1;m;45;native;University;in employment;mathematics/computer sciences;NA;2;1;4.5;50;27;38;30;50;NA;60;15;220
+653;1;RRT;1;1;m;49;native;University;in employment;NA;2;NA;1;NA;73;4;6;33;73;NA;7;NA;123
+654;1;RRT;1;1;f;35;native;Abitur;other;NA;2;NA;1;NA;250;29;58;30;250;NA;8;NA;375
+655;3;DQ-incentivized;0;1;m;24;native;University;university student;Other;NA;1;0;NA;52;42;60;31;52;NA;5;NA;190
+656;2;DQ-hypothetical;0;1;m;24;native;University;university student;Other;NA;1;0;0;3;3;3;21;3;NA;77;8;115
+657;3;DQ-incentivized;0;1;m;58;native;Realschule;retired;NA;NA;2;1;NA;75;42;52;38;75;NA;28;NA;235
+658;2;DQ-hypothetical;0;1;m;48;native;Abitur;in employment;NA;NA;2;1;4.5;64;5;7;30;64;NA;97;18;135
+659;1;RRT;1;1;f;21;good;Realschule;school student;NA;2;NA;1;NA;74;4;8;48;74;NA;9;NA;143
+660;1;RRT;1;1;f;30;native;Abitur;in employment;NA;2;NA;1;NA;107;3;27;31;107;NA;9;NA;177
+661;1;RRT;1;1;f;30;native;University;in employment;law;1;NA;0;NA;10;2;4;20;10;NA;4;NA;40
+662;1;RRT;1;1;f;48;native;University;in employment;psychology;1;NA;0;NA;109;12;35;90;109;NA;11;NA;257
+663;3;DQ-incentivized;0;1;f;36;native;University;in employment;social/political sciences;NA;2;1;NA;55;3;6;23;55;NA;12;NA;99
+664;2;DQ-hypothetical;0;1;m;25;native;Abitur;apprentice;NA;NA;1;0;4.5;56;42;17;24;56;NA;113;13;163
+665;1;RRT;1;1;f;58;very good;University;in employment;NA;1;NA;0;NA;343;25;57;47;343;NA;26;NA;498
+666;1;RRT;1;1;m;30;native;University;in employment;mathematics/computer sciences;2;NA;1;NA;86;19;17;21;86;NA;3;NA;146
+667;2;DQ-hypothetical;0;1;m;21;native;Realschule;in employment;NA;NA;2;1;4.5;50;47;72;26;50;NA;77;19;291
+668;3;DQ-incentivized;0;1;m;61;native;University;in employment;NA;NA;2;1;NA;72;15;6;33;72;NA;19;NA;145
+669;2;DQ-hypothetical;0;1;f;29;native;Realschule;in employment;psychology;NA;2;1;5;59;13;30;36;59;NA;21;9;168
+670;1;RRT;1;1;m;42;very good;University;in employment;NA;1;NA;0;NA;154;12;26;33;154;NA;12;NA;237
+671;1;RRT;1;1;f;22;native;Abitur;university student;engineering;1;NA;0;NA;256;41;103;46;256;NA;20;NA;466
+672;3;DQ-incentivized;0;1;m;40;native;Abitur;in employment;NA;NA;2;1;NA;22;3;5;24;22;NA;3;NA;57
+673;1;RRT;1;1;m;33;native;Realschule;unemployed;NA;1;NA;0;NA;684;119;150;53;684;NA;51;NA;206
+674;1;RRT;1;1;m;54;native;Realschule;in employment;Other;1;NA;0;NA;37;3;5;72;37;NA;3;NA;120
+675;3;DQ-incentivized;0;1;f;44;native;Abitur;unemployed;NA;NA;2;1;NA;50;22;62;27;50;NA;14;NA;175
+676;2;DQ-hypothetical;0;1;f;52;native;Hauptschule;other;NA;NA;2;1;6;19;2;11;37;19;NA;23;6;98
+677;1;RRT;1;1;m;44;native;University;in employment;economics;1;NA;0;NA;76;2;15;26;76;NA;5;NA;124
+679;1;RRT;1;1;m;29;native;University;in employment;NA;2;NA;1;NA;13;3;5;20;13;NA;3;NA;44
+680;2;DQ-hypothetical;0;1;f;22;native;Abitur;university student;economics;NA;2;1;4.5;47;12;27;43;47;NA;68;12;209
+681;2;DQ-hypothetical;0;1;m;60;native;Realschule;in employment;NA;NA;1;0;3;99;22;30;58;99;NA;40;10;259
+682;1;RRT;1;1;m;21;native;Realschule;in employment;NA;1;NA;0;NA;188;3;5;22;188;NA;10;NA;228
+683;1;RRT;1;1;m;55;native;Realschule;retired;NA;1;NA;0;NA;101;28;30;58;101;NA;16;NA;233
+684;3;DQ-incentivized;0;1;m;33;native;NA;Ph.D. student;social/political sciences;NA;2;1;NA;33;31;3;14;33;NA;7;NA;88
+685;2;DQ-hypothetical;0;1;m;40;native;Abitur;in employment;law;NA;1;0;4.5;52;42;9;42;52;NA;41;22;208
+686;1;RRT;1;1;m;35;native;Realschule;in employment;Other;1;NA;0;NA;19;15;12;47;19;NA;3;NA;96
+688;3;DQ-incentivized;0;1;f;33;native;Abitur;in employment;economics;NA;2;1;NA;62;16;11;34;62;NA;9;NA;132
+689;1;RRT;1;1;m;29;native;Abitur;in employment;NA;2;NA;1;NA;2024;19;48;33;2024;NA;12;NA;185
+691;2;DQ-hypothetical;0;1;m;43;native;Abitur;in employment;NA;NA;2;1;4.5;50;22;21;25;50;NA;71;7;196
+692;3;DQ-incentivized;0;1;f;25;native;Realschule;in employment;NA;NA;2;1;NA;56;37;21;19;56;NA;2;NA;135
+693;2;DQ-hypothetical;0;1;f;30;very good;Realschule;in employment;NA;NA;1;0;0;55;14;8;24;55;NA;63;18;182
+694;1;RRT;1;1;m;60;native;Realschule;in employment;NA;2;NA;1;NA;138;11;30;44;138;NA;6;NA;229
+695;1;RRT;1;1;f;40;native;Abitur;in employment;NA;1;NA;0;NA;114;7;11;33;114;NA;11;NA;176
+696;3;DQ-incentivized;0;1;f;65;native;Realschule;retired;Other;NA;1;0;NA;10;401;20;27;10;NA;4;NA;73
+699;3;DQ-incentivized;0;1;m;49;native;Realschule;in employment;NA;NA;2;1;NA;18;2;4;17;18;NA;2;NA;43
+700;1;RRT;1;1;f;48;good;Realschule;in employment;Other;1;NA;0;NA;33;66;29;33;33;NA;6;NA;167
+701;1;RRT;1;1;f;31;native;Abitur;in employment;NA;1;NA;0;NA;154;29;30;49;154;NA;18;NA;280
+702;2;DQ-hypothetical;0;1;m;30;native;University;in employment;NA;NA;2;1;6;62;64;22;31;62;NA;75;9;263
+703;3;DQ-incentivized;0;1;m;21;native;Abitur;university student;economics;NA;2;1;NA;107;40;49;37;107;NA;9;NA;242
+704;1;RRT;1;1;m;49;native;Realschule;in employment;NA;2;NA;1;NA;217;62;12;44;217;NA;40;NA;375
+705;2;DQ-hypothetical;0;1;m;53;native;University;in employment;NA;NA;1;0;3;17;3;29;30;17;NA;45;12;136
+706;1;RRT;1;1;f;43;native;Realschule;in employment;NA;2;NA;1;NA;77;83;18;23;77;NA;11;NA;141
+707;1;RRT;1;1;m;30;native;Realschule;in employment;NA;1;NA;0;NA;69;2;4;14;69;NA;4;NA;93
+708;3;DQ-incentivized;0;1;m;27;native;University;in employment;engineering;NA;2;1;NA;90;4;4;30;90;NA;7;NA;135
+709;1;RRT;1;1;m;58;native;Abitur;in employment;NA;2;NA;1;NA;361;21;12;72;361;NA;8;NA;474
+710;1;RRT;1;1;f;65;native;Realschule;in employment;NA;1;NA;0;NA;215;27;45;37;215;NA;18;NA;342
+711;2;DQ-hypothetical;0;1;f;21;native;Abitur;in employment;NA;NA;1;0;4.5;105;4;7;28;105;NA;83;7;162
+712;3;DQ-incentivized;0;1;m;63;native;University;retired;NA;NA;1;0;NA;42;20;11;47;42;NA;17;NA;137
+713;1;RRT;1;1;f;51;native;Abitur;in employment;NA;1;NA;0;NA;96;17;14;29;96;NA;7;NA;163
+714;1;RRT;1;1;m;25;native;University;in employment;NA;1;NA;0;NA;156;62;87;68;156;NA;17;NA;390
+715;3;DQ-incentivized;0;1;m;30;native;University;in employment;NA;NA;2;1;NA;53;115;3;45;53;NA;13;NA;126
+716;2;DQ-hypothetical;0;1;m;41;native;Abitur;in employment;NA;NA;2;1;4.5;49;20;34;18;49;NA;46;8;175
+717;1;RRT;1;1;m;38;native;University;in employment;NA;1;NA;0;NA;172;39;17;29;172;NA;14;NA;271
+718;1;RRT;1;1;f;24;native;Realschule;in employment;NA;1;NA;0;NA;215;19;32;40;215;NA;22;NA;328
+719;2;DQ-hypothetical;0;1;f;35;native;Realschule;in employment;NA;NA;2;1;6;209;27;9;67;209;NA;87;10;333
+720;3;DQ-incentivized;0;1;m;35;native;Realschule;in employment;NA;NA;1;0;NA;33;14;6;37;33;NA;5;NA;95
+721;1;RRT;1;1;m;47;native;Abitur;in employment;NA;2;NA;1;NA;985;13;135;58;985;NA;5;NA;166
+722;2;DQ-hypothetical;0;1;f;28;native;Abitur;in employment;NA;NA;1;0;3;44;2;12;19;44;NA;38;3;118
+723;3;DQ-incentivized;0;1;f;32;native;Abitur;unemployed;NA;NA;1;0;NA;86;32;68;25;86;NA;11;NA;222
+725;3;DQ-incentivized;0;1;f;42;native;Realschule;in employment;Other;NA;1;0;NA;8;6;6;32;8;NA;8;NA;60
+726;1;RRT;1;1;m;31;native;Abitur;in employment;NA;2;NA;1;NA;154;36;71;24;154;NA;12;NA;297
+727;2;DQ-hypothetical;0;1;m;25;native;Realschule;in employment;NA;NA;1;0;1;13;6;5;51;13;NA;11;2;88
+728;1;RRT;1;1;f;49;native;University;in employment;NA;2;NA;1;NA;40;3;9;25;40;NA;5;NA;82
+729;2;DQ-hypothetical;0;1;f;50;native;Abitur;other;Other;NA;1;0;0;8;8;6;50;8;NA;50;5;127
+730;1;RRT;1;1;f;35;native;Realschule;housewife/-man;NA;1;NA;0;NA;101;4;11;29;101;NA;11;NA;156
+732;1;RRT;1;1;f;54;native;University;other;Other;1;NA;0;NA;57;12;24;45;57;NA;12;NA;150
+733;3;DQ-incentivized;0;1;f;28;native;Realschule;in employment;NA;NA;1;0;NA;12;1;3;23;12;NA;7;NA;46
+734;2;DQ-hypothetical;0;1;f;49;native;Realschule;in employment;NA;NA;2;1;NA;33;21;19;24;33;NA;NA;NA;97
+735;1;RRT;1;1;m;49;native;University;in employment;natural sciences;2;NA;1;NA;99;37;24;39;99;NA;15;NA;214
+736;1;RRT;1;1;f;37;native;Realschule;in employment;NA;2;NA;1;NA;92;28;27;43;92;NA;14;NA;204
+737;2;DQ-hypothetical;0;1;f;46;native;Realschule;other;NA;NA;2;1;3;29;6;5;25;29;NA;18;13;96
+739;1;RRT;1;1;f;55;native;Abitur;in employment;NA;2;NA;1;NA;61;6;4;25;61;NA;4;NA;100
+740;3;DQ-incentivized;0;1;m;51;native;Realschule;retired;NA;NA;1;0;NA;22;21;10;45;22;NA;2;NA;100
+741;3;DQ-incentivized;0;1;f;36;native;University;in employment;NA;NA;2;1;NA;53;15;18;22;53;NA;7;NA;115
+742;1;RRT;1;1;f;23;native;Abitur;university student;engineering;1;NA;0;NA;811;5;5;28;811;NA;5;NA;116
+744;1;RRT;1;1;f;47;native;Realschule;housewife/-man;NA;2;NA;1;NA;37;23;35;36;209;37;10;NA;350
+745;1;RRT;1;1;m;39;native;Abitur;in employment;NA;2;NA;1;NA;110;5;20;24;110;NA;4;NA;163
+746;2;DQ-hypothetical;0;1;f;52;native;Realschule;retired;NA;NA;2;1;6;19;15;29;23;19;NA;51;6;143
+747;1;RRT;1;1;f;34;native;University;in employment;NA;1;NA;0;NA;219;2;7;38;219;NA;6;NA;272
+748;3;DQ-incentivized;0;1;m;33;native;Realschule;in employment;NA;NA;2;1;NA;59;18;25;23;59;NA;13;NA;138
+749;1;RRT;1;1;m;27;native;University;university student;engineering;1;NA;0;NA;489;20;12;27;489;NA;12;NA;144
+750;1;RRT;1;1;m;30;native;University;in employment;economics;1;NA;0;NA;138;15;10;68;138;NA;10;NA;241
+751;2;DQ-hypothetical;0;1;m;33;native;Abitur;university student;economics;NA;1;0;3;14;2;10;46;14;NA;13;7;92
+754;2;DQ-hypothetical;0;1;m;29;native;Realschule;retired;NA;NA;2;1;4.5;73;9;11;31;73;NA;47;7;178
+755;1;RRT;1;1;m;40;native;Realschule;unemployed;NA;1;NA;0;NA;109;21;48;31;109;NA;12;NA;221
+756;3;DQ-incentivized;0;1;m;41;native;University;in employment;NA;NA;1;0;NA;208;4;33;33;208;NA;6;NA;284
+757;1;RRT;1;1;f;23;native;University;university student;NA;2;NA;1;NA;491;18;4;17;491;NA;16;NA;128
+758;2;DQ-hypothetical;0;1;m;56;native;Hauptschule;housewife/-man;NA;NA;1;0;5;59;36;64;73;59;NA;70;20;322
+759;1;RRT;1;1;m;29;native;Hauptschule;in employment;NA;2;NA;1;NA;49;16;13;21;49;NA;7;NA;106
+760;3;DQ-incentivized;0;1;f;48;native;Realschule;in employment;NA;NA;2;1;NA;67;23;26;28;67;NA;12;NA;156
+762;3;DQ-incentivized;0;1;f;26;native;Abitur;in employment;NA;NA;2;1;NA;88;9;8;29;88;NA;17;NA;151
+763;1;RRT;1;1;f;53;native;Realschule;in employment;NA;1;NA;0;NA;8;3;3;38;8;NA;2;NA;54
+764;1;RRT;1;1;m;50;native;Realschule;in employment;NA;1;NA;0;NA;162;35;61;35;162;NA;14;NA;307
+765;1;RRT;1;1;f;60;native;University;in employment;NA;1;NA;0;NA;7;8;5;17;7;NA;2;NA;39
+767;3;DQ-incentivized;0;1;f;22;native;Realschule;apprentice;NA;NA;1;0;NA;108;31;22;24;108;NA;13;NA;198
+768;2;DQ-hypothetical;0;1;f;42;native;Realschule;in employment;NA;NA;2;1;5;70;15;84;51;70;NA;100;10;241
+769;1;RRT;1;1;m;58;native;Abitur;in employment;NA;2;NA;1;NA;106;21;15;52;106;NA;13;NA;207
+770;3;DQ-incentivized;0;1;f;35;native;Realschule;unemployed;NA;NA;2;1;NA;57;3;4;22;57;NA;13;NA;99
+771;1;RRT;1;1;m;48;native;Abitur;in employment;NA;2;NA;1;NA;66;15;25;37;21;66;22;NA;186
+772;2;DQ-hypothetical;0;1;f;36;very good;University;in employment;NA;NA;2;1;3;47;16;10;104;47;NA;39;6;222
+773;1;RRT;1;1;f;25;very good;Realschule;in employment;NA;1;NA;0;NA;275;26;55;29;275;NA;20;NA;405
+774;1;RRT;1;1;f;52;native;Realschule;housewife/-man;NA;1;NA;0;NA;146;28;21;36;146;NA;15;NA;246
+775;3;DQ-incentivized;0;1;m;60;native;Realschule;in employment;mathematics/computer sciences;NA;1;0;NA;51;4;8;32;51;NA;8;NA;103
+776;2;DQ-hypothetical;0;1;f;23;native;Hauptschule;unemployed;NA;NA;2;1;3;106;164;103;46;106;NA;171;21;299
+777;1;RRT;1;1;f;55;native;Abitur;in employment;NA;1;NA;0;NA;128;21;43;28;128;NA;12;NA;232
+778;1;RRT;1;1;f;44;good;Hauptschule;in employment;NA;1;NA;0;NA;155;26;26;51;155;NA;20;NA;278
+779;3;DQ-incentivized;0;1;m;63;native;Realschule;retired;NA;NA;1;0;NA;36;18;10;28;36;NA;1;NA;93
+780;2;DQ-hypothetical;0;1;m;49;native;Abitur;in employment;NA;NA;2;1;4.5;48;3;44;26;48;NA;16;5;142
+781;3;DQ-incentivized;0;1;f;45;native;Realschule;in employment;NA;NA;2;1;NA;104;28;28;23;104;NA;17;NA;200
+782;1;RRT;1;1;m;28;native;Abitur;in employment;Other;1;NA;0;NA;30;14;28;36;30;NA;7;NA;115
+783;1;RRT;1;1;m;45;native;University;in employment;NA;2;NA;1;NA;53;7;6;26;53;NA;7;NA;99
+784;2;DQ-hypothetical;0;1;m;55;native;University;other;NA;NA;2;1;6;45;24;11;36;45;NA;25;9;150
+785;3;DQ-incentivized;0;1;m;50;native;Abitur;in employment;NA;NA;2;1;NA;70;14;42;51;70;NA;10;NA;187
+788;1;RRT;1;1;m;42;native;Abitur;in employment;engineering;2;NA;1;NA;20;7;18;19;16;20;4;NA;84
+789;1;RRT;1;1;m;43;native;Realschule;in employment;NA;1;NA;0;NA;111;9;12;19;111;NA;11;NA;162
+790;2;DQ-hypothetical;0;1;m;44;native;Abitur;in employment;NA;NA;1;0;0;54;29;38;27;54;NA;83;8;167
+791;3;DQ-incentivized;0;1;m;31;native;University;in employment;law;NA;1;0;NA;54;8;35;26;54;NA;7;NA;130
+793;3;DQ-incentivized;0;1;m;25;native;Realschule;in employment;NA;NA;2;1;NA;75;27;6;39;75;NA;17;NA;164
+794;2;DQ-hypothetical;0;1;m;61;native;Realschule;in employment;NA;NA;2;1;4.5;186;17;117;65;186;NA;210;31;305
+795;1;RRT;1;1;m;55;very good;Realschule;in employment;NA;2;NA;1;NA;71;4;5;36;71;NA;8;NA;124
+796;1;RRT;1;1;m;45;native;University;in employment;NA;1;NA;0;NA;260;4;297;609;260;NA;5;NA;317
+798;2;DQ-hypothetical;0;1;m;57;native;Realschule;in employment;NA;NA;2;1;8;57;19;43;30;57;NA;37;11;197
+799;1;RRT;1;1;m;44;native;Abitur;in employment;NA;1;NA;0;NA;96;3;26;46;96;NA;2;NA;173
+800;3;DQ-incentivized;0;1;f;37;native;University;in employment;Other;NA;1;0;NA;47;14;29;25;47;NA;5;NA;120
+801;3;DQ-incentivized;0;1;f;19;native;Abitur;university student;NA;NA;2;1;NA;59;2;7;24;59;NA;7;NA;99
+802;1;RRT;1;1;f;38;native;Realschule;in employment;NA;1;NA;0;NA;183;13;67;32;183;NA;18;NA;313
+803;1;RRT;1;1;m;30;native;Abitur;in employment;NA;1;NA;0;NA;96;16;26;34;96;NA;5;NA;177
+804;2;DQ-hypothetical;0;1;f;61;native;Realschule;unemployed;NA;NA;1;0;4.5;50;11;6;32;50;NA;52;4;155
+805;1;RRT;1;1;f;36;native;Realschule;in employment;social/political sciences;1;NA;0;NA;6;2;3;13;6;NA;1;NA;25
+806;2;DQ-hypothetical;0;1;m;65;good;Abitur;retired;NA;NA;1;0;3;29;7;7;30;29;NA;11;15;99
+807;3;DQ-incentivized;0;1;m;41;native;University;in employment;NA;NA;2;1;NA;48;27;102;30;48;NA;11;NA;218
+808;1;RRT;1;1;f;58;very good;Abitur;in employment;NA;2;NA;1;NA;116;16;61;73;116;NA;13;NA;279
+809;2;DQ-hypothetical;0;1;m;42;very good;University;in employment;engineering;NA;2;1;0;91;3;8;38;91;NA;131;22;173
+810;1;RRT;1;1;m;50;native;Abitur;in employment;NA;1;NA;0;NA;104;10;25;29;104;NA;11;NA;179
+811;3;DQ-incentivized;0;1;f;42;native;Abitur;in employment;NA;NA;1;0;NA;677;8;12;29;677;NA;7;NA;129
+812;1;RRT;1;1;m;32;native;University;in employment;NA;1;NA;0;NA;98;1197;7;20;98;NA;4;NA;141
+813;3;DQ-incentivized;0;1;m;63;native;Realschule;retired;NA;NA;1;0;NA;43;7;6;18;43;NA;10;NA;84
+814;2;DQ-hypothetical;0;1;m;43;native;University;in employment;NA;NA;2;1;4;47;12;13;21;47;NA;48;5;146
+815;1;RRT;1;1;f;46;native;University;in employment;NA;1;NA;0;NA;96;7;23;22;96;NA;7;NA;155
+816;1;RRT;1;1;m;65;good;Realschule;retired;NA;1;NA;0;NA;303;87;77;94;303;NA;40;NA;526
+817;2;DQ-hypothetical;0;1;f;53;native;Abitur;in employment;NA;NA;2;1;5;42;3;15;19;42;NA;15;7;101
+818;3;DQ-incentivized;0;1;m;23;native;Realschule;in employment;NA;NA;2;1;NA;57;96;20;24;57;NA;7;NA;120
+819;1;RRT;1;1;m;57;native;University;housewife/-man;NA;1;NA;0;NA;151;15;40;50;151;NA;14;NA;270
+820;1;RRT;1;1;m;27;native;Abitur;in employment;Other;2;NA;1;NA;27;2;134;514;27;NA;5;NA;82
+821;1;RRT;1;1;f;33;native;Abitur;in employment;NA;1;NA;0;NA;188;6;6;33;188;NA;11;NA;244
+822;3;DQ-incentivized;0;1;f;37;native;Abitur;in employment;NA;NA;2;1;NA;143;21;19;24;143;NA;5;NA;212
+823;1;RRT;1;1;f;36;native;University;in employment;NA;1;NA;0;NA;106;6;8;28;106;NA;9;NA;157
+824;2;DQ-hypothetical;0;1;m;63;native;Realschule;retired;NA;NA;1;0;6;61;45;40;24;61;NA;89;18;199
+825;2;DQ-hypothetical;0;1;m;57;native;University;in employment;NA;NA;2;1;4.5;40;14;9;38;40;NA;43;9;153
+827;1;RRT;1;1;m;53;native;Realschule;in employment;NA;2;NA;1;NA;34;11;5;29;34;NA;7;NA;86
+829;3;DQ-incentivized;0;1;f;37;native;Abitur;in employment;social/political sciences;NA;2;1;NA;46;14;20;54;46;NA;9;NA;143
+831;1;RRT;1;1;m;31;very good;Realschule;in employment;NA;1;NA;0;NA;125;10;7;40;125;NA;10;NA;192
+832;2;DQ-hypothetical;0;1;m;32;native;Realschule;in employment;NA;NA;2;1;4.5;43;19;21;27;43;NA;60;6;176
+833;1;RRT;1;1;m;30;native;Realschule;in employment;NA;1;NA;0;NA;235;10;18;25;235;NA;20;NA;308
+834;2;DQ-hypothetical;0;1;m;55;native;Realschule;in employment;NA;NA;2;1;4.5;59;35;15;36;59;NA;71;12;228
+835;3;DQ-incentivized;0;1;m;36;native;University;in employment;Other;NA;2;1;NA;87;20;20;48;87;NA;25;NA;200
+836;1;RRT;1;1;f;56;native;University;in employment;NA;2;NA;1;NA;121;41;79;44;121;NA;6;NA;291
+837;1;RRT;1;1;m;32;native;University;in employment;NA;1;NA;0;NA;164;3;3;42;164;NA;3;NA;215
+838;3;DQ-incentivized;0;1;m;35;native;Realschule;in employment;NA;NA;1;0;NA;65;5;4;20;65;NA;9;NA;103
+839;2;DQ-hypothetical;0;1;m;35;native;Realschule;in employment;NA;NA;2;1;5;51;20;20;20;51;NA;16;13;140
+840;1;RRT;1;1;f;25;native;University;university student;engineering;1;NA;0;NA;44;6;5;19;44;NA;5;NA;79
+841;1;RRT;1;1;m;65;native;University;retired;NA;2;NA;1;NA;281;35;44;50;281;NA;18;NA;428
+842;3;DQ-incentivized;0;1;m;64;native;University;retired;NA;NA;1;0;NA;28;8;21;52;28;NA;9;NA;118
+843;1;RRT;1;1;m;50;native;University;in employment;NA;1;NA;0;NA;62;5;5;23;62;NA;4;NA;99
+844;2;DQ-hypothetical;0;1;f;51;native;Realschule;in employment;NA;NA;2;1;6;56;26;12;31;56;NA;40;8;173
+845;2;DQ-hypothetical;0;1;m;60;native;University;in employment;engineering;NA;1;0;3;49;10;5;26;49;NA;20;5;115
+846;3;DQ-incentivized;0;1;m;28;native;University;in employment;behavioral sciences;NA;2;1;NA;53;3;3;22;53;NA;3;NA;84
+847;1;RRT;1;1;f;22;native;Realschule;apprentice;NA;1;NA;0;NA;221;27;60;28;221;NA;24;NA;360
+848;1;RRT;1;1;m;51;native;Realschule;in employment;NA;2;NA;1;NA;384;18;13;47;384;NA;38;NA;500
+849;1;RRT;1;1;f;22;native;University;in employment;economics;1;NA;0;NA;47;7;14;30;47;NA;3;NA;101
+850;2;DQ-hypothetical;0;1;m;30;native;Realschule;in employment;NA;NA;2;1;4.5;51;9;23;29;51;NA;11;11;134
+851;1;RRT;1;1;m;41;native;Abitur;in employment;NA;1;NA;0;NA;173;3;15;28;173;NA;10;NA;229
+853;1;RRT;1;1;f;40;native;Realschule;in employment;NA;2;NA;1;NA;126;15;10;44;126;NA;14;NA;209
+854;2;DQ-hypothetical;0;1;f;28;native;Realschule;in employment;NA;NA;2;1;6;45;13;202;29;45;NA;63;10;177
+855;3;DQ-incentivized;0;1;m;58;native;Realschule;in employment;NA;NA;2;1;NA;51;18;18;49;51;NA;15;NA;151
+856;1;RRT;1;1;m;29;native;Abitur;in employment;NA;2;NA;1;NA;37;240;10;46;37;NA;6;NA;111
+858;2;DQ-hypothetical;0;1;m;54;native;University;in employment;NA;NA;2;1;3;48;10;8;29;48;NA;36;7;138
+859;1;RRT;1;1;f;54;native;Abitur;in employment;NA;2;NA;1;NA;134;14;51;39;134;NA;19;NA;257
+860;3;DQ-incentivized;0;1;f;31;native;Realschule;other;NA;NA;2;1;NA;98;36;66;44;98;NA;47;NA;291
+862;1;RRT;1;1;f;56;native;Abitur;unemployed;NA;2;NA;1;NA;205;17;38;51;205;NA;15;NA;326
+863;2;DQ-hypothetical;0;1;f;46;very good;University;in employment;engineering;NA;2;1;5;24;2;6;95;24;NA;44;2;173
+864;3;DQ-incentivized;0;1;m;35;native;Abitur;in employment;NA;NA;2;1;NA;101;23;31;161;101;NA;8;NA;324
+865;3;DQ-incentivized;0;1;m;24;native;Realschule;in employment;NA;NA;2;1;NA;92;29;1063;22;92;NA;7;NA;167
+866;1;RRT;1;1;m;60;native;Realschule;unemployed;Other;1;NA;0;NA;17;14;24;40;134;17;557;NA;240
+867;2;DQ-hypothetical;0;1;m;30;very good;Realschule;in employment;Other;NA;2;1;3;1661;2;3;23;1661;NA;33;8;142
+869;3;DQ-incentivized;0;1;m;43;native;Abitur;in employment;NA;NA;2;1;NA;59;47;14;35;59;NA;11;NA;166
+870;2;DQ-hypothetical;0;1;f;48;native;University;in employment;NA;NA;2;1;9;31;11;44;22;31;NA;41;6;155
+872;1;RRT;1;1;m;30;native;University;in employment;social/political sciences;1;NA;0;NA;37;59;11;54;37;NA;3;NA;164
+875;2;DQ-hypothetical;0;1;f;63;native;University;retired;NA;NA;2;1;6;79;32;59;63;79;NA;63;9;305
+877;2;DQ-hypothetical;0;1;m;54;native;Realschule;in employment;NA;NA;2;1;9;296;15;14;29;296;NA;90;18;383
+879;3;DQ-incentivized;0;1;m;32;native;Abitur;university student;engineering;NA;2;1;NA;58;5;10;30;58;NA;5;NA;108
+880;1;RRT;1;1;m;36;native;University;in employment;NA;2;NA;1;NA;72;11;13;25;72;NA;8;NA;129
+881;1;RRT;1;1;m;53;native;Abitur;retired;Other;2;NA;1;NA;99;34;42;94;99;NA;8;NA;277
+882;2;DQ-hypothetical;0;1;f;37;native;Abitur;other;NA;NA;1;0;1;40;11;34;27;40;NA;69;8;189
+883;3;DQ-incentivized;0;1;m;58;native;Abitur;in employment;Other;NA;2;1;NA;43;3;14;46;43;NA;9;NA;115
+884;1;RRT;1;1;f;56;native;Realschule;in employment;NA;2;NA;1;NA;136;11;78;35;136;NA;11;NA;271
+885;2;DQ-hypothetical;0;1;m;52;native;Abitur;in employment;NA;NA;2;1;4.5;52;15;10;45;52;NA;80;14;147
+886;3;DQ-incentivized;0;1;f;38;native;Hauptschule;in employment;NA;NA;1;0;NA;9;3;3;18;9;NA;7;NA;40
+887;1;RRT;1;1;m;48;native;Realschule;in employment;NA;1;NA;0;NA;82;9;33;29;82;NA;7;NA;160
+888;1;RRT;1;1;m;21;native;Abitur;university student;Other;2;NA;1;NA;57;7;7;28;57;NA;4;NA;103
+889;2;DQ-hypothetical;0;1;f;59;native;University;university student;Other;NA;1;0;4.5;57;34;25;41;57;NA;65;9;231
+890;1;RRT;1;1;f;33;native;Realschule;unemployed;NA;2;NA;1;NA;52;4;9;26;52;NA;5;NA;96
+891;3;DQ-incentivized;0;1;f;48;native;University;in employment;NA;NA;1;0;NA;13;9;7;18;13;NA;5;NA;52
+892;1;RRT;1;1;m;41;native;University;in employment;economics;2;NA;1;NA;39;37;19;27;34;39;4;NA;160
+893;3;DQ-incentivized;0;1;m;57;native;Abitur;in employment;NA;NA;2;1;NA;78;29;72;62;78;NA;25;NA;266
+894;1;RRT;1;1;f;43;native;University;in employment;NA;2;NA;1;NA;74;2;10;23;74;NA;2;NA;111
+895;2;DQ-hypothetical;0;1;m;37;native;University;in employment;NA;NA;2;1;4;54;17;62;31;54;NA;70;13;247
+896;1;RRT;1;1;f;22;native;Abitur;university student;Other;1;NA;0;NA;72;38;21;23;72;NA;6;NA;160
+897;1;RRT;1;1;m;64;native;Abitur;in employment;NA;1;NA;0;NA;33;2;5;23;33;NA;2;NA;65
+898;1;RRT;1;1;m;38;native;Realschule;in employment;NA;1;NA;0;NA;147;3;5;29;147;NA;10;NA;194
+899;2;DQ-hypothetical;0;1;m;38;native;Realschule;in employment;NA;NA;2;1;4.5;88;12;35;27;88;NA;63;24;249
+900;3;DQ-incentivized;0;1;f;20;native;Realschule;apprentice;NA;NA;2;1;NA;115;53;159;45;115;NA;64;NA;294
+901;1;RRT;1;1;f;20;native;Abitur;university student;social/political sciences;2;NA;1;NA;112;22;18;27;112;NA;11;NA;190
+902;1;RRT;1;1;f;35;native;University;in employment;NA;2;NA;1;NA;66;15;30;20;66;NA;6;NA;137
+903;3;DQ-incentivized;0;1;f;36;native;University;in employment;NA;NA;2;1;NA;58;10;10;21;58;NA;5;NA;104
+904;2;DQ-hypothetical;0;1;f;32;native;Abitur;in employment;NA;NA;2;1;9;51;21;67;27;51;NA;3589;10;187
+905;3;DQ-incentivized;0;1;m;52;native;Realschule;in employment;NA;NA;2;1;NA;58;6;32;22;58;NA;7;NA;125
+906;1;RRT;1;1;m;22;native;Realschule;in employment;NA;1;NA;0;NA;150;11;52;23;150;NA;8;NA;244
+908;2;DQ-hypothetical;0;1;m;39;native;University;in employment;NA;NA;2;1;4;83;34;28;47;83;NA;111;23;226
+909;1;RRT;1;1;f;38;native;Abitur;in employment;NA;2;NA;1;NA;85;6;4;21;85;NA;5;NA;121
+910;1;RRT;1;1;f;25;native;University;Ph.D. student;NA;1;NA;0;NA;117;4;5;43;117;NA;7;NA;176
+911;3;DQ-incentivized;0;1;m;51;native;Realschule;in employment;NA;NA;2;1;NA;38;15;7;25;38;NA;13;NA;98
+912;2;DQ-hypothetical;0;1;m;34;native;University;in employment;NA;NA;2;1;2;41;2;4;23;41;NA;24;6;100
+913;1;RRT;1;1;f;60;native;University;in employment;social/political sciences;1;NA;0;NA;164;36;201;80;164;NA;23;NA;320
+914;3;DQ-incentivized;0;1;f;28;native;Realschule;in employment;NA;NA;2;1;NA;75;53;76;25;75;NA;27;NA;256
+915;1;RRT;1;1;f;19;native;Abitur;university student;social/political sciences;1;NA;0;NA;105;17;51;19;105;NA;32;NA;224
+916;2;DQ-hypothetical;0;1;f;41;very good;University;in employment;NA;NA;1;0;3;38;2;4;28;38;NA;58;14;144
+917;1;RRT;1;1;m;24;native;Abitur;university student;Other;2;NA;1;NA;155;18;24;35;155;NA;16;NA;248
+918;1;RRT;1;1;m;24;native;Abitur;university student;economics;1;NA;0;NA;55;3;10;31;55;NA;3;NA;102
+919;3;DQ-incentivized;0;1;f;36;native;University;in employment;Other;NA;1;0;NA;57;18;49;60;57;NA;13;NA;197
+921;1;RRT;1;1;m;44;native;University;in employment;NA;2;NA;1;NA;642;18;13;36;642;NA;10;NA;150
+922;3;DQ-incentivized;0;1;m;44;native;Abitur;in employment;NA;NA;2;1;NA;10;629;6;17;10;NA;2;NA;47
+924;2;DQ-hypothetical;0;1;m;49;native;University;in employment;NA;NA;2;1;4.5;44;4177;4;18;44;NA;82;8;97
+925;3;DQ-incentivized;0;1;m;47;native;University;in employment;economics;NA;2;1;NA;59;3;7;39;59;NA;12;NA;120
+926;2;DQ-hypothetical;0;1;m;34;native;University;in employment;economics;NA;2;1;6;45;20;10;24;45;NA;33;7;139
+927;1;RRT;1;1;f;28;native;Realschule;in employment;NA;1;NA;0;NA;102;12;42;22;102;NA;8;NA;186
+928;1;RRT;1;1;m;26;native;Abitur;in employment;NA;1;NA;0;NA;25;3;5;33;25;NA;4;NA;70
+930;1;RRT;1;1;f;61;native;University;retired;Other;1;NA;0;NA;121;12;34;57;121;NA;14;NA;238
+931;2;DQ-hypothetical;0;1;m;40;native;University;in employment;NA;NA;2;1;6;57;63;20;22;57;NA;44;11;217
+932;3;DQ-incentivized;0;1;f;53;native;University;housewife/-man;NA;NA;2;1;NA;230;25;4;29;230;NA;20;NA;308
+934;1;RRT;1;1;m;39;native;University;in employment;NA;2;NA;1;NA;77;3;5;28;11;77;7;NA;131
+935;3;DQ-incentivized;0;1;m;45;native;Realschule;retired;NA;NA;2;1;NA;66;41;63;20;66;NA;19;NA;209
+936;1;RRT;1;1;m;30;native;Realschule;in employment;NA;1;NA;0;NA;57;180;9;31;20;57;13;NA;142
+937;3;DQ-incentivized;0;1;f;27;native;University;in employment;NA;NA;2;1;NA;65;36;22;35;65;NA;19;NA;177
+938;1;RRT;1;1;f;36;native;Abitur;in employment;NA;1;NA;0;NA;81;12;19;19;81;NA;4;NA;135
+939;1;RRT;1;1;f;37;native;University;Ph.D. student;economics;2;NA;1;NA;179;51;46;50;179;NA;45;NA;371
+940;2;DQ-hypothetical;0;1;f;23;native;Realschule;in employment;NA;NA;2;1;4.5;57;24;10;316;57;NA;73;9;204
+941;2;DQ-hypothetical;0;1;f;42;native;Realschule;in employment;Other;NA;2;1;6;58;15;46;50;58;NA;75;7;251
+944;3;DQ-incentivized;0;1;f;61;native;Hauptschule;in employment;NA;NA;1;0;NA;51;7;46;47;51;NA;5;NA;156
+945;2;DQ-hypothetical;0;1;m;49;native;Abitur;in employment;NA;NA;2;1;4.5;52;30;13;32;52;NA;62;13;202
+946;3;DQ-incentivized;0;1;m;58;native;Abitur;in employment;NA;NA;2;1;NA;69;3;53;55;69;NA;13;NA;193
+947;1;RRT;1;1;f;34;native;Abitur;university student;natural sciences;1;NA;0;NA;95;4;16;64;95;NA;22;NA;201
+948;1;RRT;1;1;f;57;native;University;other;NA;1;NA;0;NA;67;3;7;29;67;NA;6;NA;112
+950;1;RRT;1;1;m;62;native;University;in employment;NA;1;NA;0;NA;50;25;25;40;103;50;13;NA;256
+951;3;DQ-incentivized;0;1;m;37;native;Realschule;in employment;NA;NA;1;0;NA;51;16;3;19;51;NA;4;NA;93
+952;2;DQ-hypothetical;0;1;m;46;native;University;in employment;NA;NA;2;1;4.5;53;11;32;27;53;NA;46;12;181
+953;3;DQ-incentivized;0;1;f;31;native;Abitur;university student;psychology;NA;2;1;NA;73;27;20;18;73;NA;7;NA;145
+954;1;RRT;1;1;m;29;native;Abitur;apprentice;NA;2;NA;1;NA;138;26;63;32;138;NA;128;NA;270
+955;2;DQ-hypothetical;0;1;m;42;native;University;in employment;mathematics/computer sciences;NA;1;0;3;45;26;19;30;45;NA;20;11;151
+956;1;RRT;1;1;f;29;native;none;university student;NA;2;NA;1;NA;253;10;8;17;253;NA;3;NA;291
+957;1;RRT;1;1;f;63;native;Realschule;retired;NA;2;NA;1;NA;94;4;7;25;94;NA;4;NA;134
+958;2;DQ-hypothetical;0;1;m;29;native;Abitur;in employment;NA;NA;2;1;6;63;12;218;30;63;NA;87;9;142
+959;1;RRT;1;1;m;39;native;Realschule;in employment;NA;1;NA;0;NA;31;5;6;26;31;NA;10;NA;78
+960;3;DQ-incentivized;0;1;m;21;native;Realschule;unemployed;NA;NA;2;1;NA;55;9;5;14;55;NA;4;NA;87
+961;3;DQ-incentivized;0;1;m;40;native;Realschule;in employment;NA;NA;2;1;NA;24;140;8;29;24;NA;6;NA;79
+962;1;RRT;1;1;f;55;native;Realschule;retired;Other;1;NA;0;NA;122;4;15;37;122;NA;7;NA;185
+963;1;RRT;1;1;f;62;native;University;housewife/-man;NA;2;NA;1;NA;136;23;41;37;136;NA;8;NA;245
+964;2;DQ-hypothetical;0;1;f;43;native;Realschule;in employment;NA;NA;1;0;1;12;11;2;22;12;NA;11;5;63
+965;1;RRT;1;1;m;39;native;University;in employment;NA;2;NA;1;NA;20;9;9;23;18;20;8;NA;87
+966;2;DQ-hypothetical;0;1;f;65;native;University;retired;NA;NA;2;1;4.5;47;8;12;44;47;NA;28;14;153
+967;1;RRT;1;1;m;22;native;Abitur;university student;Other;1;NA;0;NA;192;15;11;38;192;NA;13;NA;269
+968;3;DQ-incentivized;0;1;f;49;native;Realschule;in employment;NA;NA;1;0;NA;36;9;12;25;36;NA;4;NA;86
+969;1;RRT;1;1;m;59;native;Abitur;in employment;NA;1;NA;0;NA;311;16;6;47;311;NA;23;NA;403
+970;2;DQ-hypothetical;0;1;m;54;native;Realschule;in employment;Other;NA;1;0;0;71;25;13;70;71;NA;15;11;205
+971;1;RRT;1;1;m;48;native;Realschule;retired;NA;1;NA;0;NA;176;2;2;26;176;NA;11;NA;217
+972;3;DQ-incentivized;0;1;m;46;native;University;in employment;NA;NA;2;1;NA;149;2;11;27;149;NA;11;NA;200
+973;3;DQ-incentivized;0;1;f;58;native;Abitur;unemployed;NA;NA;2;1;NA;70;24;61;42;70;NA;21;NA;218
+974;2;DQ-hypothetical;0;1;m;30;native;Realschule;in employment;Other;NA;2;1;5;82;4;6;24;82;NA;59;3;178
+975;1;RRT;1;1;f;49;native;Abitur;in employment;NA;1;NA;0;NA;62;8;10;33;62;NA;8;NA;121
+976;1;RRT;1;1;m;51;native;Realschule;in employment;NA;1;NA;0;NA;160;10;8;31;160;NA;15;NA;224
+977;1;RRT;1;1;m;40;native;Realschule;in employment;law;1;NA;0;NA;10;3;4;33;10;NA;11;NA;61
+978;3;DQ-incentivized;0;1;m;33;native;University;in employment;NA;NA;2;1;NA;65;4;3;20;65;NA;9;NA;101
+979;2;DQ-hypothetical;0;1;f;39;native;Abitur;in employment;NA;NA;1;0;4;17;23;7;19;17;NA;17;5;88
+980;1;RRT;1;1;m;59;native;Realschule;in employment;NA;1;NA;0;NA;119;26;9;33;119;NA;10;NA;197
+981;1;RRT;1;1;m;34;native;Abitur;in employment;NA;1;NA;0;NA;37;2;13;56;37;NA;3;NA;111
+982;2;DQ-hypothetical;0;1;f;49;native;Realschule;in employment;NA;NA;1;0;4.5;72;9;8;31;72;NA;85;19;150
+983;1;RRT;1;1;m;21;native;Abitur;apprentice;law;2;NA;1;NA;53;3;4;27;53;NA;10;NA;97
+984;3;DQ-incentivized;0;1;m;34;native;University;in employment;NA;NA;2;1;NA;90;10;21;35;90;NA;10;NA;166
+985;1;RRT;1;1;m;32;native;Realschule;in employment;NA;2;NA;1;NA;94;21;37;36;94;NA;19;NA;207
+986;2;DQ-hypothetical;0;1;m;57;native;Realschule;in employment;NA;NA;2;1;6;68;22;234;40;68;NA;103;16;174
+987;3;DQ-incentivized;0;1;m;33;native;Realschule;in employment;NA;NA;1;0;NA;60;18;7;36;60;NA;7;NA;128
+988;1;RRT;1;1;m;35;native;University;in employment;engineering;1;NA;0;NA;201;20;21;28;201;NA;6;NA;276
+989;1;RRT;1;1;m;48;native;Realschule;in employment;NA;1;NA;0;NA;70;25;18;43;70;NA;12;NA;168
+990;1;RRT;1;1;f;45;native;Realschule;housewife/-man;NA;1;NA;0;NA;98;2;6;23;98;NA;6;NA;135
+991;2;DQ-hypothetical;0;1;f;43;native;Realschule;in employment;NA;NA;2;1;4.5;88;33;6;22;88;NA;33;7;189
+992;3;DQ-incentivized;0;1;f;43;native;Abitur;in employment;NA;NA;1;0;NA;49;27;26;29;49;NA;5;NA;136
+993;3;DQ-incentivized;0;1;m;41;native;Realschule;in employment;Other;NA;2;1;NA;228;3;20;36;228;NA;13;NA;300
+994;1;RRT;1;1;m;23;native;University;in employment;economics;1;NA;0;NA;95;4;6;25;95;NA;4;NA;134
+995;2;DQ-hypothetical;0;1;m;45;native;Abitur;in employment;NA;NA;2;1;6;119;16;54;45;119;NA;31;19;284
+996;1;RRT;1;1;m;53;native;Realschule;in employment;NA;1;NA;0;NA;78;4;27;41;78;NA;7;NA;157
+998;1;RRT;1;1;f;36;native;University;in employment;economics;2;NA;1;NA;67;6;139;30;67;NA;6;NA;126
+999;1;RRT;1;1;f;51;native;Realschule;in employment;NA;2;NA;1;NA;195;10;10;39;195;NA;9;NA;263
+1000;2;DQ-hypothetical;0;1;m;44;native;University;in employment;law;NA;2;1;5;37;3;5;32;37;NA;62;5;144
+1001;1;RRT;1;1;f;21;native;Abitur;university student;economics;1;NA;0;NA;94;6;19;28;26;94;5;NA;178
+1002;2;DQ-hypothetical;0;1;m;38;native;Abitur;in employment;NA;NA;2;1;4;57;9;6;19;57;NA;67;9;167
+1003;1;RRT;1;1;m;42;native;University;in employment;NA;1;NA;0;NA;52;7;266;30;52;NA;6;NA;112
+1004;3;DQ-incentivized;0;1;m;38;native;Realschule;in employment;NA;NA;2;1;NA;49;47;52;23;49;NA;11;NA;182
+1005;1;RRT;1;1;m;54;native;University;in employment;NA;2;NA;1;NA;136;30;29;54;136;NA;10;NA;259
+1006;2;DQ-hypothetical;0;1;f;25;native;University;unemployed;economics;NA;2;1;4;30;2;6;17;30;NA;16;5;76
+1007;3;DQ-incentivized;0;1;f;36;native;Abitur;in employment;NA;NA;2;1;NA;42;11;31;30;42;NA;8;NA;122
+1008;1;RRT;1;1;f;63;native;University;retired;NA;1;NA;0;NA;92;6;9;33;92;NA;11;NA;151
+1009;1;RRT;1;1;m;28;native;University;university student;NA;2;NA;1;NA;108;3;35;21;108;NA;4;NA;171
+1010;2;DQ-hypothetical;0;1;m;46;native;University;in employment;engineering;NA;2;1;6;53;3;4;22;53;NA;8;4;94
+1011;1;RRT;1;1;f;49;native;Realschule;in employment;Other;1;NA;0;NA;80;11;7;30;80;NA;6;NA;134
+1012;3;DQ-incentivized;0;1;f;49;native;Hauptschule;housewife/-man;NA;NA;2;1;NA;90;19;11;48;90;NA;73;NA;241
+1013;1;RRT;1;1;f;46;native;University;in employment;NA;1;NA;0;NA;171;11;15;43;171;NA;5;NA;245
+1014;1;RRT;1;1;m;59;native;University;in employment;mathematics/computer sciences;1;NA;0;NA;69;13;16;52;69;NA;5;NA;155
+1015;3;DQ-incentivized;0;1;m;21;native;University;in employment;economics;NA;2;1;NA;116;83;61;32;116;NA;45;NA;266
+1016;2;DQ-hypothetical;0;1;f;43;native;Realschule;in employment;NA;NA;1;0;0;15;2;9;21;15;NA;13;4;64
+1017;1;RRT;1;1;f;31;native;Realschule;other;NA;2;NA;1;NA;332;51;97;85;332;NA;34;NA;599
+1018;2;DQ-hypothetical;0;1;f;28;native;Abitur;in employment;NA;NA;2;1;5;69;51;26;25;69;NA;96;7;189
+1019;1;RRT;1;1;m;41;native;University;in employment;NA;2;NA;1;NA;425;2;9;24;425;NA;7;NA;467
+1020;3;DQ-incentivized;0;1;m;52;native;Realschule;in employment;NA;NA;1;0;NA;1999;4;24;25;1999;NA;5;NA;131
+1021;2;DQ-hypothetical;0;1;m;29;native;University;in employment;social/political sciences;NA;1;0;0;8;4;3;30;8;NA;17;8;70
+1022;3;DQ-incentivized;0;1;f;41;native;Realschule;in employment;NA;NA;1;0;NA;57;11;5;20;57;NA;3;NA;96
+1023;1;RRT;1;1;m;46;native;Abitur;in employment;NA;2;NA;1;NA;90;3;28;24;90;NA;12;NA;157
+1024;1;RRT;1;1;m;38;native;Realschule;in employment;NA;2;NA;1;NA;27;4;5;25;27;NA;3;NA;64
+1025;1;RRT;1;1;f;32;native;Realschule;housewife/-man;Other;1;NA;0;NA;67;17;20;30;67;NA;4;NA;138
+1026;3;DQ-incentivized;0;1;m;30;native;University;in employment;engineering;NA;1;0;NA;107;2;5;24;107;NA;7;NA;145
+1027;2;DQ-hypothetical;0;1;m;39;native;Realschule;in employment;Other;NA;1;0;4;54;11;7;26;54;NA;14;5;117
+1028;1;RRT;1;1;m;21;native;Hauptschule;in employment;NA;1;NA;0;NA;58;3;3;41;58;NA;4;NA;109
+1029;1;RRT;1;1;f;35;native;University;in employment;NA;1;NA;0;NA;81;7;7;27;81;NA;4;NA;126
+1030;1;RRT;1;1;f;41;native;Abitur;in employment;Other;2;NA;1;NA;12;12;4;32;85;12;9;NA;154
+1031;2;DQ-hypothetical;0;1;m;53;native;Abitur;in employment;NA;NA;2;1;0;60;25;28;27;60;NA;76;16;232
+1032;3;DQ-incentivized;0;1;f;25;native;University;in employment;NA;NA;2;1;NA;70;5;3;24;70;NA;12;NA;114
+1033;1;RRT;1;1;m;33;native;University;in employment;engineering;2;NA;1;NA;72;3;11;31;72;NA;6;NA;123
+1034;3;DQ-incentivized;0;1;m;19;native;Realschule;apprentice;NA;NA;1;0;NA;63;5;11;27;63;NA;7;NA;113
+1035;2;DQ-hypothetical;0;1;m;41;native;Realschule;in employment;NA;NA;2;1;3;36;3;6;22;36;NA;28;4;99
+1036;1;RRT;1;1;m;27;native;Abitur;in employment;NA;2;NA;1;NA;149;60;12;59;149;NA;15;NA;295
+1037;1;RRT;1;1;m;26;native;Abitur;in employment;NA;2;NA;1;NA;52;4;3;26;52;NA;3;NA;88
+1039;1;RRT;1;1;f;34;native;University;in employment;NA;2;NA;1;NA;261;4;7;32;261;NA;7;NA;311
+1040;2;DQ-hypothetical;0;1;m;65;native;University;retired;NA;NA;2;1;6;69;24;19;85;69;NA;104;19;227
+1041;1;RRT;1;1;f;40;native;Realschule;in employment;NA;2;NA;1;NA;108;11;16;29;108;NA;10;NA;174
+1042;1;RRT;1;1;f;51;native;Realschule;housewife/-man;NA;2;NA;1;NA;87;12;17;36;87;NA;5;NA;157
+1043;3;DQ-incentivized;0;1;m;49;native;University;in employment;Other;NA;2;1;NA;26;3;8;23;26;NA;4;NA;64
+1044;2;DQ-hypothetical;0;1;f;39;native;Abitur;in employment;NA;NA;2;1;3;59;6;21;35;59;NA;52;6;179
+1045;3;DQ-incentivized;0;1;m;27;native;Abitur;in employment;NA;NA;1;0;NA;53;31;42;21;53;NA;7;NA;154
+1046;2;DQ-hypothetical;0;1;m;42;native;Abitur;in employment;NA;NA;2;1;6;77;7;13;41;77;NA;136;14;163
+1047;1;RRT;1;1;f;46;native;Realschule;retired;NA;2;NA;1;NA;112;12;9;25;112;NA;9;NA;167
+1048;1;RRT;1;1;m;37;native;University;in employment;NA;2;NA;1;NA;40;2;24;16;40;NA;3;NA;85
+1049;2;DQ-hypothetical;0;1;f;27;native;University;in employment;law;NA;1;0;0;78;36;29;36;78;NA;77;9;265
+1050;1;RRT;1;1;f;23;native;University;university student;natural sciences;1;NA;0;NA;79;15;38;22;79;NA;6;NA;160
+1052;3;DQ-incentivized;0;1;f;44;native;Abitur;in employment;NA;NA;2;1;NA;57;6;30;28;57;NA;11;NA;132
+1053;3;DQ-incentivized;0;1;m;56;native;Realschule;in employment;NA;NA;1;0;NA;53;27;54;34;53;NA;11;NA;179
+1054;1;RRT;1;1;m;27;native;University;in employment;NA;1;NA;0;NA;259;71;48;38;259;NA;13;NA;429
+1055;2;DQ-hypothetical;0;1;f;32;very good;Abitur;in employment;NA;NA;1;0;6;1699;2;26;20;1699;NA;180;4;136
+1056;1;RRT;1;1;f;58;native;Realschule;in employment;NA;2;NA;1;NA;32;29;4;23;32;NA;11;NA;99
+1057;1;RRT;1;1;f;65;native;University;retired;natural sciences;1;NA;0;NA;79;7;11;37;79;NA;10;NA;144
+1058;3;DQ-incentivized;0;1;f;35;native;Abitur;in employment;NA;NA;2;1;NA;61;16;25;24;61;NA;14;NA;140
+1059;2;DQ-hypothetical;0;1;f;52;native;Realschule;housewife/-man;NA;NA;1;0;6;23;6;4;23;23;NA;21;6;83
+1060;1;RRT;1;1;m;36;native;Realschule;in employment;NA;2;NA;1;NA;161;34;43;34;161;NA;114;NA;283
+1061;2;DQ-hypothetical;0;1;m;53;native;Realschule;in employment;NA;NA;2;1;4;66;49;33;86;66;NA;21;3;258
+1062;1;RRT;1;1;m;62;native;Realschule;retired;NA;1;NA;0;NA;137;14;15;29;137;NA;8;NA;203
+1063;1;RRT;1;1;f;43;native;University;housewife/-man;NA;1;NA;0;NA;128;11;64;29;128;NA;8;NA;240
+1064;3;DQ-incentivized;0;1;m;47;native;Abitur;in employment;NA;NA;2;1;NA;49;19;6;22;49;NA;6;NA;102
+1065;1;RRT;1;1;f;56;native;University;in employment;NA;1;NA;0;NA;70;17;25;22;70;NA;8;NA;142
+1066;1;RRT;1;1;m;46;very good;Abitur;in employment;Other;1;NA;0;NA;11305;680;7;47;11305;NA;2;NA;141
+1067;3;DQ-incentivized;0;1;m;45;native;Realschule;in employment;NA;NA;1;0;NA;52;7;23;20;52;NA;7;NA;109
+1068;2;DQ-hypothetical;0;1;m;48;native;University;in employment;Other;NA;1;0;4.5;46;7;25;28;46;NA;88;5;122
+1069;3;DQ-incentivized;0;1;f;29;native;University;in employment;NA;NA;2;1;NA;26;2;7;21;26;NA;2;NA;58
+1070;2;DQ-hypothetical;0;1;f;54;native;Abitur;in employment;NA;NA;2;1;3;39;6;5;27;39;NA;13;4;94
+1071;1;RRT;1;1;m;44;native;Realschule;unemployed;NA;1;NA;0;NA;98;3;8;29;98;NA;4;NA;142
+1072;1;RRT;1;1;m;30;native;University;in employment;mathematics/computer sciences;1;NA;0;NA;165;5;38;29;165;NA;5;NA;242
+1073;1;RRT;1;1;m;47;native;Realschule;in employment;NA;1;NA;0;NA;77;6;13;28;77;NA;9;NA;133
+1074;2;DQ-hypothetical;0;1;m;36;native;Realschule;in employment;NA;NA;2;1;6;67;79;32;26;67;NA;48;11;263
+1075;3;DQ-incentivized;0;1;m;23;native;Abitur;university student;engineering;NA;1;0;NA;163;50;59;34;163;NA;18;NA;324
+1076;1;RRT;1;1;m;52;native;Realschule;unemployed;NA;1;NA;0;NA;14;2;62;31;192;14;13;NA;314
+1077;3;DQ-incentivized;0;1;m;64;native;Abitur;retired;NA;NA;2;1;NA;54;26;28;36;54;NA;11;NA;155
+1078;2;DQ-hypothetical;0;1;f;47;native;University;in employment;NA;NA;1;0;6;88;137;11;28;88;NA;98;13;163
+1079;1;RRT;1;1;m;58;native;Abitur;in employment;NA;1;NA;0;NA;101;23;29;34;101;NA;13;NA;200
+1080;1;RRT;1;1;f;61;native;Realschule;housewife/-man;NA;1;NA;0;NA;81;34;41;27;81;NA;9;NA;192
+1081;1;RRT;1;1;f;38;native;Realschule;housewife/-man;NA;1;NA;0;NA;124;25;12;34;124;NA;10;NA;205
+1082;1;RRT;1;1;m;29;very good;Realschule;in employment;NA;2;NA;1;NA;142;2;3;23;142;NA;13;NA;183
+1083;2;DQ-hypothetical;0;1;m;63;native;University;retired;NA;NA;1;0;4;55;15;14;30;55;NA;59;5;178
+1084;3;DQ-incentivized;0;1;m;36;native;Abitur;in employment;NA;NA;2;1;NA;64;3;3;21;64;NA;10;NA;101
+1085;1;RRT;1;1;m;44;native;Realschule;in employment;Other;2;NA;1;NA;162;8;5;28;162;NA;9;NA;212
+1086;2;DQ-hypothetical;0;1;m;48;native;University;in employment;engineering;NA;2;1;6;166;74;321;48;166;NA;108;18;334
+1087;1;RRT;1;1;m;33;native;Realschule;in employment;Other;1;NA;0;NA;248;9;5;25;248;NA;3;NA;290
+1088;3;DQ-incentivized;0;1;m;60;native;Realschule;in employment;NA;NA;2;1;NA;137;81;145;82;137;NA;28;NA;345
+1089;1;RRT;1;1;m;47;native;University;unemployed;NA;1;NA;0;NA;401;8;6;38;401;NA;9;NA;462
+1090;1;RRT;1;1;m;32;native;Realschule;in employment;NA;1;NA;0;NA;44;4;10;21;44;NA;5;NA;84
+1091;3;DQ-incentivized;0;1;f;62;native;Realschule;other;NA;NA;1;0;NA;34;30;36;50;34;NA;7;NA;157
+1092;2;DQ-hypothetical;0;1;f;21;native;Abitur;in employment;NA;NA;2;1;4;95;18;53;30;95;NA;70;9;275
+1093;2;DQ-hypothetical;0;1;m;26;native;University;university student;NA;NA;2;1;4;31;3;10;23;31;NA;40;9;116
+1094;3;DQ-incentivized;0;1;f;26;native;University;apprentice;NA;NA;2;1;NA;33;2;4;26;33;NA;5;NA;70
+1095;1;RRT;1;1;m;44;native;University;Ph.D. student;economics;2;NA;1;NA;97;8;20;27;97;NA;11;NA;163
+1096;1;RRT;1;1;m;22;native;Abitur;university student;Other;2;NA;1;NA;131;2;26;35;131;NA;12;NA;206
+1098;1;RRT;1;1;m;49;native;Realschule;in employment;NA;2;NA;1;NA;107;9;9;34;107;NA;7;NA;166
+1099;3;DQ-incentivized;0;1;f;55;very good;University;retired;NA;NA;2;1;NA;140;12;20;40;140;NA;12;NA;224
+1100;2;DQ-hypothetical;0;1;m;29;very good;Realschule;in employment;NA;NA;2;1;6;55;25;8;22;55;NA;11;5;126
+1101;1;RRT;1;1;m;59;native;Realschule;unemployed;Other;2;NA;1;NA;61;24;15;28;61;NA;11;NA;139
+1103;3;DQ-incentivized;0;1;m;43;native;Realschule;in employment;NA;NA;1;0;NA;51;15;49;25;51;NA;8;NA;148
+1105;3;DQ-incentivized;0;1;m;21;native;Abitur;university student;NA;NA;2;1;NA;81;7;15;16;81;NA;13;NA;132
+1106;1;RRT;1;1;f;51;very good;University;unemployed;NA;2;NA;1;NA;219;5;9;109;219;NA;55;NA;397
+1107;1;RRT;1;1;m;23;native;University;in employment;NA;1;NA;0;NA;164;17;22;26;164;NA;10;NA;239
+1108;2;DQ-hypothetical;0;1;m;40;native;Realschule;in employment;NA;NA;1;0;4.5;107;8;29;33;107;NA;111;11;199
+1109;1;RRT;1;1;f;58;very good;Abitur;in employment;economics;2;NA;1;NA;41;11;19;35;41;NA;9;NA;115
+1110;2;DQ-hypothetical;0;1;f;55;native;Realschule;in employment;NA;NA;2;1;4.5;52;31;55;28;52;NA;64;12;242
+1111;3;DQ-incentivized;0;1;m;53;native;Realschule;in employment;NA;NA;1;0;NA;26;4;5;31;26;NA;5;NA;71
+1118;3;DQ-incentivized;0;1;m;25;native;Abitur;university student;Other;NA;1;0;NA;75;11;160;28;75;NA;4;NA;135
+1119;1;RRT;1;1;f;40;native;University;in employment;NA;2;NA;1;NA;41;4;19;28;41;NA;12;NA;104
+1120;1;RRT;1;1;f;34;very good;Abitur;other;Other;2;NA;1;NA;102;12;11;30;102;NA;6;NA;161
+1121;3;DQ-incentivized;0;1;f;40;native;University;in employment;NA;NA;2;1;NA;55;30;31;24;55;NA;13;NA;153
+1122;2;DQ-hypothetical;0;1;m;37;native;University;in employment;Other;NA;2;1;4.5;48;2;7;61;48;NA;23;5;146
+1123;1;RRT;1;1;f;22;native;Abitur;university student;Other;1;NA;0;NA;209;33;62;63;209;NA;7;NA;374
+1124;1;RRT;1;1;f;29;native;Abitur;in employment;NA;2;NA;1;NA;69;7;15;31;69;NA;7;NA;129
+1125;1;RRT;1;1;f;28;native;University;in employment;NA;1;NA;0;NA;95;25;39;27;95;NA;5;NA;191
+1126;3;DQ-incentivized;0;1;f;65;native;Realschule;retired;NA;NA;1;0;NA;23;2;43;35;23;NA;3;NA;106
+1127;2;DQ-hypothetical;0;1;f;59;native;Realschule;in employment;NA;NA;2;1;NA;46;38;46;32;46;NA;NA;NA;162
+1128;1;RRT;1;1;f;57;native;Realschule;in employment;NA;1;NA;0;NA;133;27;25;35;133;NA;20;NA;240
+1129;1;RRT;1;1;f;56;native;Realschule;in employment;NA;2;NA;1;NA;107;30;39;33;107;NA;16;NA;225
+1130;1;RRT;1;1;m;59;native;Realschule;unemployed;NA;1;NA;0;NA;219;44;25;42;219;NA;18;NA;348
+1131;3;DQ-incentivized;0;1;f;65;native;University;retired;NA;NA;2;1;NA;87;81;57;28;87;NA;15;NA;268
+1132;2;DQ-hypothetical;0;1;f;52;native;Realschule;in employment;NA;NA;1;0;NA;10;4;43;35;10;NA;8;NA;100
+1134;1;RRT;1;1;m;45;native;University;in employment;NA;1;NA;0;NA;73;5;13;49;73;NA;10;NA;150
+1135;1;RRT;1;1;f;37;native;University;university student;Other;1;NA;0;NA;116;48;50;40;116;NA;10;NA;264
+1136;2;DQ-hypothetical;0;1;m;49;native;Abitur;in employment;NA;NA;2;1;4;34;3;10;32;34;NA;48;3;130
+1137;1;RRT;1;1;f;36;native;Realschule;in employment;NA;1;NA;0;NA;86;11;8;29;86;NA;11;NA;145
+1139;2;DQ-hypothetical;0;1;m;23;native;Abitur;university student;mathematics/computer sciences;NA;2;1;4.5;38;6;9;25;38;NA;23;3;104
+1140;1;RRT;1;1;m;60;native;University;housewife/-man;NA;1;NA;0;NA;112;18;30;32;112;NA;8;NA;200
+1141;1;RRT;1;1;f;44;native;University;in employment;Other;1;NA;0;NA;103;24;41;36;103;NA;9;NA;213
+1143;2;DQ-hypothetical;0;1;m;53;native;University;in employment;NA;NA;1;0;6;103;23;39;35;103;NA;100;14;225
+1144;1;RRT;1;1;f;62;native;Realschule;retired;NA;2;NA;1;NA;42;3;17;40;38;42;7;NA;147
+1146;2;DQ-hypothetical;0;1;m;53;native;Abitur;in employment;NA;NA;2;1;4.5;40;12;18;37;40;NA;38;11;156
+1147;1;RRT;1;1;m;32;native;Abitur;university student;Other;1;NA;0;NA;44;4;16;32;23;44;7;NA;126
+1148;3;DQ-incentivized;0;1;f;21;native;Abitur;university student;economics;NA;2;1;NA;88;46;28;31;88;NA;15;NA;208
+1149;3;DQ-incentivized;0;1;m;20;very good;Abitur;university student;economics;NA;1;0;NA;77;126;70;49;77;NA;13;NA;221
+1150;2;DQ-hypothetical;0;1;f;59;native;Abitur;other;NA;NA;2;1;3;23;5;25;32;23;NA;39;8;132
+1151;1;RRT;1;1;f;19;native;Realschule;apprentice;NA;2;NA;1;NA;81;9;14;24;81;NA;9;NA;137
+1152;1;RRT;1;1;m;58;native;Realschule;retired;NA;1;NA;0;NA;105;19;20;23;105;NA;13;NA;180
+1153;3;DQ-incentivized;0;1;f;51;native;Realschule;unemployed;NA;NA;2;1;NA;86;21;85;42;86;NA;31;NA;265
+1154;2;DQ-hypothetical;0;1;m;51;native;Realschule;in employment;NA;NA;2;1;3;102;18;51;61;102;NA;122;32;252
+1156;1;RRT;1;1;f;56;native;Realschule;other;NA;1;NA;0;NA;177;7;52;45;177;NA;16;NA;297
+1157;1;RRT;1;1;f;43;native;University;in employment;engineering;2;NA;1;NA;95;3;5;23;95;NA;4;NA;130
+1158;1;RRT;1;1;m;40;native;Realschule;in employment;NA;1;NA;0;NA;85;13;9;16;85;NA;5;NA;128
+1159;2;DQ-hypothetical;0;1;f;28;native;Abitur;housewife/-man;NA;NA;2;1;6;87;28;69;30;87;NA;84;12;237
+1160;3;DQ-incentivized;0;1;f;62;native;Other;other;Other;NA;2;1;NA;70;11;23;59;70;NA;15;NA;178
+1161;2;DQ-hypothetical;0;1;m;45;native;Realschule;in employment;NA;NA;1;0;4.5;59;5;11;22;59;NA;24;11;132
+1162;3;DQ-incentivized;0;1;m;29;native;University;in employment;social/political sciences;NA;1;0;NA;7;1;3;20;7;NA;9;NA;40
+1163;1;RRT;1;1;f;50;native;Hauptschule;NA;NA;1;NA;0;NA;219;12;24;53;219;NA;6;NA;314
+1164;1;RRT;1;1;m;19;native;University;university student;economics;1;NA;0;NA;117;9;12;23;117;NA;3;NA;164
+1165;1;RRT;1;1;f;22;native;Realschule;in employment;NA;2;NA;1;NA;27;64;4;21;27;NA;11;NA;127
+1166;2;DQ-hypothetical;0;1;f;63;native;University;retired;NA;NA;2;1;6;44;13;23;50;44;NA;98;15;156
+1167;1;RRT;1;1;f;24;native;Realschule;in employment;NA;2;NA;1;NA;132;17;10;27;132;NA;8;NA;194
+1168;3;DQ-incentivized;0;1;f;54;native;Abitur;in employment;NA;NA;2;1;NA;12;4;4;23;12;NA;14;NA;57
+1169;1;RRT;1;1;f;21;native;Abitur;school student;NA;1;NA;0;NA;83;13;41;25;83;NA;7;NA;169
+1170;2;DQ-hypothetical;0;1;f;21;native;Abitur;apprentice;NA;NA;1;0;4.5;100;3;18;26;100;NA;82;12;170
+1171;1;RRT;1;1;m;39;native;Realschule;in employment;NA;1;NA;0;NA;179;99;33;22;179;NA;8;NA;254
+1172;3;DQ-incentivized;0;1;f;26;native;University;university student;economics;NA;1;0;NA;73;12;31;31;73;NA;7;NA;154
+1174;1;RRT;1;1;m;58;very good;Abitur;unemployed;NA;2;NA;1;NA;78;4;14;63;750;78;13;NA;245
+1175;1;RRT;1;1;m;36;native;Realschule;in employment;NA;1;NA;0;NA;57;5;5;45;57;NA;3;NA;115
+1176;3;DQ-incentivized;0;1;m;62;native;Realschule;retired;NA;NA;2;1;NA;36;4;47;33;36;NA;9;NA;129
+1177;1;RRT;1;1;f;44;native;Realschule;in employment;Other;2;NA;1;NA;117;3;6;31;117;NA;3;NA;160
+1178;1;RRT;1;1;f;41;native;University;in employment;NA;2;NA;1;NA;74;18;19;42;74;NA;3;NA;156
+1179;3;DQ-incentivized;0;1;f;52;native;University;in employment;NA;NA;2;1;NA;279;34;32;39;279;NA;16;NA;400
+1180;2;DQ-hypothetical;0;1;m;64;native;University;retired;NA;NA;2;1;0;69;38;68;47;69;NA;68;13;303
+1181;1;RRT;1;1;f;58;native;Realschule;in employment;NA;2;NA;1;NA;68;11;12;35;68;NA;9;NA;135
+1182;1;RRT;1;1;m;52;native;University;in employment;NA;2;NA;1;NA;116;8;15;23;116;NA;10;NA;172
+1184;2;DQ-hypothetical;0;1;f;51;native;University;in employment;NA;NA;1;0;3;39;24;17;36;39;NA;19;6;141
+1185;1;RRT;1;1;m;49;native;Abitur;in employment;NA;2;NA;1;NA;62;7;10;28;62;NA;3;NA;110
+1186;1;RRT;1;1;m;22;native;Abitur;university student;psychology;1;NA;0;NA;1902;14;6;23;1902;NA;12;NA;128
+1187;2;DQ-hypothetical;0;1;m;50;native;Realschule;in employment;NA;NA;2;1;4;58;33;6;35;58;NA;87;18;161
+1188;3;DQ-incentivized;0;1;f;46;native;Abitur;in employment;NA;NA;2;1;NA;89;17;22;63;89;NA;9;NA;200
+1189;1;RRT;1;1;f;57;native;Realschule;housewife/-man;Other;2;NA;1;NA;199;9;52;32;199;NA;12;NA;304
+1190;3;DQ-incentivized;0;1;f;64;native;Realschule;retired;Other;NA;1;0;NA;30;25;35;115;30;NA;22;NA;227
+1191;2;DQ-hypothetical;0;1;f;45;native;Realschule;in employment;NA;NA;1;0;0;44;22;15;27;44;NA;50;134;167
+1192;1;RRT;1;1;f;55;native;Realschule;retired;NA;1;NA;0;NA;63;3;7;43;63;NA;2;NA;118
+1193;3;DQ-incentivized;0;1;m;39;native;University;in employment;NA;NA;2;1;NA;47;17;8;23;47;NA;13;NA;108
+1194;1;RRT;1;1;f;48;native;Realschule;in employment;NA;2;NA;1;NA;55;6;4;22;55;NA;4;NA;91
+1195;1;RRT;1;1;f;22;native;Abitur;university student;economics;2;NA;1;NA;142;40;13;39;142;NA;12;NA;246
+1196;2;DQ-hypothetical;0;1;m;27;native;Abitur;apprentice;NA;NA;2;1;6;56;10;16;39;56;NA;61;4;186
+1197;3;DQ-incentivized;0;1;m;56;native;University;in employment;NA;NA;2;1;NA;52;38;52;40;52;NA;13;NA;195
+1198;1;RRT;1;1;f;62;native;Realschule;retired;NA;2;NA;1;NA;167;34;57;36;167;NA;21;NA;315
+1199;1;RRT;1;1;m;20;native;Abitur;apprentice;NA;1;NA;0;NA;153;29;25;41;153;NA;6;NA;254
+1200;2;DQ-hypothetical;0;1;m;54;native;Realschule;in employment;NA;NA;2;1;6;52;17;38;23;52;NA;57;10;197
+1201;2;DQ-hypothetical;0;1;m;27;native;University;in employment;NA;NA;1;0;6;93;105;60;29;93;NA;107;20;225
+1202;1;RRT;1;1;m;37;native;Abitur;in employment;Other;1;NA;0;NA;3129;38;60;40;3129;NA;2;NA;213
+1203;1;RRT;1;1;m;30;native;Realschule;in employment;NA;2;NA;1;NA;33;5;3;24;33;NA;8;NA;73
+1204;3;DQ-incentivized;0;1;m;36;native;Realschule;in employment;social/political sciences;NA;2;1;NA;94;38;96;35;94;NA;5;NA;268
+1206;2;DQ-hypothetical;0;1;m;55;native;Realschule;in employment;engineering;NA;2;1;3;100;13;16;72;100;NA;118;34;221
+1207;1;RRT;1;1;f;41;native;Abitur;in employment;NA;2;NA;1;NA;15;3;5;17;15;NA;4;NA;44
+1208;1;RRT;1;1;f;51;native;Abitur;in employment;NA;2;NA;1;NA;514;58;113;70;514;NA;26;NA;340
+1209;1;RRT;1;1;m;45;native;Realschule;in employment;NA;2;NA;1;NA;46;15;11;42;46;NA;6;NA;120
+1210;2;DQ-hypothetical;0;1;m;48;native;Realschule;in employment;NA;NA;2;1;4.5;124;30;48;38;124;NA;111;16;267
+1211;1;RRT;1;1;m;33;native;Realschule;in employment;NA;2;NA;1;NA;69;4;19;29;69;NA;4;NA;125
+1212;3;DQ-incentivized;0;1;f;24;native;University;university student;NA;NA;1;0;NA;128;165;24;37;128;NA;13;NA;214
+1213;1;RRT;1;1;m;44;native;Abitur;in employment;NA;1;NA;0;NA;175;5;19;62;175;NA;14;NA;275
+1214;2;DQ-hypothetical;0;1;f;30;native;Abitur;in employment;NA;NA;1;0;4.5;82;43;19;36;82;NA;104;12;203
+1215;1;RRT;1;1;m;51;native;University;in employment;engineering;1;NA;0;NA;110;12;10;47;110;NA;18;NA;197
+1216;3;DQ-incentivized;0;1;f;60;native;Realschule;other;NA;NA;2;1;NA;402;32;52;37;402;NA;14;NA;537
+1217;1;RRT;1;1;m;42;native;University;in employment;NA;1;NA;0;NA;248;21;23;35;248;NA;4;NA;331
+1218;3;DQ-incentivized;0;1;f;33;native;Abitur;in employment;NA;NA;2;1;NA;53;11;38;25;53;NA;14;NA;141
+1219;1;RRT;1;1;m;30;native;Hauptschule;apprentice;NA;1;NA;0;NA;45;334;8;29;45;NA;35;NA;129
+1220;2;DQ-hypothetical;0;1;f;63;native;Realschule;in employment;NA;NA;2;1;4.5;43;26;19;34;43;NA;56;7;185
+1221;2;DQ-hypothetical;0;1;f;31;native;Abitur;in employment;NA;NA;2;1;6;60;8;46;35;60;NA;94;18;178
+1222;3;DQ-incentivized;0;1;m;31;native;University;Ph.D. student;natural sciences;NA;1;0;NA;52;249;19;18;52;NA;5;NA;106
+1223;1;RRT;1;1;m;46;native;Realschule;in employment;Other;2;NA;1;NA;32;3;10;39;32;NA;5;NA;89
+1224;1;RRT;1;1;m;54;native;Abitur;retired;Other;2;NA;1;NA;163;22;14;88;163;NA;23;NA;310
+1225;3;DQ-incentivized;0;1;m;27;very good;Abitur;university student;Other;NA;1;0;NA;160;30;39;35;160;NA;8;NA;272
+1226;2;DQ-hypothetical;0;1;f;26;native;Realschule;unemployed;Other;NA;1;0;1;7;3;3;17;7;NA;4;4;38
+1227;1;RRT;1;1;m;40;native;Realschule;other;NA;1;NA;0;NA;143;47;92;39;143;NA;14;NA;335
+1228;1;RRT;1;1;m;55;native;Abitur;in employment;NA;2;NA;1;NA;120;14;50;29;120;NA;14;NA;227
+1229;3;DQ-incentivized;0;1;m;48;native;Realschule;in employment;NA;NA;2;1;NA;93;92;96;35;93;NA;16;NA;252
+1230;1;RRT;1;1;m;38;native;University;in employment;NA;2;NA;1;NA;138;5;36;43;138;NA;13;NA;235
+1231;2;DQ-hypothetical;0;1;m;58;native;University;in employment;NA;NA;2;1;4.5;72;14;17;55;72;NA;100;19;188
+1232;1;RRT;1;1;f;40;native;Abitur;in employment;NA;1;NA;0;NA;123;25;55;39;123;NA;15;NA;257
+1233;2;DQ-hypothetical;0;1;f;21;native;Abitur;university student;engineering;NA;2;1;3;58;27;6;18;58;NA;84;6;126
+1235;3;DQ-incentivized;0;1;f;50;native;Abitur;retired;NA;NA;2;1;NA;69;17;34;40;69;NA;19;NA;179
+1236;1;RRT;1;1;f;45;native;Realschule;in employment;Other;2;NA;1;NA;9;2;13;25;13;9;6;NA;68
+1237;1;RRT;1;1;f;40;native;Abitur;housewife/-man;NA;1;NA;0;NA;82;18;31;23;82;NA;5;NA;159
+1238;3;DQ-incentivized;0;1;m;55;native;University;in employment;NA;NA;2;1;NA;54;17;8;35;54;NA;5;NA;119
+1239;2;DQ-hypothetical;0;1;m;37;very good;University;in employment;Other;NA;1;0;0;52;32;27;28;52;NA;59;6;204
+1240;1;RRT;1;1;m;27;native;Realschule;in employment;NA;2;NA;1;NA;18;3;10;30;73;18;5;NA;139
+1241;3;DQ-incentivized;0;1;m;48;native;Realschule;in employment;NA;NA;2;1;NA;47;14;14;33;47;NA;9;NA;117
+1242;1;RRT;1;1;m;34;native;Realschule;in employment;NA;2;NA;1;NA;23;9;6;24;23;NA;4;NA;66
+1243;1;RRT;1;1;f;61;native;Hauptschule;in employment;Other;1;NA;0;NA;38;7;6;36;38;NA;4;NA;91
+1244;2;DQ-hypothetical;0;1;f;35;native;Abitur;in employment;NA;NA;2;1;6;57;26;36;32;57;NA;91;9;171
+1245;1;RRT;1;1;f;43;native;Abitur;in employment;NA;2;NA;1;NA;136;12;37;32;136;NA;12;NA;229
+1246;2;DQ-hypothetical;0;1;f;35;native;University;Ph.D. student;mathematics/computer sciences;NA;2;1;4;65;12;8;37;65;NA;24;15;161
+1247;1;RRT;1;1;f;44;native;University;in employment;NA;2;NA;1;NA;118;20;72;43;118;NA;8;NA;261
+1249;2;DQ-hypothetical;0;1;m;33;native;University;in employment;NA;NA;1;0;3;2595;2;15;34;2595;NA;22;9;155
+1250;3;DQ-incentivized;0;1;f;35;native;Realschule;housewife/-man;NA;NA;2;1;NA;84;37;70;26;84;NA;25;NA;242
+1252;1;RRT;1;1;m;54;native;Realschule;in employment;NA;1;NA;0;NA;187;5;495;41;187;NA;21;NA;271
+1253;1;RRT;1;1;m;59;native;Abitur;in employment;NA;1;NA;0;NA;19;15;4;33;19;NA;4;NA;75
+1254;3;DQ-incentivized;0;1;f;64;native;Realschule;retired;NA;NA;2;1;NA;148;47;112;49;148;NA;65;NA;421
+1255;1;RRT;1;1;m;33;native;Abitur;in employment;law;1;NA;0;NA;6;1;6;24;6;NA;5;NA;42
+1256;2;DQ-hypothetical;0;1;m;46;native;Abitur;in employment;NA;NA;2;1;6;85;16;17;26;85;NA;90;9;164
+1257;1;RRT;1;1;f;35;native;Realschule;in employment;Other;2;NA;1;NA;78;9;12;29;78;NA;13;NA;141
+1258;3;DQ-incentivized;0;1;f;27;native;Realschule;in employment;NA;NA;1;0;NA;62;23;14;32;62;NA;7;NA;138
+1259;2;DQ-hypothetical;0;1;m;41;native;University;in employment;law;NA;2;1;4.5;1825;15;53;159;1825;NA;61;7;368
+1260;1;RRT;1;1;f;40;native;Realschule;in employment;NA;1;NA;0;NA;160;127;506;44;160;NA;39;NA;272
+1263;1;RRT;1;1;f;29;native;Abitur;in employment;Other;1;NA;0;NA;29;12;15;30;29;NA;3;NA;89
+1264;2;DQ-hypothetical;0;1;f;52;native;Realschule;in employment;NA;NA;1;0;5;52;4;7;24;52;NA;57;12;156
+1265;1;RRT;1;1;m;21;native;Realschule;in employment;NA;1;NA;0;NA;19;2;5;15;19;NA;3;NA;44
+1266;3;DQ-incentivized;0;1;m;28;native;University;in employment;NA;NA;2;1;NA;61;3;8;23;61;NA;9;NA;104
+1267;2;DQ-hypothetical;0;1;m;35;very good;Abitur;in employment;NA;NA;2;1;6;25;5;6;29;25;NA;24;6;95
+1269;1;RRT;1;1;f;44;native;Realschule;in employment;Other;2;NA;1;NA;36;2;4;26;46;36;8;NA;122
+1270;2;DQ-hypothetical;0;1;m;29;native;Realschule;unemployed;Other;NA;1;0;9;3;265;3;20;3;NA;6;1;45
+1271;1;RRT;1;1;f;51;native;Realschule;in employment;NA;2;NA;1;NA;138;8;20;40;138;NA;12;NA;218
+1272;3;DQ-incentivized;0;1;m;27;native;University;in employment;economics;NA;2;1;NA;102;44;17;28;102;NA;6;NA;197
+1273;1;RRT;1;1;f;50;native;Abitur;in employment;NA;1;NA;0;NA;108;8;30;48;108;NA;16;NA;210
+1274;1;RRT;1;1;f;19;native;Abitur;university student;law;1;NA;0;NA;314;4;5;24;314;NA;6;NA;353
+1275;2;DQ-hypothetical;0;1;f;42;native;Realschule;in employment;NA;NA;1;0;4.5;84;33;34;46;84;NA;79;17;225
+1276;3;DQ-incentivized;0;1;f;60;very good;Realschule;in employment;NA;NA;2;1;NA;44;8;22;34;44;NA;12;NA;120
+1277;1;RRT;1;1;m;30;native;Realschule;in employment;NA;2;NA;1;NA;146;2;6;32;146;NA;6;NA;192
+1278;3;DQ-incentivized;0;1;m;27;native;Realschule;in employment;NA;NA;1;0;NA;82;6;7;26;82;NA;6;NA;127
+1279;1;RRT;1;1;f;35;native;University;in employment;natural sciences;1;NA;0;NA;122;9;8;66;122;NA;7;NA;212
+1280;2;DQ-hypothetical;0;1;m;41;native;Abitur;in employment;NA;NA;2;1;4;53;17;4;21;53;NA;35;9;139
+1281;3;DQ-incentivized;0;1;m;39;native;Abitur;in employment;NA;NA;1;0;NA;79;27;9;24;79;NA;14;NA;153
+1282;2;DQ-hypothetical;0;1;f;35;good;Realschule;housewife/-man;NA;NA;2;1;4.5;76;58;93;42;76;NA;90;16;296
+1283;1;RRT;1;1;m;52;native;Realschule;in employment;NA;1;NA;0;NA;27;3;7;30;13;27;5;NA;85
+1284;1;RRT;1;1;m;37;native;University;in employment;economics;1;NA;0;NA;94;4;8;33;94;NA;6;NA;145
+1285;3;DQ-incentivized;0;1;m;43;native;Realschule;in employment;NA;NA;2;1;NA;65;7;16;32;65;NA;10;NA;130
+1286;2;DQ-hypothetical;0;1;m;30;native;Realschule;in employment;NA;NA;1;0;4;61;2;4;19;61;NA;13;2;101
+1287;1;RRT;1;1;f;34;native;Abitur;in employment;engineering;2;NA;1;NA;28;12;12;38;117;28;11;NA;218
+1288;1;RRT;1;1;m;51;native;Realschule;in employment;NA;2;NA;1;NA;122;42;79;30;122;NA;13;NA;286
+1289;2;DQ-hypothetical;0;1;m;27;native;University;Ph.D. student;Other;NA;1;0;4.5;38;1414;28;20;38;NA;43;11;152
+1290;3;DQ-incentivized;0;1;m;49;native;Realschule;in employment;NA;NA;2;1;NA;64;43;21;27;64;NA;13;NA;168
+1291;1;RRT;1;1;m;51;native;Realschule;unemployed;NA;2;NA;1;NA;110;8;16;25;110;NA;7;NA;166
+1292;1;RRT;1;1;f;26;native;Realschule;in employment;NA;2;NA;1;NA;119;15;14;25;119;NA;13;NA;186
+1293;1;RRT;1;1;f;22;native;Abitur;university student;Other;2;NA;1;NA;119;115;47;99;119;NA;31;NA;308
+1294;1;RRT;1;1;m;45;native;University;in employment;NA;1;NA;0;NA;95;4;12;63;95;NA;4;NA;178
+1295;2;DQ-hypothetical;0;1;f;20;native;Realschule;in employment;NA;NA;1;0;6;52;19;38;23;52;NA;75;17;224
+1296;3;DQ-incentivized;0;1;f;30;native;University;housewife/-man;NA;NA;2;1;NA;66;28;25;27;66;NA;12;NA;158
+1297;1;RRT;1;1;f;21;native;Hauptschule;apprentice;economics;1;NA;0;NA;28;2;4;21;28;NA;2;NA;57
+1298;3;DQ-incentivized;0;1;f;52;native;Abitur;in employment;law;NA;1;0;NA;10;2;4;24;10;NA;3;NA;43
+1299;2;DQ-hypothetical;0;1;f;38;native;University;in employment;Other;NA;2;1;3;22;3;14;28;22;NA;15;7;89
+1300;1;RRT;1;1;f;43;native;Abitur;in employment;NA;2;NA;1;NA;45;4;8;21;45;NA;3;NA;81
+1301;3;DQ-incentivized;0;1;f;47;native;Abitur;in employment;NA;NA;2;1;NA;53;72;33;37;53;NA;14;NA;209
+1302;1;RRT;1;1;m;19;native;Realschule;apprentice;NA;1;NA;0;NA;46;166;5;42;46;NA;16;NA;121
+1303;2;DQ-hypothetical;0;1;f;52;native;Abitur;in employment;NA;NA;2;1;4.5;53;8;8;34;53;NA;113;11;125
+1304;1;RRT;1;1;m;21;native;Realschule;in employment;Other;1;NA;0;NA;27;33;6;26;27;NA;2;NA;94
+1305;1;RRT;1;1;m;40;native;University;in employment;NA;2;NA;1;NA;139;21;39;32;139;NA;12;NA;243
+1306;3;DQ-incentivized;0;1;f;52;very good;University;in employment;Other;NA;2;1;NA;60;3;8;50;60;NA;8;NA;129
+1307;2;DQ-hypothetical;0;1;m;42;native;Realschule;in employment;NA;NA;1;0;0;68;21;10;40;68;NA;139;20;170
+1308;1;RRT;1;1;f;28;native;University;university student;natural sciences;1;NA;0;NA;194;201;57;132;194;NA;11;NA;406
+1309;3;DQ-incentivized;0;1;f;31;native;Realschule;in employment;NA;NA;1;0;NA;77;25;15;32;77;NA;17;NA;166
+1310;1;RRT;1;1;m;56;native;Realschule;retired;NA;2;NA;1;NA;193;30;56;38;193;NA;16;NA;333
+1311;1;RRT;1;1;f;27;native;Realschule;housewife/-man;NA;2;NA;1;NA;29;7;7;25;72;29;9;NA;149
+1312;2;DQ-hypothetical;0;1;m;40;native;Realschule;in employment;NA;NA;2;1;4;73;12;12;16;73;NA;45;5;163
+1313;1;RRT;1;1;f;36;native;Abitur;in employment;mathematics/computer sciences;2;NA;1;NA;172;19;41;27;172;NA;13;NA;272
+1314;1;RRT;1;1;f;24;native;University;in employment;law;2;NA;1;NA;87;159;318;334;87;NA;9;NA;156
+1315;2;DQ-hypothetical;0;1;f;29;native;Realschule;housewife/-man;NA;NA;2;1;6;54;39;46;25;54;NA;59;18;241
+1316;3;DQ-incentivized;0;1;m;39;native;University;in employment;Other;NA;1;0;NA;58;3;6;34;58;NA;6;NA;107
+1317;1;RRT;1;1;m;49;native;Abitur;in employment;NA;2;NA;1;NA;119;12;16;23;119;NA;8;NA;178
+1318;2;DQ-hypothetical;0;1;m;36;native;Realschule;in employment;NA;NA;1;0;4.5;108;9;13;27;108;NA;62;19;238
+1319;3;DQ-incentivized;0;1;m;49;native;Realschule;in employment;NA;NA;2;1;NA;54;20;18;40;54;NA;6;NA;138
+1323;1;RRT;1;1;m;41;native;Realschule;retired;NA;1;NA;0;NA;128;2;4;21;128;NA;19;NA;174
+1324;1;RRT;1;1;m;24;very good;Abitur;apprentice;NA;2;NA;1;NA;105;18;25;31;105;NA;8;NA;187
+1325;1;RRT;1;1;f;44;native;University;in employment;NA;2;NA;1;NA;31;10;5;68;46;31;12;NA;172
+1326;2;DQ-hypothetical;0;1;f;50;native;Realschule;housewife/-man;NA;NA;2;1;6;256;132;88;90;256;NA;362;36;466
+1327;3;DQ-incentivized;0;1;f;24;native;Realschule;in employment;NA;NA;2;1;NA;71;26;52;39;71;NA;11;NA;199
+1328;1;RRT;1;1;f;23;native;Realschule;in employment;NA;1;NA;0;NA;265;7;351;64;265;NA;25;NA;378
+1329;3;DQ-incentivized;0;1;f;36;native;Realschule;in employment;NA;NA;2;1;NA;125;20;51;34;125;NA;10;NA;240
+1330;1;RRT;1;1;m;32;native;Realschule;in employment;Other;1;NA;0;NA;26;2;4;35;26;NA;2;NA;69
+1331;2;DQ-hypothetical;0;1;m;47;native;Realschule;in employment;NA;NA;2;1;4.5;46;27;10;38;46;NA;58;11;190
+1332;1;RRT;1;1;f;43;native;Abitur;in employment;NA;2;NA;1;NA;110;5;8;37;110;NA;7;NA;167
+1334;2;DQ-hypothetical;0;1;m;41;native;University;in employment;economics;NA;1;0;4;12;41;4;18;12;NA;19;2;96
+1335;1;RRT;1;1;f;21;native;Abitur;university student;economics;2;NA;1;NA;92;5;4;34;92;NA;5;NA;140
+1336;3;DQ-incentivized;0;1;m;48;native;University;in employment;NA;NA;2;1;NA;63;23;4;27;63;NA;11;NA;128
+1338;2;DQ-hypothetical;0;1;m;27;native;University;in employment;Other;NA;2;1;5;51;88;41;38;51;NA;24;5;171
+1339;1;RRT;1;1;m;65;native;Realschule;retired;NA;2;NA;1;NA;399;174;209;89;399;NA;82;NA;528
+1342;1;RRT;1;1;m;49;native;Abitur;in employment;NA;1;NA;0;NA;143;28;888;40;143;NA;6;NA;234
+1343;1;RRT;1;1;f;49;native;Realschule;other;NA;2;NA;1;NA;147;14;52;59;147;NA;5;NA;277
+1344;2;DQ-hypothetical;0;1;m;47;native;Abitur;in employment;NA;NA;1;0;3;40;6;11;22;40;NA;31;3;113
+1345;1;RRT;1;1;f;27;native;University;school student;NA;2;NA;1;NA;40;3;5;27;40;NA;4;NA;79
+1346;2;DQ-hypothetical;0;1;f;53;native;University;in employment;NA;NA;2;1;6;49;2;8;28;49;NA;38;5;130
+1347;1;RRT;1;1;m;59;native;Abitur;retired;engineering;1;NA;0;NA;55;3;5;46;55;NA;6;NA;115
+1348;3;DQ-incentivized;0;1;f;27;native;Realschule;in employment;Other;NA;1;0;NA;5;4;6;36;5;NA;5;NA;56
+1350;1;RRT;1;1;m;59;native;Hauptschule;in employment;NA;1;NA;0;NA;220;35;58;39;220;NA;13;NA;365
+1355;1;RRT;1;1;m;34;native;Abitur;in employment;NA;2;NA;1;NA;82;3;13;23;82;NA;3;NA;124
+1359;3;DQ-incentivized;0;1;m;37;native;Abitur;in employment;NA;NA;2;1;NA;67;8;17;40;67;NA;12;NA;144
+1362;2;DQ-hypothetical;0;1;m;45;native;University;in employment;engineering;NA;1;0;6;72;9;30;37;72;NA;43;6;197
+1364;1;RRT;1;1;m;62;native;Abitur;unemployed;NA;2;NA;1;NA;122;8;25;29;122;NA;13;NA;197
+1365;2;DQ-hypothetical;0;1;m;41;native;Abitur;in employment;NA;NA;2;1;6;443;251;261;53;443;NA;123;19;555
+1366;1;RRT;1;1;m;53;native;Abitur;retired;Other;1;NA;0;NA;17;5;6;56;17;NA;6;NA;90
+1367;1;RRT;1;1;m;50;good;Hauptschule;unemployed;NA;2;NA;1;NA;31;4;5;32;14;31;4;NA;90
+1368;3;DQ-incentivized;0;1;m;28;native;Abitur;in employment;NA;NA;2;1;NA;92;242;3;24;92;NA;8;NA;139
+1369;1;RRT;1;1;m;59;native;University;in employment;NA;1;NA;0;NA;19;4;10;46;97;19;6;NA;182
+1370;2;DQ-hypothetical;0;1;m;46;very good;University;in employment;psychology;NA;1;0;1;17;2;5;42;17;NA;24;3;93
+1371;3;DQ-incentivized;0;1;m;38;native;University;Ph.D. student;natural sciences;NA;1;0;NA;60;4;4;49;60;NA;5;NA;122
+1372;1;RRT;1;1;f;36;native;Abitur;in employment;NA;1;NA;0;NA;305;44;1710;32;305;NA;20;NA;418
+1374;3;DQ-incentivized;0;1;m;25;native;Abitur;in employment;economics;NA;2;1;NA;134;24;32;37;134;NA;22;NA;249
+1376;1;RRT;1;1;m;45;native;Abitur;in employment;NA;1;NA;0;NA;72;10;23;20;72;NA;6;NA;131
+1378;1;RRT;1;1;f;38;native;Abitur;in employment;NA;2;NA;1;NA;58;10;4;61;58;NA;3;NA;136
+1381;2;DQ-hypothetical;0;1;m;23;native;Abitur;apprentice;NA;NA;2;1;4;61;3;12;29;61;NA;87;8;124
+1384;3;DQ-incentivized;0;1;f;54;native;Abitur;housewife/-man;NA;NA;2;1;NA;89;26;40;27;89;NA;18;NA;200
+1385;1;RRT;1;1;m;48;native;Abitur;in employment;NA;1;NA;0;NA;106;180;21;27;106;NA;12;NA;178
+1387;2;DQ-hypothetical;0;1;f;23;native;Abitur;university student;social/political sciences;NA;2;1;6;71;28;15;62;71;NA;156;15;202
+1388;1;RRT;1;1;m;32;native;University;apprentice;NA;1;NA;0;NA;42;9;15;17;42;NA;8;NA;91
+1389;1;RRT;1;1;m;39;very good;University;in employment;engineering;1;NA;0;NA;67;4;4;27;67;NA;2;NA;104
+1390;1;RRT;1;1;m;33;native;Abitur;in employment;NA;2;NA;1;NA;46;12;3;20;46;NA;19;NA;100
+1391;2;DQ-hypothetical;0;1;m;25;native;Abitur;university student;economics;NA;2;1;6;77;36;8;40;77;NA;110;16;188
+1393;1;RRT;1;1;f;27;native;University;university student;law;1;NA;0;NA;275;3;72;18;275;NA;2;NA;370
+1396;1;RRT;1;1;f;58;very good;Abitur;in employment;NA;2;NA;1;NA;312;14;127;57;312;NA;18;NA;418
+1400;1;RRT;1;1;m;19;native;Abitur;university student;engineering;1;NA;0;NA;111;2;7;26;111;NA;3;NA;149
+1401;3;DQ-incentivized;0;1;m;32;native;Hauptschule;in employment;NA;NA;1;0;NA;23;2;6;20;23;NA;4;NA;55
+1402;1;RRT;1;1;f;38;native;University;in employment;NA;1;NA;0;NA;80;7;13;24;80;NA;4;NA;128
+1406;3;DQ-incentivized;0;1;f;19;native;Abitur;apprentice;NA;NA;1;0;NA;43;5;20;20;43;NA;5;NA;93
+1410;1;RRT;1;1;m;43;native;Abitur;in employment;NA;1;NA;0;NA;30;8;8;30;30;NA;4;NA;80
+1411;3;DQ-incentivized;0;1;f;44;native;University;in employment;natural sciences;NA;2;1;NA;7;12;6;60;7;NA;4;NA;89
+1412;2;DQ-hypothetical;0;1;m;19;native;Abitur;university student;mathematics/computer sciences;NA;2;1;6;67;31;38;35;67;NA;66;9;246
+1413;1;RRT;1;1;m;47;native;University;in employment;NA;1;NA;0;NA;203;26;22;56;203;NA;6;NA;313
+1419;2;DQ-hypothetical;0;1;m;20;native;Abitur;university student;law;NA;1;0;6;66;117;38;36;66;NA;65;12;229
+1420;1;RRT;1;1;m;34;native;University;in employment;NA;2;NA;1;NA;33;3;5;27;33;NA;4;NA;72
+1421;2;DQ-hypothetical;0;1;m;39;native;Abitur;in employment;NA;NA;1;0;1;5;2;2;20;5;NA;19;6;54
+1422;1;RRT;1;1;m;98;native;Other;retired;Other;2;NA;1;NA;30;39;4;29;30;NA;4;NA;106
+1424;3;DQ-incentivized;0;1;f;40;native;University;in employment;NA;NA;2;1;NA;65;2;251;35;65;NA;5;NA;124
+1427;1;RRT;1;1;m;37;native;Abitur;in employment;NA;1;NA;0;NA;66;3;20;18;66;NA;3;NA;110
+1428;3;DQ-incentivized;0;1;f;25;native;University;unemployed;NA;NA;2;1;NA;12;38;25;35;12;NA;13;NA;123
+1433;1;RRT;1;1;f;46;native;University;in employment;NA;1;NA;0;NA;67;5;16;48;67;NA;6;NA;142
+1436;1;RRT;1;1;m;21;native;Abitur;university student;engineering;2;NA;1;NA;136;15;49;23;136;NA;4;NA;227
+1439;2;DQ-hypothetical;0;1;m;24;native;Abitur;NA;Other;NA;2;1;6;73;2;729;21;73;NA;513;14;138
+1440;3;DQ-incentivized;0;1;m;46;native;Realschule;in employment;Other;NA;2;1;NA;47;16;12;22;47;NA;6;NA;103
+1442;1;RRT;1;1;m;56;native;Realschule;unemployed;NA;2;NA;1;NA;191;18;28;46;191;NA;17;NA;300
+1443;1;RRT;1;1;f;59;native;Abitur;in employment;NA;1;NA;0;NA;210;25;71;56;210;NA;15;NA;377
+1444;2;DQ-hypothetical;0;1;m;56;native;University;in employment;law;NA;2;1;6;40;21;21;51;40;NA;20;19;172
+1445;2;DQ-hypothetical;0;1;m;51;native;Realschule;in employment;NA;NA;1;0;NA;36;11;49;39;36;NA;NA;NA;135
+1446;1;RRT;1;1;f;20;native;Abitur;university student;Other;1;NA;0;NA;122;14;15;28;122;NA;7;NA;186
+1448;3;DQ-incentivized;0;1;m;36;native;Realschule;in employment;NA;NA;1;0;NA;118;33;29;26;118;NA;9;NA;215
+1449;1;RRT;1;1;f;25;native;Realschule;in employment;NA;2;NA;1;NA;12;26;35;34;12;NA;19;NA;126
+1450;3;DQ-incentivized;0;1;f;19;native;Abitur;other;NA;NA;2;1;NA;40;3;11;21;40;NA;4;NA;79
+1451;1;RRT;1;1;m;25;native;Realschule;in employment;NA;2;NA;1;NA;59;7;3;29;59;NA;6;NA;104
+1452;2;DQ-hypothetical;0;1;f;28;very good;Abitur;university student;Other;NA;2;1;5;95;5;35;56;95;NA;156;24;226
+1453;1;RRT;1;1;f;38;native;Abitur;NA;NA;2;NA;1;NA;143;22;39;25;143;NA;12;NA;241
+1455;2;DQ-hypothetical;0;1;f;23;native;Abitur;other;NA;NA;2;1;6;2;11;4;16;2;NA;84;5;49
+1456;1;RRT;1;1;m;44;native;Realschule;in employment;NA;2;NA;1;NA;195;16;57;41;195;NA;4;NA;313
+1457;1;RRT;1;1;m;54;native;University;in employment;NA;1;NA;0;NA;526;25;6;38;526;NA;11;NA;153
+1458;2;DQ-hypothetical;0;1;m;53;native;Realschule;in employment;NA;NA;1;0;3.5;33;2;4;31;33;NA;37;6;113
+1459;1;RRT;1;1;m;64;native;Realschule;retired;Other;2;NA;1;NA;92;7;10;39;92;NA;10;NA;158
+1460;3;DQ-incentivized;0;1;f;62;native;University;retired;NA;NA;1;0;NA;62;29;40;30;62;NA;9;NA;170
+1461;1;RRT;1;1;f;50;native;Realschule;in employment;NA;2;NA;1;NA;166;18;15;38;166;NA;9;NA;246
+1462;1;RRT;1;1;m;56;native;Abitur;in employment;NA;2;NA;1;NA;14;3;8;39;83;14;10;NA;157
+1463;3;DQ-incentivized;0;1;m;31;native;Realschule;retired;NA;NA;1;0;NA;107;34;41;25;107;NA;12;NA;219
+1465;2;DQ-hypothetical;0;1;m;42;native;Abitur;in employment;NA;NA;2;1;6;55;2;46;23;55;NA;117;12;149
+1467;3;DQ-incentivized;0;1;f;50;native;Abitur;in employment;Other;NA;2;1;NA;38;7;23;30;38;NA;13;NA;111
+1468;1;RRT;1;1;f;36;native;Realschule;in employment;NA;1;NA;0;NA;165;5;19;26;165;NA;8;NA;223
+1469;1;RRT;1;1;m;59;native;University;unemployed;NA;2;NA;1;NA;75;9;17;53;75;NA;9;NA;163
+1470;2;DQ-hypothetical;0;1;f;23;native;Abitur;apprentice;NA;NA;2;1;6;46;26;17;19;46;NA;41;10;159
+1472;1;RRT;1;1;f;19;native;Abitur;university student;engineering;1;NA;0;NA;221;3;134;31;221;NA;44;NA;316
+1473;1;RRT;1;1;f;45;native;University;in employment;NA;1;NA;0;NA;33;3;12;33;67;33;7;NA;155
+1474;2;DQ-hypothetical;0;1;m;43;native;University;in employment;economics;NA;2;1;6;59;340;17;35;59;NA;143;15;149
+1475;1;RRT;1;1;f;54;native;Realschule;in employment;NA;2;NA;1;NA;392;13;22;29;392;NA;17;NA;473
+1476;3;DQ-incentivized;0;1;f;50;native;Realschule;in employment;NA;NA;2;1;NA;109;28;45;35;109;NA;13;NA;230
+1477;2;DQ-hypothetical;0;1;m;39;native;Abitur;housewife/-man;NA;NA;2;1;6;207;144;75;52;207;NA;219;25;382
+1478;1;RRT;1;1;f;25;native;Realschule;in employment;NA;2;NA;1;NA;36;5;6;25;36;NA;4;NA;76
+1479;3;DQ-incentivized;0;1;f;57;native;Hauptschule;retired;NA;NA;2;1;NA;79;29;6;35;79;NA;8;NA;157
+1480;1;RRT;1;1;f;28;native;Realschule;in employment;NA;1;NA;0;NA;101;20;17;1206;101;NA;32;NA;201
+1481;1;RRT;1;1;m;43;native;Abitur;in employment;NA;1;NA;0;NA;200;3;52;40;200;NA;7;NA;302
+1482;2;DQ-hypothetical;0;1;f;51;native;University;in employment;NA;NA;2;1;3;36;21;22;38;36;NA;54;11;182
+1483;3;DQ-incentivized;0;1;m;50;native;University;in employment;Other;NA;2;1;NA;69;5;4;38;69;NA;5;NA;121
+1484;1;RRT;1;1;m;52;native;University;in employment;NA;1;NA;0;NA;21;21;58;36;140;21;11;NA;287
+1485;1;RRT;1;1;m;59;native;University;in employment;NA;1;NA;0;NA;143;9;15;44;143;NA;13;NA;224
+1486;2;DQ-hypothetical;0;1;m;39;native;Realschule;in employment;NA;NA;2;1;3;50;10;7;38;50;NA;17;11;133
+1487;1;RRT;1;1;m;44;native;Abitur;in employment;NA;1;NA;0;NA;89;8;8;33;89;NA;14;NA;152
+1488;3;DQ-incentivized;0;1;m;38;native;University;in employment;economics;NA;2;1;NA;64;4;4;28;64;NA;4;NA;104
+1489;3;DQ-incentivized;0;1;m;62;native;University;retired;engineering;NA;2;1;NA;85;37;52;37;85;NA;16;NA;227
+1490;1;RRT;1;1;m;31;native;University;in employment;NA;1;NA;0;NA;84;11;20;28;84;NA;5;NA;148
+1491;2;DQ-hypothetical;0;1;m;30;native;NA;NA;NA;NA;2;1;3;37;4;30;9;37;NA;11;10;101
+1492;1;RRT;1;1;m;33;native;Realschule;in employment;Other;1;NA;0;NA;24;48;10;31;24;NA;11;NA;124
+1493;1;RRT;1;1;f;23;native;University;other;Other;2;NA;1;NA;96;5;26;32;96;NA;7;NA;166
+1494;2;DQ-hypothetical;0;1;f;40;native;Abitur;in employment;NA;NA;1;0;6;130;47;62;29;130;NA;245;14;293
+1495;1;RRT;1;1;m;20;native;Abitur;university student;Other;1;NA;0;NA;114;16;24;44;114;NA;4;NA;202
+1496;3;DQ-incentivized;0;1;m;36;very good;University;in employment;NA;NA;2;1;NA;67;26;45;29;67;NA;10;NA;177
+1497;2;DQ-hypothetical;0;1;f;52;native;Abitur;in employment;NA;NA;2;1;4.5;312;151;4;30;312;NA;151;7;376
+1498;1;RRT;1;1;f;26;very good;University;in employment;NA;2;NA;1;NA;210;5;10;149;210;NA;8;NA;382
+1499;3;DQ-incentivized;0;1;f;51;native;University;in employment;NA;NA;1;0;NA;72;12;57;29;72;NA;5;NA;175
+1500;1;RRT;1;1;m;38;native;University;in employment;economics;2;NA;1;NA;72;6;7;28;72;NA;7;NA;120
+1501;1;RRT;1;1;f;50;native;University;in employment;NA;1;NA;0;NA;96;4;31;31;96;NA;7;NA;169
+1502;3;DQ-incentivized;0;1;m;54;native;Abitur;NA;law;NA;1;0;NA;64;6;48;37;64;NA;9;NA;164
+1503;2;DQ-hypothetical;0;1;f;29;native;University;university student;Other;NA;2;1;4.5;58;23;72;34;58;NA;39;114;235
+1507;3;DQ-incentivized;0;1;f;20;very good;Realschule;in employment;NA;NA;2;1;NA;50;41;46;27;50;NA;11;NA;175
+1508;1;RRT;1;1;m;52;native;Abitur;in employment;NA;1;NA;0;NA;242;34;49;55;242;NA;20;NA;400
+1509;2;DQ-hypothetical;0;1;f;34;native;Abitur;unemployed;NA;NA;2;1;6;87;18;21;20;87;NA;97;8;165
+1511;1;RRT;1;1;m;39;native;Abitur;in employment;NA;1;NA;0;NA;209;51;50;115;209;NA;14;NA;439
+1513;2;DQ-hypothetical;0;1;f;56;very good;Abitur;in employment;Other;NA;2;1;4;45;4;40;41;45;NA;35;10;175
+1514;3;DQ-incentivized;0;1;m;19;native;Realschule;apprentice;NA;NA;2;1;NA;90;9;4;19;90;NA;8;NA;130
+1515;1;RRT;1;1;m;46;native;Realschule;in employment;Other;1;NA;0;NA;46;5;8;36;46;NA;8;NA;103
+1516;1;RRT;1;1;f;27;native;Realschule;in employment;economics;1;NA;0;NA;33;4;4;35;33;NA;5;NA;81
+1517;2;DQ-hypothetical;0;1;m;53;native;University;in employment;NA;NA;2;1;4.5;52;18;23;32;52;NA;52;10;187
+1518;1;RRT;1;1;f;44;very good;Realschule;in employment;NA;2;NA;1;NA;121;27;54;48;121;NA;14;NA;264
+1519;3;DQ-incentivized;0;1;m;32;native;University;university student;mathematics/computer sciences;NA;2;1;NA;120;5;6;55;120;NA;95;NA;197
+1522;2;DQ-hypothetical;0;1;f;46;native;Realschule;in employment;NA;NA;2;1;5;69;28;24;30;69;NA;66;9;226
+1523;3;DQ-incentivized;0;1;f;46;native;Abitur;in employment;NA;NA;1;0;NA;111;10;26;37;111;NA;16;NA;200
+1524;1;RRT;1;1;f;27;native;Realschule;in employment;NA;2;NA;1;NA;117;5;7;30;117;NA;22;NA;181
+1525;3;DQ-incentivized;0;1;f;57;native;Realschule;in employment;NA;NA;2;1;NA;71;36;6;37;71;NA;12;NA;162
+1526;1;RRT;1;1;m;55;native;University;in employment;NA;2;NA;1;NA;82;8;10;37;82;NA;3;NA;140
+1527;1;RRT;1;1;m;61;native;Realschule;in employment;NA;2;NA;1;NA;81;5;9;30;81;NA;12;NA;137
+1529;3;DQ-incentivized;0;1;f;26;native;Realschule;in employment;NA;NA;2;1;NA;50;17;14;119;50;NA;18;NA;218
+1530;1;RRT;1;1;f;31;native;Abitur;in employment;NA;1;NA;0;NA;81;2;12;31;81;NA;8;NA;134
+1531;1;RRT;1;1;f;20;native;Realschule;apprentice;Other;1;NA;0;NA;160;11;22;40;160;NA;10;NA;243
+1532;2;DQ-hypothetical;0;1;f;19;native;Abitur;unemployed;NA;NA;1;0;6;97;53;73;45;97;NA;116;14;293
+1534;1;RRT;1;1;m;21;native;Realschule;apprentice;engineering;1;NA;0;NA;123;2;9;32;123;NA;4;NA;170
+1535;2;DQ-hypothetical;0;1;m;41;native;Abitur;in employment;Other;NA;1;0;3;10;16;5;30;10;NA;33;4;98
+1536;1;RRT;1;1;f;55;native;Realschule;in employment;NA;2;NA;1;NA;82;8;12;29;82;NA;15;NA;146
+1537;2;DQ-hypothetical;0;1;f;27;native;Realschule;in employment;NA;NA;2;1;4;73;11;17;22;73;NA;60;13;196
+1538;3;DQ-incentivized;0;1;m;30;native;Realschule;in employment;NA;NA;2;1;NA;65;16;6;24;65;NA;8;NA;119
+1539;1;RRT;1;1;m;37;native;University;in employment;NA;1;NA;0;NA;168;14;53;34;168;NA;9;NA;278
+1540;1;RRT;1;1;f;45;native;University;in employment;Other;2;NA;1;NA;90;27;26;60;90;NA;8;NA;211
+1541;1;RRT;1;1;f;48;very good;Realschule;in employment;Other;1;NA;0;NA;78;21;10;38;78;NA;8;NA;155
+1542;2;DQ-hypothetical;0;1;m;27;native;University;university student;natural sciences;NA;2;1;4;54;7;7;28;54;NA;59;13;168
+1543;3;DQ-incentivized;0;1;m;31;native;Abitur;in employment;NA;NA;2;1;NA;71;17;30;24;71;NA;8;NA;150
+1544;1;RRT;1;1;m;48;native;Realschule;in employment;NA;2;NA;1;NA;166;19;52;52;166;NA;24;NA;313
+1545;1;RRT;1;1;m;18;native;Abitur;school student;Other;1;NA;0;NA;101;6;19;61;101;NA;5;NA;192
+1546;1;RRT;1;1;m;27;very good;University;university student;engineering;2;NA;1;NA;146;8;12;34;23;146;14;NA;122
+1547;3;DQ-incentivized;0;1;m;41;native;Realschule;in employment;NA;NA;2;1;NA;46;2;8;27;46;NA;7;NA;90
+1548;2;DQ-hypothetical;0;1;f;25;native;Abitur;in employment;NA;NA;2;1;6;79;48;79;48;79;NA;188;19;284
+1549;2;DQ-hypothetical;0;1;f;29;native;Abitur;in employment;Other;NA;2;1;4.5;96;130;8;44;96;NA;28;21;209
+1550;3;DQ-incentivized;0;1;f;40;native;Realschule;retired;NA;NA;2;1;NA;28;7;20;18;28;NA;10;NA;83
+1551;1;RRT;1;1;m;35;native;Realschule;in employment;NA;1;NA;0;NA;129;14;7;21;129;NA;8;NA;179
+1552;1;RRT;1;1;m;57;very good;Abitur;in employment;NA;1;NA;0;NA;249;20;42;30;249;NA;19;NA;360
+1554;2;DQ-hypothetical;0;1;m;30;native;University;in employment;Other;NA;2;1;4.5;47;2;29;30;47;NA;19;4;131
+1555;1;RRT;1;1;m;35;native;Realschule;in employment;NA;1;NA;0;NA;132;10;11;28;132;NA;6;NA;187
+1556;3;DQ-incentivized;0;1;f;29;native;University;in employment;NA;NA;2;1;NA;44;694;13;17;44;NA;9;NA;95
+1557;1;RRT;1;1;f;24;native;Realschule;in employment;NA;2;NA;1;NA;21;10;9;28;21;NA;6;NA;74
+1558;3;DQ-incentivized;0;1;f;34;native;University;in employment;NA;NA;2;1;NA;61;34;61;32;61;NA;16;NA;204
+1559;2;DQ-hypothetical;0;1;f;35;native;Abitur;NA;NA;NA;1;0;6;28;806;5;12;28;NA;8;8;73
+1560;1;RRT;1;1;m;24;native;Realschule;in employment;NA;2;NA;1;NA;146;22;32;24;146;NA;11;NA;235
+1561;1;RRT;1;1;f;45;native;Realschule;in employment;NA;2;NA;1;NA;155;4;13;29;155;NA;3;NA;204
+1562;1;RRT;1;1;f;44;native;Realschule;in employment;NA;2;NA;1;NA;196;7;5;21;196;NA;5;NA;234
+1563;3;DQ-incentivized;0;1;f;30;native;University;in employment;NA;NA;2;1;NA;53;4;43;26;53;NA;7;NA;133
+1564;2;DQ-hypothetical;0;1;f;59;native;Realschule;in employment;Other;NA;2;1;3;59;12;54;33;59;NA;27;8;193
+1565;3;DQ-incentivized;0;1;m;30;native;University;in employment;economics;NA;2;1;NA;19;10;7;49;19;NA;3;NA;88
+1566;1;RRT;1;1;f;45;native;Realschule;unemployed;NA;1;NA;0;NA;64;3;5;20;64;NA;8;NA;100
+1567;2;DQ-hypothetical;0;1;f;55;native;Abitur;in employment;NA;NA;1;0;4.5;51;17;26;28;51;NA;50;9;181
+1568;1;RRT;1;1;f;23;native;Realschule;in employment;NA;1;NA;0;NA;120;10;17;28;120;NA;8;NA;183
+1569;2;DQ-hypothetical;0;1;f;49;native;Realschule;in employment;Other;NA;2;1;9;83;1;4;23;83;NA;24;12;147
+1570;1;RRT;1;1;m;33;native;University;in employment;NA;1;NA;0;NA;52;50;3;16;52;NA;3;NA;124
+1571;3;DQ-incentivized;0;1;m;33;native;University;in employment;mathematics/computer sciences;NA;2;1;NA;65;2;17;27;65;NA;10;NA;121
+1572;1;RRT;1;1;m;57;native;Realschule;in employment;NA;2;NA;1;NA;150;24;82;26;150;NA;10;NA;292
+1574;1;RRT;1;1;f;23;native;Abitur;in employment;economics;1;NA;0;NA;78;8;6;29;78;NA;4;NA;125
+1575;1;RRT;1;1;f;56;native;University;in employment;social/political sciences;2;NA;1;NA;56;6;8;33;56;NA;10;NA;113
+1577;1;RRT;1;1;m;47;native;Realschule;in employment;NA;1;NA;0;NA;237;6;32;40;237;NA;17;NA;332
+1578;2;DQ-hypothetical;0;1;f;19;native;Abitur;other;NA;NA;2;1;6;59;25;16;57;59;NA;77;9;243
+1579;1;RRT;1;1;f;21;native;none;apprentice;NA;2;NA;1;NA;33;39;3;24;33;NA;6;NA;105
+1581;3;DQ-incentivized;0;1;f;56;native;University;in employment;NA;NA;1;0;NA;59;15;33;32;59;NA;16;NA;155
+1582;1;RRT;1;1;m;48;native;Abitur;in employment;NA;2;NA;1;NA;130;2;7;26;130;NA;16;NA;181
+1583;2;DQ-hypothetical;0;1;f;29;native;Abitur;in employment;NA;NA;2;1;5;60;6;19;24;60;NA;16;7;132
+1584;1;RRT;1;1;m;36;native;University;in employment;NA;2;NA;1;NA;23;2;3;23;23;NA;4;NA;55
+1585;3;DQ-incentivized;0;1;f;44;native;Abitur;in employment;NA;NA;1;0;NA;29;5;28;44;29;NA;14;NA;120
+1586;1;RRT;1;1;f;50;native;Realschule;in employment;NA;1;NA;0;NA;69;12;7;28;69;NA;10;NA;126
+1587;2;DQ-hypothetical;0;1;f;22;native;Abitur;university student;psychology;NA;1;0;6;54;55;18;50;54;NA;118;13;201
+1588;1;RRT;1;1;m;55;native;Realschule;in employment;NA;2;NA;1;NA;40;9;11;30;40;NA;14;NA;104
+1591;2;DQ-hypothetical;0;1;f;59;native;Abitur;retired;NA;NA;1;0;6;83;6;31;34;83;NA;154;19;184
+1592;1;RRT;1;1;f;33;native;Realschule;housewife/-man;NA;1;NA;0;NA;212;6;53;39;212;NA;4;NA;314
+1593;3;DQ-incentivized;0;1;m;36;native;University;in employment;Other;NA;2;1;NA;78;27;20;26;78;NA;16;NA;167
+1594;2;DQ-hypothetical;0;1;m;30;native;Abitur;in employment;NA;NA;2;1;7;269;45;73;38;269;NA;230;33;445
+1595;1;RRT;1;1;m;29;native;Realschule;in employment;NA;2;NA;1;NA;280;33;87;24;280;NA;5;NA;429
+1596;1;RRT;1;1;f;45;native;Abitur;in employment;NA;2;NA;1;NA;79;2;3;18;79;NA;4;NA;106
+1597;3;DQ-incentivized;0;1;m;54;very good;Abitur;retired;NA;NA;2;1;NA;30;3;18;27;30;NA;12;NA;90
+1598;2;DQ-hypothetical;0;1;m;46;native;University;in employment;NA;NA;2;1;6;49;16;45;28;49;NA;77;10;225
+1599;1;RRT;1;1;m;45;native;Realschule;unemployed;NA;2;NA;1;NA;259;24;34;40;259;NA;18;NA;375
+1600;1;RRT;1;1;f;43;native;University;in employment;Other;2;NA;1;NA;53;3;7;31;53;NA;16;NA;110
+1601;2;DQ-hypothetical;0;1;f;19;native;Abitur;other;NA;NA;2;1;4.5;63;61;25;31;63;NA;103;19;210
+1602;3;DQ-incentivized;0;1;m;25;native;Abitur;other;social/political sciences;NA;1;0;NA;39;3;5;34;39;NA;5;NA;86
+1603;1;RRT;1;1;m;49;native;Realschule;in employment;NA;1;NA;0;NA;262;19;59;35;262;NA;91;NA;386
+1605;1;RRT;1;1;m;38;native;Abitur;in employment;NA;1;NA;0;NA;144;23;30;27;144;NA;7;NA;231
+1606;3;DQ-incentivized;0;1;f;50;native;Realschule;in employment;NA;NA;2;1;NA;25;6;11;37;25;NA;6;NA;85
+1607;1;RRT;1;1;m;50;native;Realschule;in employment;NA;1;NA;0;NA;144;10;14;23;144;NA;7;NA;198
+1608;2;DQ-hypothetical;0;1;f;49;very good;University;in employment;NA;NA;2;1;6;377;2;16;83;377;NA;72;13;563
+1609;3;DQ-incentivized;0;1;f;29;native;Realschule;in employment;NA;NA;1;0;NA;208;11;15;23;208;NA;12;NA;269
+1610;1;RRT;1;1;f;39;native;Abitur;in employment;law;2;NA;1;NA;116;8;9;27;116;NA;5;NA;165
+1611;2;DQ-hypothetical;0;1;f;35;native;University;in employment;NA;NA;1;0;3;29;2;6;21;29;NA;14;6;78
+1612;1;RRT;1;1;m;55;native;Abitur;other;NA;1;NA;0;NA;156;37;13;47;156;NA;15;NA;268
+1613;1;RRT;1;1;f;30;native;University;in employment;Other;1;NA;0;NA;431;26;14;31;431;NA;5;NA;507
