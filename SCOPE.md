@@ -93,7 +93,7 @@ These are studied within the games above.
 - Incentives may be real money, hypothetical, or points or lottery tickets.
 - Decision-level data, the original instructions with participant roles, each
   participant's treatment when the design assigns one, information on the order
-  of events, and permission to share (details in [CONTRIBUTING.md](CONTRIBUTING.md#what-you-need)).
+  of events, and permission to share (details in [README](README.md#what-you-need)).
 
 ## Out of scope
 

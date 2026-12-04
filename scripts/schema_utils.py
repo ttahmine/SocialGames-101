@@ -14,7 +14,7 @@ def standard_fields(fields):
 
 
 def numbered(values, kind='type'):
-    """'type_1=a; type_2=b; ...': every multi-valued field numbers its labels from 1 (see CONTRIBUTING.md)."""
+    """'type_1=a; type_2=b; ...': every multi-valued field numbers its labels from 1 (see README.md, "How to contribute")."""
     return '; '.join(f'{kind}_{i}={value}' for i, value in enumerate(values, 1))
 
 

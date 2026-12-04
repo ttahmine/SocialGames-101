@@ -1,6 +1,6 @@
 """Shared prompt rules: turn a study's coded rows (processed_data/exp*.csv) into participant records.
 
-Every study uses the same rules (see PROMPT_RULES.md). A study's generate_prompts.py supplies only what is
+Every study uses the same rules. A study's generate_prompts.py supplies only what is
 specific to it, as a `Study`:
 
 - the participant-facing wording: instructions before the first game response, and the screens shown
