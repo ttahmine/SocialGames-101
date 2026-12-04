@@ -23,7 +23,7 @@
 | Prosocial Personality Project, waves 5 and 6 (SVO and six economic games) | [Link](https://osf.io/m2abp/) | Isabel Thielmann |
 | Trust games with close and distant partners, and memory for one's decisions (2016–2020) | [Link](https://osf.io/mn9gh/) | Pınar Uğurlar |
 | Trust games with close and distant partners (DFG project, 2019–2020) | — | Pınar Uğurlar |
-| Prisoner's dilemma with two crossed group categories | [Link](https://doi.org/10.1177/19485506231209788) | Pınar Uğurlar |
+| Prisoner's dilemma with two crossed group categories | [Link](https://doi.org/10.1177/19485506231209788) | Angela Dorrough |
 | Prisoner's dilemma with two crossed minimal-group categories, Turkish replication (2024) | — | Pınar Uğurlar |
 
 ---
