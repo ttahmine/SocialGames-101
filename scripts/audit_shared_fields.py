@@ -109,7 +109,7 @@ def check_labelled_values(path, line, row):
                 parsed[field] = labelled(value)
             except ValueError as bad:
                 raise AssertionError(f"{path}:{line}: {field} has a malformed pair '{bad}'; use numbered labels "
-                                     "'type_1=value; type_2=value' (see README.md, "How to contribute")") from None
+                                     "'type_1=value; type_2=value' (see README.md, How to contribute)") from None
     for field, pattern in (('participant_type', r'type_[0-9]+'), ('partner_type', r'(partner_[0-9]+_)?type_[0-9]+'),
                            ('treatment', r'factor_[0-9]+'),
                            # Anything about another player in feedback says which piece it is: partner_k_item_m.

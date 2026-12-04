@@ -138,7 +138,6 @@ python scripts/audit_shared_fields.py   # checks all studies against the shared 
 ```
 
 For two full rebuilds with byte-for-byte CSV/ZIP comparisons, run `python scripts/check_reproducibility.py`.
-Run the structural regression tests with `python -m unittest discover -s tests -v`.
 
 ## How to contribute
 
