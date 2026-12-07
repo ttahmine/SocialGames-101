@@ -1,15 +1,15 @@
 Field,Meaning in this study,Source
-participant_id,"NG_ followed by the row (3 digits) of the person in the authors' T2 data file.",row of T2_lab_data.csv
-session_id,"Lab session S01-S09.",session (oTree session code)
-session_status,"complete for everyone: only people who reached the last page are kept.",last_page
+participant_id,"NG_ followed by the row (3 digits) of the person in the authors' T2 data file. exp2 (online part): ON_ followed by the row (4 digits) of the person in the authors' T1 data file (T1_rawdata.csv).",row of T2_lab_data.csv / row of T1_online_data.csv
+session_id,"Lab session S01-S09. exp2: T1 (the one online session).",session (oTree session code)
+session_status,"complete for everyone: only people who reached the last page are kept. exp2: complete for everyone: only people who reached the debriefing of the main online session.",last_page
 treatment,"common commitment (lowest final proposal binds every negotiator) or individual commitment (each negotiator bound by their own final proposal).",treatment (oTree app cc_game / ic_game)
 role,"Person A-D, the participant's name in the group.",<game>.1.player.id_in_group
-game,"1 for the game responses.",
-stage,"participation, proposal, final_proposal, contribution (game responses); belief (the guess how many of the other three join, shown and marked as a guess), willingness, negotiation_aim, negotiators, comprehension, simulation, questionnaire, result.",oTree pages
-response_order,"0: participation; then the own negotiation proposals, the final proposal (negotiators only) and the contribution.",
+game,"1 for the game responses. exp2: 1 and 2, the two decision situations in the order shown (SVO Slider Measure and public goods game, random order).",task_order
+stage,"participation, proposal, final_proposal, contribution (game responses); belief (the guess how many of the other three join, shown and marked as a guess), willingness, negotiation_aim, negotiators, comprehension, simulation, questionnaire, result. exp2: svo (one SVO slider), contribution (public goods game, Teil A), conditional_contribution (Teil B, strategy method); comprehension and questionnaire (seriousness check) beside the text.",oTree pages
+response_order,"0: participation; then the own negotiation proposals, the final proposal (negotiators only) and the contribution. exp2: the 15 SVO allocations and the 22 public goods responses, in the order of the decision situations.",
 group_id,"Session, treatment and oTree group number, e.g. S01_CC02.",<game>.1.group.id_in_subsession
-question_id,"Source variable: teilnahme, beliefs, verhandlungsziel, last_proposal, contribution, compr*, sim_*, effort, attention, use_data; proposal_line_<k> for the k-th line of proposals.csv; num_negotiators.",T2_lab_data.csv / proposals.csv
-question,"The contribution page as this person saw it, and the seriousness-check questions; blank where the text is built from the screens.",otree_T2
-response_set,"Ja | Nein; 0-3; 0 to 800 cents in steps of 10; correct=<answer> for comprehension items.",otree_T2
-response,"Ja/Nein (participation), cents (proposals, contribution), the guessed number; for comprehension the answers of up to three tries (a | b | c); for negotiators the members who joined (Person A,Person C).",T2_lab_data.csv / proposals.csv
+question_id,"Source variable: teilnahme, beliefs, verhandlungsziel, last_proposal, contribution, compr*, sim_*, effort, attention, use_data; proposal_line_<k> for the k-th line of proposals.csv; num_negotiators. exp2: svo_item_1 to svo_item_15, contribution, cond_coop_<average> (0-400), compr_1 / compr_2, effort, attention, use_data.",T2_lab_data.csv / proposals.csv
+question,"The contribution page as this person saw it, and the seriousness-check questions; blank where the text is built from the screens. exp2: the seriousness-check questions.",otree_T2
+response_set,"Ja | Nein; 0-3; 0 to 800 cents in steps of 10; correct=<answer> for comprehension items. exp2: the nine allocations of an SVO slider (you/other, cents); 0 to 400 cents in steps of 10.",otree_T2
+response,"Ja/Nein (participation), cents (proposals, contribution), the guessed number; for comprehension the answers of up to three tries (a | b | c); for negotiators the members who joined (Person A,Person C). exp2: the chosen allocation (you/other, cents), or cents.",T2_lab_data.csv / proposals.csv / T1_online_data.csv
 feedback,"Proposals of the other negotiators logged since the person's previous own proposal (Person B: 500 | Person C: 800; NA = sent empty); on the result row the recorded results in cents: item_1 = own contribution, item_2 = group total, item_3 = each member's share, item_4 = own payoff of this part, item_5 = payoff of the online part, partner_k_item_1 = payoff of Person k (1-4 = A-D).",proposals.csv / <game>.1.player.T2_payoff

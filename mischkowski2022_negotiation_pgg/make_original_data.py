@@ -11,6 +11,17 @@ the oTree participant codes and labels are dropped; they are used only to flag t
 Session codes become S01, S02, ... Free-text answers (reasons for not negotiating, comments), time stamps of the
 pages and the demo sessions are not copied. Of the oTree project, only the screens and page logic of the lab part
 are copied (no consent forms, debriefing or lab id lists).
+
+The online part (T1) is written by a second call:
+
+    python mischkowski2022_negotiation_pgg/make_original_data.py --t1 <OSF sx5b2 folder>
+
+It reads component zar3h ("Data": T1_rawdata.csv) and the T2 raw data of component ryq9k for matching the two parts
+by the self-made personal code, and writes T1_online_data.csv: the main session (label T1_18102022_Final) only,
+everyone who reached the debriefing. Dropped: personal codes, oTree codes, time stamps, comments, the HEXACO and
+reciprocity items (questionnaires are not part of the records). lab_row is the person's row in T2_total_raw.csv when
+the code matches exactly one person in each part. Dorothee Mischkowski sent screenshots of both parts on 7 December
+2026 (ComCom_Study1_Screenshots T1.pdf / T2.pdf); they are copied to original_data/ unchanged.
 """
 import csv
 import shutil
@@ -72,5 +83,46 @@ def main(osf, otree):
                 shutil.copyfile(path, target / path.name)
 
 
+T1_MAIN_SESSION = 'T1_18102022_Final'
+T1_ITEMS = (['contribution'] + [f'cond_coop_{k}' for k in range(0, 401, 20)]
+            + [f'compr_check_{t}_{q}' for t in ('1st', '2nd', '3rd') for q in (1, 2)] + ['compr_check_pass']
+            + [f'svo_choice_{k}' for k in range(1, 16)] + ['svo_tot_ego', 'svo_tot_alter'])
+
+
+def code(value):
+    return value.strip().upper()
+
+
+def main_t1(osf):
+    import ast
+    from collections import Counter
+    raw = read(Path(osf) / 'zar3h_Data' / 'T1_rawdata.csv')
+    t2 = read(Path(osf) / 'ryq9k_CommonCommitment_Negotiation processes' / '2cq6t_Data' / 'T2_total_raw.csv')
+    lab = [(line, code(src['participant.personal_code'])) for line, src in enumerate(t2, 1)
+           if src['session.is_demo'] == '0' and src['participant.treatment']]
+    kept = [(line, src) for line, src in enumerate(raw, 1)
+            if src['session.label'] == T1_MAIN_SESSION and src['session.is_demo'] == '0'
+            and src['participant._current_page_name'] in ('Debriefing', 'Finish')]
+    online_codes = Counter(code(src['participant.personal_code']) for _, src in kept)
+    lab_codes = Counter(c for _, c in lab)
+    lab_row = {c: line for line, c in lab if lab_codes[c] == 1}
+    rows = []
+    for line, src in kept:
+        rounds = ast.literal_eval(src['participant.task_rounds'])
+        c = code(src['participant.personal_code'])
+        row = {'row': line, 'lab_row': lab_row.get(c, '') if online_codes[c] == 1 else '',
+               'task_order': ','.join(sorted(rounds, key=rounds.get))}
+        for item in T1_ITEMS:
+            task = 'svo' if item.startswith('svo') else 'sm'
+            row[item] = src[f'komplett.{rounds[task]}.player.{item}']
+        for item in ('effort', 'attention', 'use_data', 'Auszahlung'):
+            row[item] = src[f'ende.1.player.{item}']
+        rows.append(row)
+    write(OUT / 'T1_online_data.csv', list(rows[0]), rows)
+
+
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2])
+    if sys.argv[1] == '--t1':
+        main_t1(sys.argv[2])
+    else:
+        main(sys.argv[1], sys.argv[2])

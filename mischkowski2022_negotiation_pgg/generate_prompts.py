@@ -103,7 +103,7 @@ def cents(value):
 
 
 def euros(value_cents):
-    """A real-world amount as oTree prints EUR for LANGUAGE_CODE 'de' (assumed format, see README)."""
+    """A real-world amount as oTree prints EUR for LANGUAGE_CODE 'de' ("12,00 €", as on the authors' screenshot)."""
     value = int(value_cents)
     return f'{value // 100},{value % 100:02d} €'
 
@@ -331,7 +331,8 @@ def metadata(rows):
     app = app_of(rows)
     return {'treatment_source': 'participant.treatment in the authors\' data (oTree app cc_game or ic_game)',
             'in_authors_analysis_sample': AUTHORS_SAMPLE[rows[0]['participant_id']],
-            'session_designation': 'lab part (T2) of a two-part study; the online part (T1) is not included',
+            'session_designation': 'lab part (T2) of a two-part study; the online part (T1) is in exp2 (ON_ records)',
+            'online_part_participant_id': ONLINE_ID.get(rows[0]['participant_id']),
             'text_contents': 'welcome, public goods instructions and scenarios, negotiation instructions and '
                              'example, participation decision, the guess how many others join, the negotiation '
                              '(own proposals marked, the others\' proposals as they arrived), the final proposal, '
@@ -362,12 +363,14 @@ def metadata(rows):
                              'screen updated a table "Person | Vorschlag")',
                              'the results table "Person | Ertrag" as lines "Person B: 900 Cent"',
                              'lists of group members, one per line on screen, as "Person B, Person C."',
-                             'euro amounts written "8,00 €" (oTree\'s EUR format for German, assumed)']
+                             'euro amounts written "8,00 €" (oTree\'s EUR format for German, as on the authors\' '
+                             'screenshot of the results page)']
                             + (['"Dieser Wert ist Ihr Mindestbeitrag (in Cent):" for the screen\'s "Dieser Wert ist '
                                 'mein Mindestbeitrag (in Cent):"'] if app == 'ic_game' else []),
             'corrected_on_screen': [f'{old} -> {new}' for old, new in FIXES],
             'data_redistribution_permission': 'OSF project sx5b2 (public); oTree screens sent by the first author '
-                                              'for inclusion (4 December 2026)'}
+                                              'for inclusion (4 December 2026), checked against her screenshots '
+                                              '(7 December 2026)'}
 
 
 STUDY = shared.Study(experiment=EXPERIMENT, preamble=preamble, before=before, sentences=SENTENCES,
@@ -377,8 +380,293 @@ STUDY = shared.Study(experiment=EXPERIMENT, preamble=preamble, before=before, se
                      shown_stages=SHOWN)
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# The online part (T1, exp2). Its screens come from the screenshots Dorothee Mischkowski sent on 7 December 2026
+# (original_data/ComCom_Study1_Screenshots T1.pdf), transcribed by hand; the oTree copy of T1 sent on
+# 4 December belongs to a later study (2 € endowment, other SVO values) and is not used. The four blocks (HEXACO,
+# reciprocity scale, public goods game with strategy method, SVO Slider Measure) came in a random order per person
+# (task_order); only the two decision situations are in the text.
+# ---------------------------------------------------------------------------------------------------------------
+T1_DATA = HERE / 'original_data' / 'T1_online_data.csv'
+T1_WELCOME = ['Liebe Teilnehmerin, lieber Teilnehmer!',
+              'Vielen Dank, dass Sie unser Forschungsprojekt unterstützen!\nInsgesamt wird dieser erste Teil der '
+              'Studie ca. 40 Minuten dauern. Der zweite Teil der Studie wird im Decision Lab des Max-Planck-Instituts '
+              'zur Erforschung von Gemeinschaftsgütern stattfinden. Sie erhalten in diesem ersten Studienteil '
+              'zwischen 4 € und 12 € für Ihre Teilnahme. Bitte lesen Sie sich die Instruktionen genau durch.',
+              'Vielen Dank!',
+              'Das Forscherteam\nDr. Dorothee Mischkowski, Jasper Siol & Dr. Isabel Thielmann']
+T1_INTRO = ['Im Folgenden präsentieren wir Ihnen zwei Entscheidungssituationen, in denen Ihre Entscheidungen die '
+            'Auszahlung von Ihnen und anderen Studienteilnehmer*innen beeinflussen können. Außerdem bitten wir Sie, '
+            'zwei Fragebögen auszufüllen.',
+            'Welche der beiden Entscheidungssituationen auszahlungsrelevant ist, wird zufällig entschieden.']
+# The screenshots show one order (SVO first, public goods game second). The ordinal of the SVO page and the word
+# "erneut" on the public goods page are filled in for the other order (metadata.inferred_text).
+T1_SVO_INTRO = ('Es folgt nun die {} der beiden Entscheidungssituationen.\nIhre Entscheidungen können sich auf die '
+                'Höhe der Auszahlungen von Ihnen sowie anderen Versuchsteilnehmer*innen auswirken, im Falle, dass '
+                'diese Entscheidungssituation für Ihre Auszahlung ausgewählt wird.')
+T1_SVO = ['In dieser Aufgabe werden Sie bestimmen, wie Sie bestimmte Geldbeträge zwischen sich selbst und einer '
+          'anderen Person aufteilen möchten. Die andere Person ist ein*e andere*r, Ihnen unbekannte*r '
+          'Studienteilnehmer*in. Sie werden gegenseitig anonym bleiben. All Ihre Entscheidungen sind vollumfänglich '
+          'vertraulich.',
+          'Es gibt eine sendende und eine empfangende Person (hier „andere Person“ genannt). Sie werden insgesamt 15 '
+          'Entscheidungen in der Rolle der sendenden Person treffen. Die sendende Person entscheidet aber die '
+          'Aufteilung von Geldeinheiten für sich selbst und der empfangenden Person. Ihre Aufgabe besteht also '
+          'darin, für jede der folgenden 15 Fragen anzugeben, welche Aufteilung Sie bevorzugen.',
+          'Ihre Entscheidungen werden jeweils sowohl Geld für Sie als auch für die andere Person generieren. Im '
+          'untenstehenden Beispiel hat sich eine Person entschieden, das Geld so aufzuteilen, dass sie selbst 45 '
+          'Geldeinheiten erhält, während die anonyme andere Person 50 Geldeinheiten erhält. Eine Geldeinheit '
+          'entspricht dabei einem Cent.',
+          'Es gibt keine richtigen und falschen Antworten in dieser Aufgabe, es geht hier ausschließlich um Ihre '
+          'persönlichen Präferenzen. Wenn Sie Ihre Entscheidung gefällt haben, wählen Sie die entsprechende Option '
+          'aus. Sie können pro Frage nur eine Position markieren.',
+          'Im Falle, dass diese Aufgabe für Ihre Auszahlung ausgewählt wird, berechnet sich Ihre Auszahlung nach dem '
+          'folgenden Prinzip: Nach Abschluss dieses ersten Studienteils wird für eine zufällig ausgewählte Hälfte '
+          'aller Teilnehmer*innen eine Entscheidung als sendende Person auszahlungsrelevant. Die andere Hälfte der '
+          'Teilnehmer*innen erhält die zugehörige Auszahlung als empfangende Person. Hierfür wird genau eine der 15 '
+          'Entscheidungen zufällig ausgewählt. Jede der folgenden 15 Entscheidungen kann also potenziell bestimmen, '
+          'wie viel Geld Sie für Ihre Teilnahme erhalten.']
+# The SVO Slider Measure (Murphy, Ackermann & Handgraaf, 2011), 15 items in the standard order, values times 7
+# (session config svo_file = SVO_Fullx7.csv; the screenshot shows items 1-4 with these values).
+SVO_BASE = [
+    ([85] * 9, [85, 76, 68, 59, 50, 41, 33, 24, 15]),
+    ([85, 87, 89, 91, 93, 94, 96, 98, 100], [15, 19, 24, 28, 33, 37, 41, 46, 50]),
+    ([50, 54, 59, 63, 68, 72, 76, 81, 85], [100, 98, 96, 94, 93, 91, 89, 87, 85]),
+    ([50, 54, 59, 63, 68, 72, 76, 81, 85], [100, 89, 79, 68, 58, 47, 36, 26, 15]),
+    ([100, 94, 88, 81, 75, 69, 63, 56, 50], [50, 56, 63, 69, 75, 81, 88, 94, 100]),
+    ([100, 98, 96, 94, 93, 91, 89, 87, 85], [50, 54, 59, 63, 68, 72, 76, 81, 85]),
+    ([100, 96, 93, 89, 85, 81, 78, 74, 70], [50, 56, 63, 69, 75, 81, 88, 94, 100]),
+    ([90, 91, 93, 94, 95, 96, 98, 99, 100], [100, 99, 98, 96, 95, 94, 93, 91, 90]),
+    ([100, 94, 88, 81, 75, 69, 63, 56, 50], [70, 74, 78, 81, 85, 89, 93, 96, 100]),
+    ([100, 99, 98, 96, 95, 94, 93, 91, 90], [70, 74, 78, 81, 85, 89, 93, 96, 100]),
+    ([70, 74, 78, 81, 85, 89, 93, 96, 100], [100, 96, 93, 89, 85, 81, 78, 74, 70]),
+    ([50, 56, 63, 69, 75, 81, 88, 94, 100], [100, 99, 98, 96, 95, 94, 93, 91, 90]),
+    ([50, 56, 63, 69, 75, 81, 88, 94, 100], [100, 94, 88, 81, 75, 69, 63, 56, 50]),
+    ([100, 96, 93, 89, 85, 81, 78, 74, 70], [90, 91, 93, 94, 95, 96, 98, 99, 100]),
+    ([90, 91, 93, 94, 95, 96, 98, 99, 100], [100, 94, 88, 81, 75, 69, 63, 56, 50])]
+SVO_FACTOR = 7
+SVO_ITEMS = [[f'{SVO_FACTOR * a}/{SVO_FACTOR * b}' for a, b in zip(top, bottom)] for top, bottom in SVO_BASE]
+assert SVO_ITEMS[0][:2] == ['595/595', '595/532'] and SVO_ITEMS[3][-1] == '595/105'
+SVO_ROWS = ('Sie erhalten', 'Die andere Person erhält')
+T1_PGG_INTRO = ('Vielen Dank!\nIm nun folgenden Teil der Studie bitten wir Sie{}, einige Entscheidungen zu treffen.\n'
+                'Diese Entscheidungen können sich auf die Höhe der Auszahlungen von Ihnen sowie anderen '
+                'Versuchsteilnehmer*innen auswirken, im Falle, dass diese Entscheidungssituation für Ihre Auszahlung '
+                'ausgewählt wird.')
+T1_PGG = ['Sie interagieren im Folgenden mit drei anderen, zufällig ausgewählten Studienteilnehmer*innen. Sie bleiben '
+          'dabei anonym, genauso wie die drei Gruppenmitglieder Ihnen gegenüber anonym bleiben werden. Jedes '
+          'Gruppenmitglied erhält dieselben Instruktionen.',
+          'Bitte beachten Sie: Die Auszahlung für diese Entscheidungssituation liegt zwischen 2,- € und 10,- € (im '
+          'Falle, dass diese Entscheidungssituation für Ihre Auszahlung ausgewählt wird). Die Höhe Ihrer Auszahlung '
+          'hängt von Ihren Entscheidungen und denen Ihrer Gruppenmitglieder ab.',
+          'Die Entscheidungssituation ist zweigeteilt in Teil A und Teil B. Im Folgenden stellen wir Ihnen zunächst '
+          'Teil A der Entscheidungssituation vor.',
+          'Jede Person in Ihrer Gruppe erhält einen Startbetrag von 4,- € für diese Interaktion.\nSie entscheiden, wie '
+          'viel Sie von diesen 4,- € behalten wollen und wie viel (wenn überhaupt) Sie zu einem gemeinsamen '
+          'Gruppenprojekt beitragen wollen. Die gesamte, von allen Gruppenmitgliedern zum gemeinsamen Projekt '
+          'beigetragene Geldsumme wird verdoppelt und in gleicher Höhe unter den 4 Gruppenmitgliedern aufgeteilt.\n'
+          'Entsprechend bekommt jedes Gruppenmitglied pro 2€, die zu dem gemeinsamen Projekt beigetragen worden sind, '
+          '1€ ausgezahlt.\nWenn Jede*r seine gesamten 4,- € zu dem gemeinsamen Projekt beiträgt, wird das Geld von '
+          'allen Gruppenmitgliedern verdoppelt: Jede*r von Ihnen verdient dann 8,- €.',
+          'Wenn alle anderen Gruppenmitglieder 4,- € beitragen, aber Sie behalten Ihre 4,- €, verdienen Sie 10,- €, '
+          'während die anderen nur 6,- € erhalten.\nWenn jedoch Sie als einzige*r 4,- € beitragen und die anderen '
+          'Gruppenmitglieder behalten Ihre 4,- €, verdienen Sie nur 2,- €, während die anderen 6,- € erhalten.',
+          'Die anderen Personen sind REAL und werden tatsächlich eine Entscheidung treffen, die sich auf Ihren '
+          'Auszahlungsbetrag auswirkt (im Falle, dass diese Interaktion für Ihre Auszahlung ausgewählt wird).',
+          'Szenario 1: Wenn jeder seine gesamten 4,- € zu dem gemeinsamen Projekt beiträgt, wird das Geld von allen '
+          'Gruppenmitgliedern verdoppelt: Jeder von Ihnen verdient 8,- €.',
+          'Szenario 2: Wenn alle anderen Gruppenmitglieder 4,- € beitragen, aber Sie Ihre 4,- € behalten, verdienen '
+          'Sie 10,- €, während die anderen nur 6,- € erhalten.',
+          'Szenario 3: Wenn jedoch Sie als einziger 4,- € beitragen und die anderen Gruppenmitglieder behalten Ihre '
+          '4,- €, verdienen Sie nur 2,- €, während die anderen 6,- € erhalten.']
+T1_COMPREHENSION = {
+    'compr_1': 'Bitte beantworten Sie folgende Fragen: Wie viel müssen Sie beitragen (in Cent), um die höchste '
+               'Auszahlung für die gesamte Gruppe zu erreichen?',
+    'compr_2': 'Bitte beantworten Sie folgende Fragen: Wie viel müssen Sie beitragen (in Cent), um Ihr persönliches '
+               'Einkommen zu maximieren?'}
+T1_CORRECT = {'compr_1': 400, 'compr_2': 0}
+T1_CONTRIBUTION = ('Nun folgt die eigentliche Entscheidung.\n\nBitte geben Sie die Höhe des Betrags an (in '
+                   '10-Cent-Schritten – 0, 10, 20, 30, ... 390, 400 Cent), den Sie beisteuern wollen:')
+T1_PART_B = ['Nun folgt Teil B der Entscheidungssituation.',
+             'Im Folgenden sehen Sie mögliche Beiträge, die Ihre Gruppenmitglieder im Durchschnitt zum Gruppenprojekt '
+             'beigetragen haben können. Bitte geben Sie die Höhe des Betrags an (in 10-Cent-Schritten - 0, 10, 20, '
+             '30, ... 390, 400 Cent), den Sie beisteuern würden, wenn der jeweilige Betrag tatsächlich dem '
+             'durchschnittlichen Beitrag Ihrer Gruppenmitglieder entsprechen würde. D.h. Sie geben an, wie viel Sie '
+             'beitragen möchten, wenn Ihre Gruppenmitglieder durchschnittlich 0, 20, 40, ... 400 Cent beigetragen '
+             'haben.',
+             'Nachdem alle Gruppenmitglieder ihre Entscheidung getroffen haben, wird eine Person in der Gruppe '
+             'zufällig ausgewählt und der Durchschnitt der Beiträge der anderen Gruppenmitglieder berechnet. Die '
+             'ausgewählte Person trägt den Betrag zum Gruppenprojekt bei, den sie für das Feld, das dem '
+             'Durchschnittswert am nächsten kommt, angegeben hat. Im Falle, dass z.B. Ihre Gruppenmitglieder in Teil A '
+             'durchschnittlich 80 Cent beigetragen haben, wird der Betrag für die Person auszahlungsrelevant, den Sie '
+             'in Teil B in das Feld „80 Cent“ eingegeben hat.',
+             'Bitte geben Sie den Betrag an, den Sie beitragen möchten, wenn Ihre Gruppenmitglieder durchschnittlich '
+             'den darüberstehenden Betrag beisteuern würden.']
+T1_SERIOUSNESS = {
+    'effort': 'Damit ist diese Studie weitestgehend abgeschlossen, vielen Dank! Im Folgenden bitten wir Sie, uns noch '
+              'folgende, kurze Fragen zu beantworten: Für den Erfolg unserer Untersuchung ist es entscheidend, dass sie '
+              'nur Angaben von Menschen enthält, die der Studie ihre volle Aufmerksamkeit gewidmet haben. Andernfalls '
+              'könnten jahrelange Anstrengungen (von Wissenschaftler*innen und die Zeit anderer Teilnehmer*innen) '
+              'umsonst gewesen sein. Sie bekommen auf jeden Fall Ihre Auszahlung, egal wie Sie im Folgenden antworten. '
+              'Bitte teilen Sie uns daher ehrlich mit, wie viel Mühe Sie sich bei der Bearbeitung dieser Studie gegeben '
+              'haben. Ich habe mir ... Mühe bei der Bearbeitung gegeben.',
+    'attention': 'Außerdem gibt es bei der Bearbeitung von Studien oft Ablenkungen (andere Menschen, Fernsehen, Musik, '
+                 'etc.). Bitte geben Sie an, wie viel Aufmerksamkeit Sie der Studie gewidmet haben. Nochmals, Sie '
+                 'bekommen auf jeden Fall Ihre Auszahlung. Vielen Dank für Ihre Ehrlichkeit! Ich habe dieser Studie '
+                 '... Aufmerksamkeit gewidmet.',
+    'use_data': 'Ganz ehrlich, sollten wir Ihre Daten bei der Analyse unserer Studie verwenden? Die Antwort beeinflusst '
+                'nicht Ihre Auszahlung!'}
+# Errors on the screens, corrected (rule 5); listed in metadata.
+T1_FIXES = [('Die sendende Person entscheidet aber die Aufteilung von Geldeinheiten für sich selbst und der '
+             'empfangenden Person.',
+             'Die sendende Person entscheidet über die Aufteilung von Geldeinheiten für sich selbst und die '
+             'empfangende Person.'),
+            ('Wenn Jede*r seine', 'Wenn jede*r seine'),
+            ('die anderen Gruppenmitglieder behalten Ihre 4,- €', 'die anderen Gruppenmitglieder behalten ihre 4,- €'),
+            ('den Sie in Teil B in das Feld', 'den sie in Teil B in das Feld')]
+ORDINAL = {1: 'erste', 2: 'zweite'}
+
+
+def t1_fixed(paragraphs):
+    out = []
+    for p in paragraphs:
+        for old, new in T1_FIXES:
+            p = p.replace(old, new)
+        out.append(p)
+    return out
+
+
+def t1_order(rows):
+    """'svo' or 'pgg' first: the decision situation each game number stands for."""
+    return {r['game']: ('svo' if r['stage'] == 'svo' else 'pgg') for r in rows if r['response_order']}
+
+
+def t1_preamble(rows):
+    return T1_WELCOME + T1_INTRO
+
+
+def t1_situation(task, k):
+    """The screens of decision situation k (1 or 2) before its first decision, with the part heading."""
+    if task == 'svo':
+        return [f'Teil {k}', T1_SVO_INTRO.format(ORDINAL[k])] + t1_fixed(T1_SVO)
+    return [f'Teil {k}', T1_PGG_INTRO.format(' erneut' if k == 2 else '')] + t1_fixed(T1_PGG)
+
+
+def t1_before(event, previous, rows):
+    if previous is None or previous['game'] != event['game']:
+        return t1_situation(t1_order(rows)[event['game']], int(event['game']))
+    if event['stage'] == 'conditional_contribution' and previous['stage'] == 'contribution':
+        return t1_fixed(T1_PART_B)
+    return []
+
+
+t1_before.round_heading = 'Teil {}'
+
+
+def t1_question(row):
+    if row['stage'] == 'svo':
+        k = int(row['question_id'].rsplit('_', 1)[1])
+        return f"{k}. Optionen ({SVO_ROWS[0]} / {SVO_ROWS[1]}): {', '.join(SVO_ITEMS[k - 1])}."
+    if row['stage'] == 'contribution':
+        return T1_CONTRIBUTION
+    return f"{row['question_id'].rsplit('_', 1)[1]} Cent"
+
+
+T1_SENTENCES = {'svo': lambda r: f"Sie wählen {shared.mark(r['response'])}.",
+                'contribution': lambda r: f"Ihre Antwort: {shared.mark(r['response'])} Cent.",
+                'conditional_contribution': lambda r: f"Ihre Antwort: {shared.mark(r['response'])} Cent."}
+
+
+def t1_validate(rows):
+    game = [r for r in rows if r['response_order']]
+    by_game = {}
+    for r in game:
+        by_game.setdefault(r['game'], []).append(r['stage'])
+    expected = {'svo': ['svo'] * 15, 'pgg': ['contribution'] + ['conditional_contribution'] * 21}
+    order = t1_order(rows)
+    if sorted(by_game) != ['1', '2'] or sorted(order.values()) != ['pgg', 'svo']:
+        raise ValueError('Two decision situations, numbered 1 and 2')
+    for g, stages in by_game.items():
+        if stages != expected[order[g]]:
+            raise ValueError(f'Decision situation {g}: {stages}')
+    for r in game:
+        if r['stage'] == 'svo':
+            if r['response'] not in SVO_ITEMS[int(r['question_id'].rsplit('_', 1)[1]) - 1]:
+                raise ValueError('SVO choice not among the item options')
+        elif int(r['response']) % 10 or not 0 <= int(r['response']) <= 400:
+            raise ValueError('Contributions from 0 to 400 cents in steps of 10')
+
+
+def t1_source():
+    with T1_DATA.open(encoding='utf-8', newline='') as stream:
+        return {f"ON_{int(r['row']):04d}": r for r in csv.DictReader(stream)}
+
+
+T1_SOURCE = t1_source()
+with (HERE / 'original_data' / 'T2_lab_data.csv').open(encoding='utf-8', newline='') as _stream:
+    LAB_RECORDS = {f"NG_{int(r['row']):03d}" for r in csv.DictReader(_stream) if r['last_page'] == 'Endpage'}
+# The lab record of the same person, where the personal code matched and that person has a lab record.
+LAB_ID = {pid: f"NG_{int(r['lab_row']):03d}" for pid, r in T1_SOURCE.items()
+          if r['lab_row'] and f"NG_{int(r['lab_row']):03d}" in LAB_RECORDS}
+PAID = {'SVO': 'SVO Slider Measure', 'Conditional_Cooperation': 'public goods game'}
+ONLINE_ID = {lab: online for online, lab in LAB_ID.items()}
+
+
+def t1_fields(rows):
+    comprehension = {r['question_id']: {'question': T1_COMPREHENSION[r['question_id']],
+                                        'answers': [a for a in r['response'].split(' | ') if a],
+                                        'correct': T1_CORRECT[r['question_id']]}
+                     for r in rows if r['stage'] == 'comprehension'}
+    return {'comprehension': comprehension,
+            'seriousness_check': [shared.item(r) for r in rows if r['stage'] == 'questionnaire']}
+
+
+def t1_metadata(rows):
+    order = t1_order(rows)
+    pgg_first = order['1'] == 'pgg'
+    source = T1_SOURCE[rows[0]['participant_id']]
+    return {'session_designation': 'online part (T1) of a two-part study; the lab part (T2) is in exp1 (NG_ records)',
+            'lab_part_participant_id': LAB_ID.get(rows[0]['participant_id']),
+            'block_order': source['task_order'].replace('hex', 'HEXACO').replace('rec', 'reciprocity scale')
+                           .replace('sm', 'public goods game').replace('svo', 'SVO').replace(',', ', '),
+            'paid_decision_situation': PAID[source['Auszahlung']],
+            'text_contents': 'welcome, overview, then the two decision situations in the order shown: the SVO Slider '
+                             'Measure (15 allocations) and the public goods game (Teil A: contribution; Teil B: '
+                             'contribution for each average contribution of the others, 0 to 400 cents)',
+            'language': 'de', 'incentive_type': 'real (one of the two decision situations paid; cents)',
+            'supervised_targets': '15 SVO allocations, the contribution, 21 conditional contributions',
+            'screens_source': 'screenshots of the original online study sent by Dorothee Mischkowski (7 December 2026)',
+            'inferred_text': (['"Es folgt nun die zweite der beiden Entscheidungssituationen." (the screenshot shows '
+                               '"erste", taken with the SVO first)',
+                               '"Im nun folgenden Teil der Studie bitten wir Sie, einige Entscheidungen zu treffen." '
+                               'without "erneut" (the screenshot was taken with the public goods game second)']
+                              if pgg_first else []),
+            'omissions': ['consent, data protection and personal-code pages',
+                          'the HEXACO personality inventory and the reciprocity scale, their introduction pages '
+                          '(answers not included)',
+                          'the SVO example slider picture (its allocation, 45/50, is in the text above it)',
+                          'the line announcing the scenario pictures, and the pictures',
+                          'the comprehension questions, up to three tries (field comprehension)',
+                          'the seriousness check (field seriousness_check), the debriefing and the free-text comment'],
+            'headings_note': '"Teil 1" and "Teil 2" mark the two decision situations; "Teil A" and "Teil B" are the '
+                             'screens\' own names for the two steps of the public goods game',
+            'worded_by_us': ['each SVO slider written "1. Optionen (Sie erhalten / Die andere Person erhält): '
+                             '595/595, ..." with the item number added',
+                             '"Sie wählen <<595/532>>." for each SVO slider',
+                             '"Ihre Antwort: <<400>> Cent." after the contribution field',
+                             'each strategy-method field as its label ("80 Cent") and "Ihre Antwort: <<80>> Cent."'],
+            'corrected_on_screen': [f'{old} -> {new}' for old, new in T1_FIXES],
+            'data_redistribution_permission': 'OSF project sx5b2 (public); screenshots sent by the first author for '
+                                              'inclusion (7 December 2026)'}
+
+
+STUDY_T1 = shared.Study(experiment=EXPERIMENT, preamble=t1_preamble, before=t1_before, sentences=T1_SENTENCES,
+                        question=t1_question, question_sep={'svo': ' ', 'contribution': '\n\n',
+                                                            'conditional_contribution': '\n'},
+                        validate=t1_validate, fields=t1_fields, metadata=t1_metadata)
+
+
 def build_records():
-    return shared.build(HERE / 'processed_data' / 'exp1.csv', lambda rows: STUDY)
+    return (shared.build(HERE / 'processed_data' / 'exp1.csv', lambda rows: STUDY)
+            + shared.build(HERE / 'processed_data' / 'exp2.csv', lambda rows: STUDY_T1))
 
 
 def generate():

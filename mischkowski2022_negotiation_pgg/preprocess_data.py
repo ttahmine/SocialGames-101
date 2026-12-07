@@ -11,6 +11,12 @@ contribution (cents of 800), T1_payoff / T2_payoff (cents), comprehension answer
 (sim_*). <game>.1.group.*: num_negotiators, lowest_proposal, total_contribution, individual_share.
 proposals.csv: every proposal sent in the three-minute negotiation, in the order the server wrote them (column
 line); time has whole seconds only, so the file order decides ties.
+
+T1_online_data.csv: the online part (T1), one row per person who reached the debriefing of the main session (287),
+written to processed_data/exp2.csv. task_order is the random order of the four blocks; the two decision situations
+(svo, sm = public goods game) become game 1 and game 2 in that order. svo_choice_k is the chosen position (1-9) on
+slider k; contribution and cond_coop_<average> are cents of 400 (steps of 10); compr_check_<try>_<question> are the
+comprehension answers (correct: 400 and 0).
 """
 import csv
 import hashlib
@@ -141,6 +147,50 @@ def build():
     return rows
 
 
+def build_t1():
+    rows = []
+    for src in read('T1_online_data.csv'):
+        person = {'participant_id': f'ON_{int(src["row"]):04d}', 'session_id': 'T1', 'session_status': 'complete'}
+        order = 0
+
+        def row(stage, qid, response, game='', response_set=''):
+            nonlocal order
+            out = {f: '' for f in S.FIELDS}
+            out.update(person, stage=stage, question_id=qid, response=response, response_set=response_set, game=game)
+            if game:
+                out['response_order'] = str(order)
+                order += 1
+            rows.append(out)
+
+        tasks = [t for t in src['task_order'].split(',') if t in ('svo', 'sm')]
+        for k, task in enumerate(tasks, 1):
+            if task == 'svo':
+                ego = 0
+                for item in range(1, 16):
+                    choice = int(src[f'svo_choice_{item}'])
+                    options = S.SVO_ITEMS[item - 1]
+                    row('svo', f'svo_item_{item}', options[choice - 1], game=str(k), response_set=' | '.join(options))
+                    ego += int(options[choice - 1].split('/')[0]) if item <= 6 else 0
+                assert ego == int(src['svo_tot_ego']), src['row']
+            else:
+                for q, correct in ((1, 400), (2, 0)):
+                    answers = [number(src[f'compr_check_{t}_{q}']) for t in ('1st', '2nd', '3rd')]
+                    row('comprehension', f'compr_{q}', ' | '.join(answers), response_set=f'correct={correct}')
+                row('contribution', 'contribution', number(src['contribution']), game=str(k),
+                    response_set='0 to 400 cents in steps of 10')
+                for average in range(0, 401, 20):
+                    row('conditional_contribution', f'cond_coop_{average}', number(src[f'cond_coop_{average}']),
+                        game=str(k), response_set='0 to 400 cents in steps of 10')
+        for item, labels in (('effort', EFFORT), ('attention', ATTENTION)):
+            value = src[item]
+            row('questionnaire', item, labels[int(value) - 1] if value not in ('', 'NA') else '',
+                response_set=' | '.join(labels))
+            rows[-1]['question'] = S.T1_SERIOUSNESS[item]
+        row('questionnaire', 'use_data', {'1': 'Ja', '0': 'Nein'}.get(src['use_data'], ''), response_set='Ja | Nein')
+        rows[-1]['question'] = S.T1_SERIOUSNESS['use_data']
+    return rows
+
+
 def write(path, rows):
     fields = [f for f in S.FIELDS if any(r[f] for r in rows)]
     with path.open('w', encoding='utf-8', newline='') as stream:
@@ -155,6 +205,8 @@ def preprocess():
     (HERE / 'processed_data').mkdir(exist_ok=True)
     rows = build()
     write(HERE / 'processed_data' / 'exp1.csv', rows)
+    online = build_t1()
+    write(HERE / 'processed_data' / 'exp2.csv', online)
     S.generate()
     before = (HERE / 'prompts.jsonl.zip').read_bytes()
     S.generate()
@@ -162,8 +214,20 @@ def preprocess():
     payload = zipfile.ZipFile(HERE / 'prompts.jsonl.zip').read('prompts.jsonl')
     records = [json.loads(line) for line in payload.decode('utf-8').splitlines()]
     source = {f'NG_{int(r["row"]):03d}': r for r in read('T2_lab_data.csv')}
+    online_source = {f'ON_{int(r["row"]):04d}': r for r in read('T1_online_data.csv')}
     chat = proposals()
     for rec in records:
+        if rec['participant_id'].startswith('ON_'):
+            src = online_source[rec['participant_id']]
+            expected = []
+            for task in [t for t in src['task_order'].split(',') if t in ('svo', 'sm')]:
+                if task == 'svo':
+                    expected += [S.SVO_ITEMS[k - 1][int(src[f'svo_choice_{k}']) - 1] for k in range(1, 16)]
+                else:
+                    expected += [number(src['contribution'])] + [number(src[f'cond_coop_{a}']) for a in range(0, 401, 20)]
+            assert S.shared.MARK.findall(rec['text']) == expected, rec['participant_id']
+            assert rec['text'].index('Teil 1') < rec['text'].index('Teil 2'), rec['participant_id']
+            continue
         src = source[rec['participant_id']]
         g = src['treatment']
         p = lambda name: src[f'{g}.1.player.{name}']
@@ -181,7 +245,7 @@ def preprocess():
         assert S.shared.MARK.findall(rec['text']) == expected, rec['participant_id']
         assert [m.get('guess', False) for m in rec['event_meta']] == flags, rec['participant_id']
     print(json.dumps({'status': 'passed', 'participants': len(records),
-                      'decisions': sum(1 for r in rows if r['response_order']),
+                      'decisions': sum(1 for r in rows + online if r['response_order']),
                       'marked_responses': sum(len(r['event_meta']) for r in records),
                       'archive_reproduces_byte_identical': True,
                       'jsonl_sha256': hashlib.sha256(payload).hexdigest()}, indent=2))

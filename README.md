@@ -6,8 +6,8 @@ in the same format. Each participant's session is also written out in plain
 language, so the data can be used to train and test language models of human
 decisions.
 
-**Current coverage:** 64 experiments from 25 studies, 34,060 participants and
-192,400 allocation decisions and 22,544 recorded punishment responses.
+**Current coverage:** 65 experiments from 25 studies, 34,347 participants and
+203,019 allocation decisions and 22,544 recorded punishment responses.
 
 ## Datasets
 
@@ -44,6 +44,7 @@ decisions.
 | [columbus2019_situational_affordances](columbus2019_situational_affordances/) | Prisoner's dilemma with 10€ (transfers doubled), framed as a stock market or community game, one transfer and eleven conditional transfers; online (German, Study 2) | None | 1,000 | 12,000 |
 | [boehm2024_altruism_parochialism](boehm2024_altruism_parochialism/) | Individual and group SVO sliders, then an intergroup game (10 points: keep, own team, or own team at the other team's cost), Democrats vs Republicans (Study 3, English); group and individual SVO sliders with groups the participant identifies with (Study 5, English); the same sliders and a one-project intergroup game with Schalke and Dortmund fans (Study 2, German); group and individual SVO sliders and ten between-group items with business and engineering students (Study 1, first wave, German) | Study 3: individual SVO partner unknown or own party; Studies 2, 3 and 5: group or individual SVO tasks first | 1,175 | 21,232 |
 | [mischkowski2022_negotiation_pgg](mischkowski2022_negotiation_pgg/) | Public goods game in groups of four (800 cents each, doubled) after an optional three-minute negotiation of minimum contributions, with a guess how many others join; German lab study (German, lab part of a two-part study) | Common commitment (the lowest proposal binds every negotiator) vs. individual commitments | 248 | 1,353 |
+| [mischkowski2022_negotiation_pgg](mischkowski2022_negotiation_pgg/) | SVO Slider Measure (15 items) and a one-shot public goods game in groups of four (400 cents each, doubled) with a contribution for each average contribution of the others (strategy method); German online study (German, online part of the same two-part study) | None; the two tasks in random order | 287 | 10,619 |
 
 Each folder's README gives the citation, the design and any limitations.
 
@@ -380,7 +381,7 @@ materials also keep the terms below:
 | `thielmann2020_prosocial_personality`: de-identified wave-6 extract of the PPP data; Items & Materials and data-cleaning overview (OSF project [m2abp](https://osf.io/m2abp/), CC BY 4.0) | Data shared by the data owner (Isabel Thielmann) for this project, with permission to share. The panel pseudonym and all other waves' columns were removed |
 | `thielmann2016_trust_norms` (OSF [7zp4v](https://osf.io/7zp4v/)), `thielmann2016_trust_anonymity` (OSF [h7p5t](https://osf.io/h7p5t/)), `nielsen2020_humans_computers` (OSF [hav5c](https://osf.io/hav5c/)), `thielmann2017_seeing_is_knowing` (OSF [m35b8](https://osf.io/m35b8/)), `hilbig2024_dark_games` (OSF [5vjws](https://osf.io/5vjws/)): data, materials, processed files | CC BY 4.0 (the OSF projects' license). In `nielsen2020_humans_computers`, time stamps, response ids and free-text answers were removed from the data |
 | `columbus2021_parochial_reciprocity` (OSF [f74be](https://osf.io/f74be/)), `columbus2023_outgroup_harm` (OSF [5d642](https://osf.io/5d642/)), `columbus2019_situational_affordances` (OSF [br8kf](https://osf.io/br8kf/)), `boehm2024_altruism_parochialism` (OSF [rg6vy](https://osf.io/rg6vy/)), `hilbig2016_forgiveness_retaliation` (OSF [ntmhv](https://osf.io/ntmhv/)): data, Qualtrics files, survey files, processed files | Shared with the data owners' permission; public, no license specified. Time stamps, response ids and empty identity columns were removed from the data |
-| `mischkowski2022_negotiation_pgg` (OSF [sx5b2](https://osf.io/sx5b2/)): de-identified lab data, negotiation proposals, oTree templates sent by the authors, processed files | Shared with the data owners' permission. Names, chat text and clock times were removed from the data |
+| `mischkowski2022_negotiation_pgg` (OSF [sx5b2](https://osf.io/sx5b2/)): de-identified online and lab data, negotiation proposals, oTree templates and screenshots sent by the authors, processed files | Shared with the data owners' permission. Names, chat text and clock times were removed from the data |
 | Article PDFs | Not included; publisher terms apply |
 | Raw exports with participant identifiers | Not included |
 
