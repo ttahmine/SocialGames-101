@@ -20,7 +20,8 @@ import zipfile
 import generate_prompts as S
 
 HERE = Path(__file__).resolve().parent
-SOURCE = {'exp1': 'BGRT gSVO Data Study 3.csv', 'exp2': 'BGRT gSVO Data Study 5.csv'}
+SOURCE = {'exp1': 'BGRT gSVO Data Study 3.csv', 'exp2': 'BGRT gSVO Data Study 5.csv', 'exp3': 'BGRT gSVO Data Study 2.csv',
+          'exp4': 'BGRT gSVO Data Study 1.csv'}
 LETTER = {'ABORTION': 'C', 'DIET': 'D', 'GENDER': 'G', 'POLITICS': 'P', 'RELIGION': 'R'}
 FIRST = {'PROCHOICE', 'NOMEAT', 'WOMEN', 'DEMOCRATS', 'CHRISTIANS'}
 # MeasureOrder -> the four tasks (kind, HIGH or LOW pairing)
@@ -34,6 +35,9 @@ ORDER = {'1': [('isvo', 'HIGH'), ('isvo', 'LOW'), ('gsvo', 'LOW'), ('gsvo', 'HIG
          '8': [('gsvo', 'LOW'), ('gsvo', 'HIGH'), ('isvo', 'LOW'), ('isvo', 'HIGH')]}
 ANGLE = {'gsvo': 'gSVO', 'isvo': 'iSVO'}
 GENDER5 = {'1': 'female', '2': 'male'}
+EDUCATION1 = {'high school': 'High school', 'college/university': 'College/university', 'other': 'Other'}
+EDUCATION2 = {'college/university': 'College/university', 'Abitur': 'Abitur', 'Realschule': 'Realschule',
+              'Hauptschule': 'Hauptschule', 'other': 'Other'}
 
 
 def read(exp):
@@ -97,6 +101,87 @@ def build3():
     return rows
 
 
+def build2():
+    """Study 2 (football fans, German): svo_order 1 = individual SVO first, 2 = group SVO first; ipd_pool = points
+    invested in the project, the rest of 10 kept."""
+    rows = []
+    for line, src in enumerate(read('exp3'), 1):
+        if src['filter'] != '1':
+            continue
+        own, other = S.CLUB[src['fan']][1], S.CLUB[S.OTHER_CLUB[src['fan']]][1]
+        kinds = {'1': ['isvo', 'gsvo'], '2': ['gsvo', 'isvo']}[src['svo_order']]
+        person = dict(participant_id=f'BG2_{line:04d}', session_status='complete',
+                      age=src['age'] if src['age'].isdigit() else '',
+                      gender=src['gender'] if src['gender'] in ('male', 'female') else '',
+                      education=EDUCATION2.get(src['education'], ''))
+        order = 0
+        for k, kind in enumerate(kinds, 1):
+            prefix = 'i' if kind == 'isvo' else 'g'
+            positions = [int(src[f'{prefix}_svo{j}']) for j in range(1, 7)]
+            offset = 0 if kind == 'isvo' else 1
+            assert abs(angle(positions) - float(src[f'{prefix}_svo'].replace(',', '.')) - offset) < 1e-6
+            partner = f'partner_1_type_1={own}; partner_2_type_1={other}' if kind == 'gsvo' else ''
+            for j, position in enumerate(positions, 1):
+                options = [f'{a}/{b}' for a, b in S.SVO_ITEMS[j - 1]]
+                row = {f: '' for f in S.FIELDS}
+                row.update(person, role='allocator' if kind == 'gsvo' else 'sender', game=str(k), stage=kind,
+                           round=str(j), response_order=str(order), partner_type=partner,
+                           question_id=f'{prefix}_svo{j}', question=S.s2_svo_question(kind, j, src['fan'], k),
+                           response_set=' | '.join(options), response=options[position - 1])
+                rows.append(row)
+                order += 1
+        pool = int(src['ipd_pool'])
+        assert 0 <= pool <= 10
+        row = {f: '' for f in S.FIELDS}
+        row.update(person, role='team member', game='3', stage='allocation', response_order=str(order),
+                   partner_type=f'partner_1_type_1={own}; partner_2_type_1={other}', question_id='ipd_pool',
+                   question=S.fill(S.S2_DECISION, **S.s2_names(src['fan'])),
+                   response_set='0 to 10 points per option, sum 10', response=f'account_1={10 - pool}; account_2={pool}')
+        rows.append(row)
+    return rows
+
+
+def build1():
+    """Study 1, first wave (students of business = SOWI and engineering = ING, German). Kept: filter_t1 = 1 and the
+    group SVO first (svo_order_t1 = 'G-SVO first', the only order the screenshots show). g_svoK_t1, i_svoK_t1:
+    slider positions 1-9; sevenO1-10: the orientation chosen in each task-3 item."""
+    rows = []
+    for line, src in enumerate(read('exp4'), 1):
+        if src['filter_t1'] != '1' or src['svo_order_t1'] != 'G-SVO first':
+            continue
+        own, other = S.S1_FIELD[src['studies']][0], S.S1_FIELD[S.S1_OTHER[src['studies']]][0]
+        person = dict(participant_id=f'BG1_{line:04d}', session_status='complete',
+                      age=src['age'] if src['age'].isdigit() else '',
+                      gender=src['gender'] if src['gender'] in ('male', 'female') else '',
+                      education=EDUCATION1.get(src['education'], ''))
+        pair = f'partner_1_type_1={own}; partner_2_type_1={other}'
+        order = 0
+        for k, kind in enumerate(['gsvo', 'isvo'], 1):
+            prefix = 'i' if kind == 'isvo' else 'g'
+            positions = [int(src[f'{prefix}_svo{j}_t1']) for j in range(1, 7)]
+            offset = 0 if kind == 'isvo' else 1
+            assert abs(angle(positions) - float(src[f'{prefix}_svo_t1'].replace(',', '.')) - offset) < 1e-6, line
+            for j, position in enumerate(positions, 1):
+                options = [f'{a}/{b}' for a, b in S.SVO_ITEMS[j - 1]]
+                row = {f: '' for f in S.FIELDS}
+                row.update(person, role='allocator' if kind == 'gsvo' else 'sender', game=str(k), stage=kind,
+                           round=str(j), response_order=str(order), partner_type=pair if kind == 'gsvo' else '',
+                           question_id=f'{prefix}_svo{j}_t1', question=S.s1_question(kind, j, src['studies'], k),
+                           response_set=' | '.join(options), response=options[position - 1])
+                rows.append(row)
+                order += 1
+        for j in range(1, 11):
+            options = [f'{a}/{b}' for a, b in S.SEVEN_ITEMS[j - 1]]
+            row = {f: '' for f in S.FIELDS}
+            row.update(person, role='allocator', game='3', stage='orientation', round=str(j),
+                       response_order=str(order), partner_type=pair, question_id=f'sevenO{j}',
+                       question=S.s1_question('orientation', j, src['studies'], 3), response_set=' | '.join(options),
+                       response='{}/{}'.format(*S.orientation_option(j, src[f'sevenO{j}'])))
+            rows.append(row)
+            order += 1
+    return rows
+
+
 def build5():
     rows = []
     for line, src in enumerate(read('exp2'), 1):
@@ -137,7 +222,7 @@ def preprocess():
     if not __debug__:
         raise RuntimeError('Verification assertions must remain enabled')
     (HERE / 'processed_data').mkdir(exist_ok=True)
-    built = {'exp1': build3(), 'exp2': build5()}
+    built = {'exp1': build3(), 'exp2': build5(), 'exp3': build2(), 'exp4': build1()}
     for exp, rows in built.items():
         write(HERE / 'processed_data' / f'{exp}.csv', rows)
     S.generate()
@@ -146,12 +231,28 @@ def preprocess():
     assert (HERE / 'prompts.jsonl.zip').read_bytes() == before, 'Archive does not reproduce'
     payload = zipfile.ZipFile(HERE / 'prompts.jsonl.zip').read('prompts.jsonl')
     records = [json.loads(line) for line in payload.decode('utf-8').splitlines()]
-    source = {'BG3': read('exp1'), 'BG5': read('exp2')}
+    source = {'BG3': read('exp1'), 'BG5': read('exp2'), 'BG2': read('exp3'), 'BG1': read('exp4')}
     for rec in records:
         prefix, number = rec['participant_id'].split('_')
         src = source[prefix][int(number) - 1]
         found = S.shared.MARK.findall(rec['text'])
-        if prefix == 'BG3':
+        if prefix == 'BG1':
+            expected = ['{}/{}'.format(*S.SVO_ITEMS[j - 1][int(src[f'{p}_svo{j}_t1']) - 1]) for p in 'gi'
+                        for j in range(1, 7)]
+            expected += ['{}/{}'.format(*S.orientation_option(j, src[f'sevenO{j}'])) for j in range(1, 11)]
+            assert found == expected, rec['participant_id']
+            own = S.S1_FIELD[src['studies']][0]
+            assert f'Mitglieder der Gruppe {own}.' in rec['text'], rec['participant_id']
+        elif prefix == 'BG2':
+            pool = int(src['ipd_pool'])
+            kinds = ['i', 'g'] if src['svo_order'] == '1' else ['g', 'i']
+            expected = ['{}/{}'.format(*S.SVO_ITEMS[j - 1][int(src[f'{p}_svo{j}']) - 1]) for p in kinds
+                        for j in range(1, 7)]
+            assert found == expected + [str(10 - pool), str(pool)], rec['participant_id']
+            own = S.CLUB[src['fan']][1]
+            assert f'Mitglieder der {own} Fans' in rec['text'], rec['participant_id']
+            assert '"weiter"' not in rec['text'].lower(), rec['participant_id']
+        elif prefix == 'BG3':
             a, b = int(src['ipd_poolA']), int(src['ipd_poolB'])
             kinds = ['i', 'g'] if src['svo_order'] == 'I-SVO first' else ['g', 'i']
             expected = ['{}/{}'.format(*S.SVO_ITEMS[j - 1][int(src[f'{p}_svo{j}']) - 1]) for p in kinds

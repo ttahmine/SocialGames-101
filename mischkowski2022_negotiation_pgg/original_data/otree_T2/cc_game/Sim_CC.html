@@ -1,0 +1,252 @@
+{{ block style }}
+
+<style>
+    .error {
+        display: none;
+        text-align: center;
+        margin: 5px;
+        padding: 20px;
+        color: red;
+        font-weight: bold;
+        background-color: rgb(230,230,230);
+        border: 1px solid grey;
+    }
+    tr:nth-child(even) {background-color: #f2f2f2;}
+</style>
+
+{{ endblock }}
+
+{{ block content }}
+
+<html>
+    <body>
+        <p>
+            Sie haben hier die Möglichkeit, hypothetische Verhandlungs-Ergebnisse und Gruppenprojekt-Beiträge
+            auszuprobieren, um sich näher mit den Regeln und Möglichkeiten der Verhandlung vertraut zu machen.<br>
+            Sie können Verhandlungsteilnahme, vorgeschlagene Verpflichtungen und Beiträge der Gruppenmitglieder
+            beliebig variieren. So können Sie die Auswirkungen auf die Auszahlungen beobachten. Verpflichtungen und
+            Beiträge werden in <b>Cent</b> – nicht in € - angegeben, dabei sind in 10-Cent-Abständen alle Beträge
+            zwischen 0 und 800 zulässig (also 0, 10, 20, 30, … 790, 800).
+        </p>
+
+        <table class="table" style="width:650px">
+            <tr>
+                <th> </th>
+                <th> <b>Teilnahme</b> </th>
+                <th> <b>Verpflichtung</b> </th>
+                <th> <b>Beitrag</b> </th>
+                <th> <b>Auszahlung</b> </th>
+            </tr>
+            <tr>
+                <th> Person A </th>
+                <th> {{ form.sim_a_participation }} </th>
+                <th> {{ form.sim_a_commitment }} </th>
+                <th> {{ form.sim_a_contribution }}</th>
+                <th id="payoff_player_a"></th>
+            </tr>
+            <tr>
+                <th> Person B </th>
+                <th> {{ form.sim_b_participation }} </th>
+                <th>  {{ form.sim_b_commitment }} </th>
+                <th> {{ form.sim_b_contribution }}</th>
+                <th id="payoff_player_b"></th>
+            </tr>
+            <tr>
+                <th> Person C </th>
+                <th> {{ form.sim_c_participation }} </th>
+                <th> {{ form.sim_c_commitment }} </th>
+                <th> {{ form.sim_c_contribution }}</th>
+                <th id="payoff_player_c"></th>
+            </tr>
+            <tr>
+                <th> Person D </th>
+                <th> {{ form.sim_d_participation }} </th>
+                <th> {{ form.sim_d_commitment }} </th>
+                <th> {{ form.sim_d_contribution }}</th>
+                <th id="payoff_player_d"></th>
+            </tr>
+        </table>
+
+        <div class="error" id="format_error">
+            Bitte achten Sie darauf, dass nur durch 10 teilbare Cent-Beträge zulässig sind!
+        </div>
+
+        <div class="error" id="range_error">
+            Bitte achten Sie darauf, dass alle Personen, die an der Verhandlung teilnehmen, mindestens so viel ins gemeinsame Gruppenprojekt investieren müssen, wie die niedrigste Mindestinvestition vorgibt!
+        </div>
+
+        <p id="test"></p>
+
+        <table class="table" style="width: 300px">
+            <tr>
+                <th> Summe der Beiträge </th>
+                <th> Verdopplung der Beiträge </th>
+            </tr>
+            <tr style="background-color: lightgray">
+                <th id="sum"></th>
+                <th id="sum_doubled"></th>
+            </tr>
+        </table>
+
+        <br><br>
+
+        {{ next_button }}
+
+    </body>
+</html>
+
+{{ endblock }}
+
+{{ block scripts }}
+
+<script>
+
+    function contribution_in_range() {
+        if(forminputs.sim_a_participation.value == 1 && contribution_a < lowest_commitment)
+            return false;
+        if(forminputs.sim_b_participation.value == 1 && contribution_b < lowest_commitment)
+            return false;
+        if(forminputs.sim_c_participation.value == 1 && contribution_c < lowest_commitment)
+            return false;
+        if(forminputs.sim_d_participation.value == 1 && contribution_d < lowest_commitment)
+            return false;
+        return true;
+    }
+
+    function format_correct() {
+        if(contribution_a % 10 != 0)
+            return false;
+        if(contribution_b % 10 != 0)
+            return false;
+        if(contribution_c % 10 != 0)
+            return false;
+        if(contribution_d % 10 != 0)
+            return false;
+        if(forminputs.sim_a_commitment.value != "" && parseInt(forminputs.sim_a_commitment.value) % 10 != 0)
+            return false;
+        return true;
+    }
+
+    function aktualisieren() {
+        payoff_a = 0;
+        payoff_b = 0;
+        payoff_c = 0;
+        payoff_d = 0;
+
+        lowest_commitment = "";
+
+        forminputs.sim_a_contribution.value = Math.max(Math.min(parseInt(forminputs.sim_a_contribution.value),800),0);
+        forminputs.sim_b_contribution.value = Math.max(Math.min(parseInt(forminputs.sim_b_contribution.value),800),0);
+        forminputs.sim_c_contribution.value = Math.max(Math.min(parseInt(forminputs.sim_c_contribution.value),800),0);
+        forminputs.sim_d_contribution.value = Math.max(Math.min(parseInt(forminputs.sim_d_contribution.value),800),0);
+
+        if(forminputs.sim_a_contribution.value == "")
+            contribution_a = 0;
+        else
+            contribution_a = parseInt(forminputs.sim_a_contribution.value);
+        if(forminputs.sim_b_contribution.value == "")
+            contribution_b = 0;
+        else
+            contribution_b = parseInt(forminputs.sim_b_contribution.value);
+        if(forminputs.sim_c_contribution.value == "")
+            contribution_c = 0;
+        else
+            contribution_c = parseInt(forminputs.sim_c_contribution.value);
+        if(forminputs.sim_d_contribution.value == "")
+            contribution_d = 0;
+        else
+            contribution_d = parseInt(forminputs.sim_d_contribution.value);
+
+        if(forminputs.sim_a_participation.value == 1) {
+            forminputs.sim_a_commitment.disabled = false;
+            forminputs.sim_a_commitment.value = Math.max(Math.min(parseInt(forminputs.sim_a_commitment.value),800),0);
+            commitment_a = forminputs.sim_a_commitment.value;
+        }
+        else {
+            forminputs.sim_a_commitment.disabled = true;
+            forminputs.sim_a_commitment.value = "";
+            commitment_a = 800;
+        }
+        if (forminputs.sim_b_participation.value == 1) {
+            forminputs.sim_b_commitment.disabled = false;
+            forminputs.sim_b_commitment.value = Math.max(Math.min(parseInt(forminputs.sim_b_commitment.value),800),0);
+            commitment_b = forminputs.sim_b_commitment.value;
+        }
+        else {
+            forminputs.sim_b_commitment.disabled = true;
+            forminputs.sim_b_commitment.value = "";
+            commitment_b = 800;
+        }
+        if (forminputs.sim_c_participation.value == 1) {
+            forminputs.sim_c_commitment.disabled = false;
+            forminputs.sim_c_commitment.value = Math.max(Math.min(parseInt(forminputs.sim_c_commitment.value),800),0);
+            commitment_c = forminputs.sim_c_commitment.value;
+        }
+        else {
+            forminputs.sim_c_commitment.disabled = true;
+            forminputs.sim_c_commitment.value = "";
+            commitment_c = 800;
+        }
+        if (forminputs.sim_d_participation.value == 1) {
+            forminputs.sim_d_commitment.disabled = false;
+            forminputs.sim_d_commitment.value = Math.max(Math.min(parseInt(forminputs.sim_d_commitment.value),800),0);
+            commitment_d = forminputs.sim_d_commitment.value;
+        }
+        else {
+            forminputs.sim_d_commitment.disabled = true;
+            forminputs.sim_d_commitment.value = "";
+            commitment_d = 800;
+        }
+
+        lowest_commitment = Math.min(commitment_a,Math.min(commitment_b,Math.min(commitment_c,commitment_d)));
+
+        if(format_correct()) {
+            document.getElementById("format_error").style.display = "none";
+        }
+        else {
+            document.getElementById("format_error").style.display = "block";
+        }
+
+        if(contribution_in_range()) {
+            document.getElementById("range_error").style.display = "none";
+        }
+        else {
+            document.getElementById("range_error").style.display = "block";
+        }
+
+        payoff_a = 800 - contribution_a + (contribution_a + contribution_b + contribution_c + contribution_d) * 0.5
+        payoff_b = 800 - contribution_b + (contribution_a + contribution_b + contribution_c + contribution_d) * 0.5
+        payoff_c = 800 - contribution_c + (contribution_a + contribution_b + contribution_c + contribution_d) * 0.5
+        payoff_d = 800 - contribution_d + (contribution_a + contribution_b + contribution_c + contribution_d) * 0.5
+
+        document.getElementById("payoff_player_a").textContent = payoff_a;
+        document.getElementById("payoff_player_b").textContent = payoff_b;
+        document.getElementById("payoff_player_c").textContent = payoff_c;
+        document.getElementById("payoff_player_d").textContent = payoff_d;
+
+        document.getElementById("sum").textContent = contribution_a + contribution_b + contribution_c + contribution_d;
+        document.getElementById("sum_doubled").textContent = (contribution_a + contribution_b + contribution_c + contribution_d) * 2;
+    }
+
+    window.onload = initPlayer;
+
+    function initPlayer() {
+		forminputs.sim_a_participation.addEventListener("input", aktualisieren);
+		forminputs.sim_a_commitment.addEventListener("input", aktualisieren);
+		forminputs.sim_a_contribution.addEventListener("input", aktualisieren);
+		forminputs.sim_b_participation.addEventListener("input", aktualisieren);
+		forminputs.sim_b_commitment.addEventListener("input", aktualisieren);
+		forminputs.sim_b_contribution.addEventListener("input", aktualisieren);
+		forminputs.sim_c_participation.addEventListener("input", aktualisieren);
+		forminputs.sim_c_commitment.addEventListener("input", aktualisieren);
+		forminputs.sim_c_contribution.addEventListener("input", aktualisieren);
+		forminputs.sim_d_participation.addEventListener("input", aktualisieren);
+		forminputs.sim_d_commitment.addEventListener("input", aktualisieren);
+		forminputs.sim_d_contribution.addEventListener("input", aktualisieren);
+
+		aktualisieren();
+    }
+
+</script>
+
+{{ endblock }}

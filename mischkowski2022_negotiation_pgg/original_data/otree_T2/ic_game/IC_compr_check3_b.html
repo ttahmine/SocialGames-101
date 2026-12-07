@@ -1,0 +1,88 @@
+{{ block styles }}
+    <style>
+        tr:nth-child(even) {background-color: #f2f2f2;}
+    </style>
+
+{{ endblock }}
+{{ block content }}
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<body>
+
+    <div class="w3-container">
+        <p align="right">
+            <button type="button" onclick="document.getElementById('id01').style.display='block'" class="w3-button w3-black">Instruktionen erneut anzeigen</button>
+        </p>
+        <div id="id01" class="w3-modal">
+            <div class="w3-modal-content">
+                <header class="w3-container w3-black">
+                <span onclick="document.getElementById('id01').style.display='none'"
+                class="w3-button w3-display-topright">&times;</span>
+                <h2>Instruktionen</h2>
+                </header>
+                <div style="margin-top: 15px;" class="w3-container">
+                    <p>
+                        Sie haben im Folgenden die Möglichkeit, an einer Verhandlung innerhalb Ihrer Gruppe teilzunehmen. In der
+                        Verhandlung können die Gruppenmitglieder <b>individuelle Verpflichtungen</b> eingehen, die die Beiträge zum
+                        Gruppenprojekt der vier Gruppenmitglieder festlegen. Der Verhandlungsprozess besteht aus drei Stufen: (1)
+                        Teilnahme-Entscheidung, (2) Verhandlung und (3) Verpflichtung. Anschließend folgt der Beitrag ins Gruppenprojekt
+                        und die Auszahlung.
+                        <br> <br>
+                        <u>Teilnahme-Entscheidung:</u> Alle Gruppenmitglieder können sich unabhängig entscheiden, ob sie an der Verhandlung
+                        teilnehmen wollen oder nicht. Wenn Sie sich gegen eine Teilnahme an der Verhandlung entscheiden, haben Sie keine
+                        Möglichkeit sich an der Verhandlung sowie Verpflichtung zu beteiligen oder Informationen über die Verhandlung zu
+                        erhalten. Sie entscheiden unabhängig vom Verhandlungsergebnis, wie viel Sie beitragen möchten. Alle Mitglieder
+                        werden darüber informiert, wer an der Verhandlung teilnimmt. Sie bleiben dabei anonym, z.B. als „Person A“.
+                        <br><br>
+                        <u>Verhandlung:</u> Verhandlungsteilnehmer*innen haben drei Minuten Zeit, Vorschläge für eine Verpflichtung
+                        auszutauschen. Die Verpflichtung spezifiziert einen <b>Mindestbeitrag</b> zwischen 0 und 8€, den Sie bereit sind zum
+                        gemeinsamen Gruppenprojekt beizutragen. Jede*r Verhandlungsteilnehmer*in schlägt individuelle Verpflichtungen vor,
+                        die sich auf den eigenen Beitrag beziehen. Vorschläge sind für alle Verhandlungsteilnehmer*innen sofort sichtbar
+                        und können innerhalb der Verhandlungszeit jederzeit geändert werden.
+                        <br><br>
+                        <u>Verpflichtung:</u> Nach Ablauf der drei Minuten werden die Verhandlungsteilnehmer*innen aufgefordert, unabhängig
+                        voneinander einen letzten Vorschlag zu machen. Jede*r Verhandlungsteilnehmer*in ist danach an den Beitrag, den
+                        er*sie für sich selbst vorgeschlagen hat, gebunden. Das heißt, dass mindestens der Betrag der eigenen,
+                        individuellen Verpflichtung zum Gruppenprojekt beigetragen werden muss. Gruppenmitglieder, die nicht an der
+                        Verhandlung teilnehmen, unterliegen keiner Verpflichtung und können demnach frei entscheiden, wie viel sie
+                        beitragen möchten.
+                        <br>
+                        <img src="{{ static 'bilder/Verlauf_IC.png' }}" width="900px"/>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+<p>
+    Ihre Eingabe war nicht korrekt, dies ist nun <b>Ihre letzte Eingabe-Möglichkeit</b>. Bitte denken Sie noch einmal über
+    Ihre Antwort nach. Wenn Sie Fragen zum Verhandlungsformat haben, können Sie Ihre Hand heben, um die Versuchsleitung
+    zu Ihnen zu bitten. Bitte denken Sie daran, die Beträge in Cent anzugeben.<br><br>
+    Beispiel:<br>
+    Person A und Person D nehmen an der Verhandlung teil – Personnen B und C nicht. Die
+    Verhandlungs-Teilnehmer*innen schlagen folgende Verpflichtungen vor:<br>
+</p>
+<table class="table" style="width:320px">
+    <tr>
+        <th> Person A </th>
+        <th> 2€ </th>
+    </tr>
+    <tr>
+        <th> Person D </th>
+        <th> 6€ </th>
+    </tr>
+</table>
+{{ if player.ic_compr_b1 != 600 and player.ic_compr2_b1 != 600 }}
+    {{ formfield player.ic_compr3_b1 label="Wie viel muss Person D mindestens beitragen (in Cent)?" }}
+{{ endif }}
+{{ if player.ic_compr_b2 != 0 and player.ic_compr2_b2 != 0 }}
+    {{ formfield player.ic_compr3_b2 label="Wie viel muss Person B mindestens beitragen (in Cent)?" }}
+{{ endif }}
+{{ if player.ic_compr_b3 != 800 and player.ic_compr2_b3 != 800 }}
+    {{ formfield player.ic_compr3_b3 label="Wie viel kann Person B maximal beitragen (in Cent)?" }}
+{{ endif }}
+
+{{ next_button }}
+</body>
+
+{{ endblock }}

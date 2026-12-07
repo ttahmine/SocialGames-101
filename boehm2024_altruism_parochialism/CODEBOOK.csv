@@ -1,17 +1,18 @@
 Field,Meaning in this study,Source
-participant_id,"BG3_ (Study 3, exp1) or BG5_ (Study 5, exp2) followed by the participant's row (4 digits) in the authors' data file.",Row of BGRT gSVO Data Study 3.csv / Study 5.csv
-session_status,"complete for everyone: only participants the authors kept (filter = 1) are converted; in Study 5 only those who did both group SVO tasks first (MeasureOrder 5-8).","filter, MeasureOrder"
-treatment,"Study 5: conflict (the two group pairings were the ones ranked highest and lowest in conflict) or identification (ranked highest and lowest in importance for the participant's identity).",TREATMENT
-role,"Study 3: team member. Study 5: allocator (group SVO) or sender (individual SVO).",Instruction Materials.pdf
-game,"Study 3: 1, the intergroup game (decision task 3). Study 5: 1 to 4, the decision task in the order shown.",MeasureOrder
-stage,"allocation: the split of 10 tokens (Study 3). gsvo: a group SVO item, points between a member of the own group and a member of the other group. isvo: an individual SVO item, points between oneself and a member of the own group.",Instruction Materials.pdf
-round,"Study 5: the item within the task, 1 to 6.",
-response_order,"Order of the decisions, from 0.",MeasureOrder
-partner_type,"Study 5, gsvo: partner_1_type_1 = the own group (top row of the slider), partner_2_type_1 = the other group (bottom row). isvo: type_1 = the own group of the other person.","INGROUP.HIGH, INGROUP.LOW"
-question_id,"Source variable: ipd_poolA_ipd_poolB (Study 3), or the slider column, e.g. SG01_01 (Study 5).",Data Codebook.pdf
-question,"The decision screen. Study 5: with the slider's nine allocations written out (top/bottom).",Instruction Materials.pdf
-response_set,"Study 3: 0 to 10 tokens per option, sum 10. Study 5: the nine allocations of the item, left to right.",
-response,"Study 3: account_1 (tokens kept), account_2 (Project A), account_3 (Project B). Study 5: the chosen allocation, top/bottom.","ipd_poolA, ipd_poolB; slider positions 1-9"
+participant_id,"BG3_ (Study 3, exp1), BG5_ (Study 5, exp2), BG2_ (Study 2, exp3) or BG1_ (Study 1, exp4) followed by the participant's row (4 digits) in the authors' data file.",Row of BGRT gSVO Data Study 1/2/3/5.csv
+session_status,"complete for everyone: only participants the authors kept (filter = 1; Study 1: filter_t1 = 1) are converted; in Study 1 only those with the group SVO first (svo_order_t1), the only order the screenshots show.","filter, filter_t1, svo_order_t1"
+treatment,"Study 3: neutral partner or in-group partner (the other person in the individual SVO task). Study 5: conflict (the two group pairings were the ones ranked highest and lowest in conflict) or identification (ranked highest and lowest in importance for the participant's identity).","isvo_type, TREATMENT"
+role,"allocator (group SVO and Study 1 task 3: points between two others), sender (individual SVO), team member (Studies 2 and 3, the intergroup game).",survey files
+game,"The decision task in the order shown: Study 3 and Study 2: 1 and 2 the SVO tasks, 3 the intergroup game. Study 5: 1 to 4. Study 1: 1 group SVO, 2 individual SVO, 3 the ten items between the two fields.","svo_order, MeasureOrder"
+stage,"gsvo: a group SVO item, points between a member of the own group and a member of the other group. isvo: an individual SVO item, points between oneself and another person. allocation: the split of 10 points in the intergroup game (Studies 2 and 3). orientation: a Study 1 task-3 item, seven allocations between a member of the own and of the other field.",survey files
+round,"The item within the task: 1 to 6 (SVO), 1 to 10 (Study 1 task 3).",
+response_order,"Order of the decisions, from 0.","svo_order, MeasureOrder"
+partner_type,"gsvo, orientation and allocation: partner_1_type_1 = the own group (top row of the slider; own team), partner_2_type_1 = the other group (bottom row; other team): Democrats/Republicans (Study 3), BVB/Schalke (Study 2), SOWI/ING (Study 1), Study 5 groups. isvo: type_1 = the own group of the other person where the task names it (Study 3 in-group partner, Study 5).","politic_o, fan, studies, INGROUP.HIGH, INGROUP.LOW"
+question_id,"Source variable: i_svoK / g_svoK (Study 3), the slider column, e.g. SG01_01 (Study 5), i_svoK / g_svoK and ipd_pool (Study 2), g_svoK_t1 / i_svoK_t1 and sevenOK (Study 1); ipd_poolA_ipd_poolB for the Study 3 game.",Data Codebook.pdf
+question,"The decision screen, with the slider's allocations written out (top/bottom).",survey files
+response_set,"SVO: the nine allocations of the item, left to right. Study 1 task 3: the seven allocations on screen. Games: 0 to 10 points per option, sum 10.",
+response,"SVO and task 3: the chosen allocation, top/bottom (Study 1 task 3: the allocation that stands for the orientation coded in sevenOK). Study 3 game: account_1 (kept), account_2 (Project A), account_3 (Project B). Study 2 game: account_1 (kept), account_2 (invested in the project).","slider positions 1-9; sevenOK; ipd_poolA, ipd_poolB, ipd_pool"
 age,"Age in years.","age, Age"
 gender,"male or female.","gender, Gender (1 female, 2 male)"
+education,"Studies 1 and 2: highest education as the authors coded it (High school, Abitur, Realschule, Hauptschule, College/university, Other; blank if NA).",education
 political_party,"Study 3: democrat or republican (the participant's group).",politic_o

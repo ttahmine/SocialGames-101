@@ -1,0 +1,35 @@
+{{ block content }}
+<html>
+<body>
+<p>
+    Das im Folgenden dargestellte Beispiel dient der Erläuterung des Verhandlungsablaufs::<br>
+    <img src="{{ static 'bilder/IC_Beispiel1.png' }}" width="950px"/>
+    <br><br>
+    Person A, Person B und Person C nehmen an der Verhandlung teil – Person D nicht. Die
+    Verhandlungsteilnehmer*innen haben nach den 3 Minuten der Verhandlungszeit die oben dargestellten Verpflichtungen
+    vorgeschlagen.
+    <br><br>
+    Die Vorschläge sind nur für die jeweiligen Verhandlungs-Teilnehmer*innen selbst bindend. Person A muss also
+    mindestens 8€, Person B mindestens 2€ und Person C mindestens 3€ beitragen. Der tatsächliche Beitrag kann
+    auch größer sein als der vorgeschlagene Mindestbeitrag. Person D hingegen kann frei einen Beitrag wählen, auch
+    ein Beitrag von 0 Cent wäre möglich.
+    <br><br>
+    Im folgenden Beispiel sehen Sie, dass die Gruppenmitglieder ihre eigene Verpflichtung mit dem Beitrag übersteigen
+    können.<br>
+    <img src="{{ static 'bilder/IC_Beispiel2.png' }}" width="950px"/>
+    <br><br>
+    Hier sehen Sie ein weiteres Beispiel, in welchem zwei Gruppenmitglieder an der Verhandlung teilnehmen:<br>
+    <img src="{{ static 'bilder/IC_Beispiel3.png' }}" width="950px"/>
+    <br><br>
+    Die Auszahlungen aller Gruppenmitglieder zusammen sind am größten, wenn alle 4 Gruppenmitglieder an der Verhandlung
+    teilnehmen und ein individueller Mindestbeitrag von 8€ verbindlich wird:<br>
+    <img src="{{ static 'bilder/IC_Beispiel4.png' }}" width="950px"/>
+    <br><br>
+    Individuell ist die eigene Auszahlung umso größer, je höher die Beitragssumme insgesamt und je niedriger der eigene
+    Beitrag ist.
+</p>
+
+{{ next_button }}
+</body>
+</html>
+{{ endblock }}

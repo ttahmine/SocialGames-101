@@ -6,8 +6,8 @@ in the same format. Each participant's session is also written out in plain
 language, so the data can be used to train and test language models of human
 decisions.
 
-**Current coverage:** 59 experiments from 23 studies, 33,274 participants and
-184,848 allocation decisions and 22,544 recorded punishment responses.
+**Current coverage:** 64 experiments from 25 studies, 34,060 participants and
+192,400 allocation decisions and 22,544 recorded punishment responses.
 
 ## Datasets
 
@@ -38,10 +38,12 @@ decisions.
 | [nielsen2020_humans_computers](nielsen2020_humans_computers/) | The same game twice, with a real person and with a computer: dictator game (Study 1), two-person public goods game (Study 2), four-person public goods game (Study 3); Prolific, USA (English) | Partner: human vs. computer; order random and recorded | 1,094 | 2,188 |
 | [thielmann2017_seeing_is_knowing](thielmann2017_seeing_is_knowing/) | Dictator game (10€ or 5€); Germany (German, 2 studies); Study 2 also a cheating quiz (kept as a field) | Study 2: game before or after the quiz | 206 | 206 |
 | [hilbig2024_dark_games](hilbig2024_dark_games/) | One hypothetical two-option game per study: binary dictator, ultimatum proposer and responder, uncostly retaliation, faith game, prisoner's dilemma, chicken, stag hunt; online, Germany (German, 8 of 10 studies). The data hold only prosocial vs. not | Which game (between studies) | 8,407 | 8,407 |
-| [columbus2021_parochial_reciprocity](columbus2021_parochial_reciprocity/) | SVO Slider Measure (6 items) with a Democrat and with a Republican; the next day an intergroup game (100 tokens to self, own group, or own group at the other group's cost), with beliefs; Prolific, US Democrats (English). ORDER ASSUMED: blocks, items and decisions were randomized and not recorded | Partner's party; whether the other group's harmful allocations count | 983 | 13,762 |
+| [hilbig2016_forgiveness_retaliation](hilbig2016_forgiveness_retaliation/) | Uncostly retaliation game: the allocator gives 5 or 2,50 of 10 Euro, the recipient takes 7,50, 5, 2,50 Euro or nothing from the allocator; German lab studies (German, 2 studies); Study 2 first the 15-item SVO Slider Measure. ORDER ASSUMED in Study 2: the SVO items were shown in random order, not recorded | Role (allocator or recipient) | 260 | 1,820 |
+| [columbus2021_parochial_reciprocity](columbus2021_parochial_reciprocity/) | SVO Slider Measure (6 items) with a Democrat and with a Republican; the next day an intergroup game (100 tokens to self, own group, or own group at the other group's cost), with beliefs; Prolific, US Democrats (English). Order of blocks, items and decisions as recorded | Partner's party; whether the other group's harmful allocations count | 983 | 13,762 |
 | [columbus2023_outgroup_harm](columbus2023_outgroup_harm/) | Intergroup game (100 tokens to self, own group, or own group at the other group's cost), one decision; Prolific (English, Study 2) | None | 698 | 698 |
 | [columbus2019_situational_affordances](columbus2019_situational_affordances/) | Prisoner's dilemma with 10€ (transfers doubled), framed as a stock market or community game, one transfer and eleven conditional transfers; online (German, Study 2) | None | 1,000 | 12,000 |
-| [boehm2024_altruism_parochialism](boehm2024_altruism_parochialism/) | Individual and group SVO sliders, then an intergroup game (10 points: keep, own team, or own team at the other team's cost), Democrats vs Republicans (Study 3); group and individual SVO sliders with groups the participant identifies with (Study 5); Prolific (English) | Study 3: individual SVO partner unknown or own party; Studies 3 and 5: group or individual SVO tasks first | 897 | 16,853 |
+| [boehm2024_altruism_parochialism](boehm2024_altruism_parochialism/) | Individual and group SVO sliders, then an intergroup game (10 points: keep, own team, or own team at the other team's cost), Democrats vs Republicans (Study 3, English); group and individual SVO sliders with groups the participant identifies with (Study 5, English); the same sliders and a one-project intergroup game with Schalke and Dortmund fans (Study 2, German); group and individual SVO sliders and ten between-group items with business and engineering students (Study 1, first wave, German) | Study 3: individual SVO partner unknown or own party; Studies 2, 3 and 5: group or individual SVO tasks first | 1,175 | 21,232 |
+| [mischkowski2022_negotiation_pgg](mischkowski2022_negotiation_pgg/) | Public goods game in groups of four (800 cents each, doubled) after an optional three-minute negotiation of minimum contributions, with a guess how many others join; German lab study (German, lab part of a two-part study) | Common commitment (the lowest proposal binds every negotiator) vs. individual commitments | 248 | 1,353 |
 
 Each folder's README gives the citation, the design and any limitations.
 
@@ -130,10 +132,12 @@ python thielmann2016_trust_anonymity/preprocess_data.py
 python nielsen2020_humans_computers/preprocess_data.py
 python thielmann2017_seeing_is_knowing/preprocess_data.py
 python hilbig2024_dark_games/preprocess_data.py
+python hilbig2016_forgiveness_retaliation/preprocess_data.py
 python columbus2021_parochial_reciprocity/preprocess_data.py
 python columbus2023_outgroup_harm/preprocess_data.py
 python columbus2019_situational_affordances/preprocess_data.py
 python boehm2024_altruism_parochialism/preprocess_data.py
+python mischkowski2022_negotiation_pgg/preprocess_data.py
 python scripts/audit_shared_fields.py   # checks all studies against the shared codebook
 ```
 
@@ -375,7 +379,8 @@ materials also keep the terms below:
 | `ugurlar2016_trust_memory`, `ugurlar2019_trust_closeness`, `ugurlar2024_turkish_multcat_pd`: de-identified data, Qualtrics survey exports | Shared by the data owner (Pınar Uğurlar) for this project, with permission to share. IP address, location, response IDs, clock times and free-text answers were removed from the raw exports |
 | `thielmann2020_prosocial_personality`: de-identified wave-6 extract of the PPP data; Items & Materials and data-cleaning overview (OSF project [m2abp](https://osf.io/m2abp/), CC BY 4.0) | Data shared by the data owner (Isabel Thielmann) for this project, with permission to share. The panel pseudonym and all other waves' columns were removed |
 | `thielmann2016_trust_norms` (OSF [7zp4v](https://osf.io/7zp4v/)), `thielmann2016_trust_anonymity` (OSF [h7p5t](https://osf.io/h7p5t/)), `nielsen2020_humans_computers` (OSF [hav5c](https://osf.io/hav5c/)), `thielmann2017_seeing_is_knowing` (OSF [m35b8](https://osf.io/m35b8/)), `hilbig2024_dark_games` (OSF [5vjws](https://osf.io/5vjws/)): data, materials, processed files | CC BY 4.0 (the OSF projects' license). In `nielsen2020_humans_computers`, time stamps, response ids and free-text answers were removed from the data |
-| `columbus2021_parochial_reciprocity` (OSF [f74be](https://osf.io/f74be/)), `columbus2023_outgroup_harm` (OSF [5d642](https://osf.io/5d642/)), `columbus2019_situational_affordances` (OSF [br8kf](https://osf.io/br8kf/)), `boehm2024_altruism_parochialism` (OSF [rg6vy](https://osf.io/rg6vy/)): data, Qualtrics files, processed files | Shared with the data owners' permission; public, no license specified. Time stamps, response ids and empty identity columns were removed from the data |
+| `columbus2021_parochial_reciprocity` (OSF [f74be](https://osf.io/f74be/)), `columbus2023_outgroup_harm` (OSF [5d642](https://osf.io/5d642/)), `columbus2019_situational_affordances` (OSF [br8kf](https://osf.io/br8kf/)), `boehm2024_altruism_parochialism` (OSF [rg6vy](https://osf.io/rg6vy/)), `hilbig2016_forgiveness_retaliation` (OSF [ntmhv](https://osf.io/ntmhv/)): data, Qualtrics files, survey files, processed files | Shared with the data owners' permission; public, no license specified. Time stamps, response ids and empty identity columns were removed from the data |
+| `mischkowski2022_negotiation_pgg` (OSF [sx5b2](https://osf.io/sx5b2/)): de-identified lab data, negotiation proposals, oTree templates sent by the authors, processed files | Shared with the data owners' permission. Names, chat text and clock times were removed from the data |
 | Article PDFs | Not included; publisher terms apply |
 | Raw exports with participant identifiers | Not included |
 

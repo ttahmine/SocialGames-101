@@ -8,9 +8,9 @@ kept, pictures left out. Part 1: the SVO Slider Measure, six items with a Democr
 split among a green (self), orange (own group) and purple (own group, at the cost of the other group) pool, once for
 each case of a random draw; beliefs about both groups' allocations came first and are marked as guesses.
 
-ORDER ASSUMED: Qualtrics randomized the order of the two SVO blocks, of the six items within each block, of the two
-belief questions and of the two allocation decisions, and did not record it. The text uses the order of the survey
-file: Democrat block first, items 1-6, beliefs about the other group first, the "implemented" case first.
+Qualtrics randomized the order of the two SVO blocks, of the six items within each block, of the two belief questions
+and of the two allocation decisions. The text follows each person's recorded order (original_data/display_order.csv,
+from the display-order columns Simon Columbus sent).
 """
 import html
 import json
@@ -141,7 +141,8 @@ def metadata(rows):
                              '"Your answer: ..." and "Green pool: <<40>>, ..." for the sliders',
                              '"Part 1" at the start and "Part 2" between the two parts',
                              'the researcher\'s e-mail address in the part-2 welcome page is written "[e-mail address]"'],
-            'order_assumed': 'SVO block order, item order, belief order and decision order (see README)',
+            'decision_order': 'as recorded by Qualtrics for each person: SVO block order, item order, belief '
+                              'order and decision order (display-order columns sent by the first author)',
             'data_redistribution_permission': 'OSF project f74be (public; no license stated)'}
 
 

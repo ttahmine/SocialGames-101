@@ -1,0 +1,45 @@
+{{ block content }}
+<html>
+<body>
+<p>
+     Das im Folgenden dargestellte Beispiel dient der Erläuterung des Verhandlungsablaufs:<br>
+    <img src="{{ static 'bilder/CC_Beispiel1.png' }}" width="950px"/>
+    <br>
+    Person A, Person B und Person C nehmen an der Verhandlung teil – Person D nicht. Die
+    Verhandlungsteilnehmer*innen haben nach den 3 Minuten der Verhandlungszeit die oben dargestellten Verpflichtungen
+    vorgeschlagen.
+    <br><br>
+    Der Vorschlag von Person C ist am niedrigsten und wird daher für alle Gruppenmitglieder verbindlich. Jede*r muss
+    also mindestens 3€ beitragen – auch die Teilnehmer*innen, die einen höheren Mindestbeitrag vorgeschlagen haben.
+    Personen A, B und C dürfen auch mehr als 3€ beitragen, es handelt sich um einen verpflichtenden
+    <i>Mindest</i>beitrag. Person D hingegen kann frei einen Beitrag wählen, auch ein Beitrag von 0 Cent wäre
+    möglich.
+    <br><br>
+    Um die Auswirkungen des Verhandlungsergebnisses auf Ihre Auszahlung zu verdeutlichen, finden Sie hier folgende
+    alternativen Szenarien:
+    <br><br><br>
+    Wenn Person C statt 3€ einen Verpflichtungs-Vorschlag von 5€ nennt, müssen
+    <i>alle</i> Verhandlungsteilnehmer*innen 2€ mehr beitragen. Dadurch erhöht sich die Auszahlung von Person C
+    sowie aller anderen Gruppenmitglieder:
+    <br>
+    <img src="{{ static 'bilder/CC_Beispiel2.png' }}" width="950px"/>
+    <br>
+    Wenn Person C stattdessen einen Verpflichtungs-Vorschlag von 1€ nennt, dann müssen <i>alle</i>
+    Verhandlungs-Teilnehmer*innen nur noch 1€ beitragen. In diesem Fall reduziert sich die Auszahlung aller
+    Teilnehmer*innen:
+    <br>
+    <img src="{{ static 'bilder/CC_Beispiel3.png' }}" width="950px"/>
+    <br>
+    Die Auszahlungen aller Gruppenmitglieder sind am größten, wenn ein Mindestbeitrag von 8€ verbindlich wird und
+    alle 4 Gruppenmitglieder an der Verhandlung teilnehmen:
+    <br>
+    <img src="{{ static 'bilder/CC_Beispiel4.png' }}" width="950px"/>
+    <br>
+    Individuell ist die eigene Auszahlung umso größer, je höher die Beitragssumme insgesamt und je niedriger der
+    eigene Beitrag ist.
+</p>
+
+{{ next_button }}
+</body>
+</html>
+{{ endblock }}

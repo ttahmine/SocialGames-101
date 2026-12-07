@@ -1,0 +1,1499 @@
+participant_id,session_status,role,game,stage,response_order,partner_id,question_id,question,response_set,response,feedback,age,gender,education
+HT1_0001,complete,recipient,1,deduction,0,HT1_0006,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","7,50","partner_1_item_1=2,50",22,male,Abitur
+HT1_0001,complete,recipient,1,result,,HT1_0006,,,,,item_1=7.50; item_2=2.50,22,male,Abitur
+HT1_0002,complete,recipient,1,deduction,0,HT1_0007,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",20,female,Abitur
+HT1_0002,complete,recipient,1,result,,HT1_0007,,,,,item_1=5.00; item_2=2.50,20,female,Abitur
+HT1_0003,complete,recipient,1,deduction,0,HT1_0008,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",21,female,Abitur
+HT1_0003,complete,recipient,1,result,,HT1_0008,,,,,item_1=2.50; item_2=2.50,21,female,Abitur
+HT1_0004,complete,recipient,1,deduction,0,HT1_0005,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",22,female,Abitur
+HT1_0004,complete,recipient,1,result,,HT1_0005,,,,,item_1=5.00; item_2=2.50,22,female,Abitur
+HT1_0005,complete,allocator,1,allocation,0,HT1_0004,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,male,Abitur
+HT1_0005,complete,allocator,1,result,,HT1_0004,,,,,partner_1_item_1=5.00; item_1=2.50,19,male,Abitur
+HT1_0006,complete,allocator,1,allocation,0,HT1_0001,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,20,female,Abitur
+HT1_0006,complete,allocator,1,result,,HT1_0001,,,,,partner_1_item_1=7.50; item_1=0.00,20,female,Abitur
+HT1_0007,complete,allocator,1,allocation,0,HT1_0002,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,21,male,Abitur
+HT1_0007,complete,allocator,1,result,,HT1_0002,,,,,partner_1_item_1=5.00; item_1=2.50,21,male,Abitur
+HT1_0008,complete,allocator,1,allocation,0,HT1_0003,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,27,female,University degree
+HT1_0008,complete,allocator,1,result,,HT1_0003,,,,,partner_1_item_1=2.50; item_1=5.00,27,female,University degree
+HT1_0009,complete,recipient,1,deduction,0,HT1_0010,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",34,female,University degree
+HT1_0009,complete,recipient,1,result,,HT1_0010,,,,,item_1=2.50; item_2=2.50,34,female,University degree
+HT1_0010,complete,allocator,1,allocation,0,HT1_0009,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,female,Abitur
+HT1_0010,complete,allocator,1,result,,HT1_0009,,,,,partner_1_item_1=2.50; item_1=5.00,19,female,Abitur
+HT1_0011,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",20,male,Abitur
+HT1_0011,complete,recipient,1,result,,,,,,,item_1=5.00; item_2=2.50,20,male,Abitur
+HT1_0012,complete,recipient,1,deduction,0,HT1_0013,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",21,female,Abitur
+HT1_0012,complete,recipient,1,result,,HT1_0013,,,,,item_1=5.00; item_2=2.50,21,female,Abitur
+HT1_0013,complete,allocator,1,allocation,0,HT1_0012,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,24,female,Abitur
+HT1_0013,complete,allocator,1,result,,HT1_0012,,,,,partner_1_item_1=5.00; item_1=2.50,24,female,Abitur
+HT1_0014,complete,recipient,1,deduction,0,HT1_0015,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,23,male,Abitur
+HT1_0014,complete,recipient,1,result,,HT1_0015,,,,,item_1=0.00; item_2=5.00,23,male,Abitur
+HT1_0015,complete,allocator,1,allocation,0,HT1_0014,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,26,female,Abitur
+HT1_0015,complete,allocator,1,result,,HT1_0014,,,,,partner_1_item_1=0.00; item_1=5.00,26,female,Abitur
+HT1_0016,complete,recipient,1,deduction,0,HT1_0017,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,male,Abitur
+HT1_0016,complete,recipient,1,result,,HT1_0017,,,,,item_1=0.00; item_2=5.00,20,male,Abitur
+HT1_0017,complete,allocator,1,allocation,0,HT1_0016,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,21,female,Abitur
+HT1_0017,complete,allocator,1,result,,HT1_0016,,,,,partner_1_item_1=0.00; item_1=5.00,21,female,Abitur
+HT1_0018,complete,recipient,1,deduction,0,HT1_0021,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",22,male,Abitur
+HT1_0018,complete,recipient,1,result,,HT1_0021,,,,,item_1=0.00; item_2=2.50,22,male,Abitur
+HT1_0019,complete,allocator,1,allocation,0,,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,21,female,Abitur
+HT1_0020,complete,recipient,1,deduction,0,HT1_0022,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",22,female,Abitur
+HT1_0020,complete,recipient,1,result,,HT1_0022,,,,,item_1=0.00; item_2=2.50,22,female,Abitur
+HT1_0021,complete,allocator,1,allocation,0,HT1_0018,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,46,male,Abitur
+HT1_0021,complete,allocator,1,result,,HT1_0018,,,,,partner_1_item_1=0.00; item_1=7.50,46,male,Abitur
+HT1_0022,complete,allocator,1,allocation,0,HT1_0020,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,25,female,No degree
+HT1_0022,complete,allocator,1,result,,HT1_0020,,,,,partner_1_item_1=0.00; item_1=7.50,25,female,No degree
+HT1_0023,complete,recipient,1,deduction,0,HT1_0024,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,female,Abitur
+HT1_0023,complete,recipient,1,result,,HT1_0024,,,,,item_1=0.00; item_2=5.00,19,female,Abitur
+HT1_0024,complete,allocator,1,allocation,0,HT1_0023,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,19,female,Abitur
+HT1_0024,complete,allocator,1,result,,HT1_0023,,,,,partner_1_item_1=0.00; item_1=5.00,19,female,Abitur
+HT1_0025,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",32,male,Abitur
+HT1_0025,complete,recipient,1,result,,,,,,,item_1=5.00; item_2=2.50,32,male,Abitur
+HT1_0026,complete,recipient,1,deduction,0,HT1_0027,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","7,50","partner_1_item_1=2,50",20,female,Abitur
+HT1_0026,complete,recipient,1,result,,HT1_0027,,,,,item_1=7.50; item_2=2.50,20,female,Abitur
+HT1_0027,complete,allocator,1,allocation,0,HT1_0026,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,27,female,University degree
+HT1_0027,complete,allocator,1,result,,HT1_0026,,,,,partner_1_item_1=7.50; item_1=0.00,27,female,University degree
+HT1_0028,complete,recipient,1,deduction,0,HT1_0030,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",26,female,Abitur
+HT1_0028,complete,recipient,1,result,,HT1_0030,,,,,item_1=5.00; item_2=2.50,26,female,Abitur
+HT1_0029,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50",partner_1_item_1=5,19,male,Abitur
+HT1_0029,complete,recipient,1,result,,,,,,,item_1=2.50; item_2=5.00,19,male,Abitur
+HT1_0030,complete,allocator,1,allocation,0,HT1_0028,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,25,female,University degree
+HT1_0030,complete,allocator,1,result,,HT1_0028,,,,,partner_1_item_1=5.00; item_1=2.50,25,female,University degree
+HT1_0031,complete,recipient,1,deduction,0,HT1_0033,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",23,male,Abitur
+HT1_0031,complete,recipient,1,result,,HT1_0033,,,,,item_1=0.00; item_2=2.50,23,male,Abitur
+HT1_0032,complete,recipient,1,deduction,0,HT1_0036,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",21,female,Abitur
+HT1_0032,complete,recipient,1,result,,HT1_0036,,,,,item_1=5.00; item_2=2.50,21,female,Abitur
+HT1_0033,complete,allocator,1,allocation,0,HT1_0031,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,44,female,Abitur
+HT1_0033,complete,allocator,1,result,,HT1_0031,,,,,partner_1_item_1=0.00; item_1=7.50,44,female,Abitur
+HT1_0034,complete,recipient,1,deduction,0,HT1_0035,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,female,Abitur
+HT1_0034,complete,recipient,1,result,,HT1_0035,,,,,item_1=0.00; item_2=5.00,20,female,Abitur
+HT1_0035,complete,allocator,1,allocation,0,HT1_0034,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,30,female,University degree
+HT1_0035,complete,allocator,1,result,,HT1_0034,,,,,partner_1_item_1=0.00; item_1=5.00,30,female,University degree
+HT1_0036,complete,allocator,1,allocation,0,HT1_0032,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,23,female,University degree
+HT1_0036,complete,allocator,1,result,,HT1_0032,,,,,partner_1_item_1=5.00; item_1=2.50,23,female,University degree
+HT1_0037,complete,recipient,1,deduction,0,HT1_0041,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,25,female,University degree
+HT1_0037,complete,recipient,1,result,,HT1_0041,,,,,item_1=0.00; item_2=5.00,25,female,University degree
+HT1_0038,complete,recipient,1,deduction,0,HT1_0039,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",20,female,Abitur
+HT1_0038,complete,recipient,1,result,,HT1_0039,,,,,item_1=0.00; item_2=2.50,20,female,Abitur
+HT1_0039,complete,allocator,1,allocation,0,HT1_0038,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,24,female,Abitur
+HT1_0039,complete,allocator,1,result,,HT1_0038,,,,,partner_1_item_1=0.00; item_1=7.50,24,female,Abitur
+HT1_0040,complete,recipient,1,deduction,0,HT1_0042,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,22,female,Abitur
+HT1_0040,complete,recipient,1,result,,HT1_0042,,,,,item_1=0.00; item_2=5.00,22,female,Abitur
+HT1_0041,complete,allocator,1,allocation,0,HT1_0037,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,22,female,Abitur
+HT1_0041,complete,allocator,1,result,,HT1_0037,,,,,partner_1_item_1=0.00; item_1=5.00,22,female,Abitur
+HT1_0042,complete,allocator,1,allocation,0,HT1_0040,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,23,female,Abitur
+HT1_0042,complete,allocator,1,result,,HT1_0040,,,,,partner_1_item_1=0.00; item_1=5.00,23,female,Abitur
+HT1_0043,complete,recipient,1,deduction,0,HT1_0045,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",21,female,Abitur
+HT1_0043,complete,recipient,1,result,,HT1_0045,,,,,item_1=0.00; item_2=2.50,21,female,Abitur
+HT1_0044,complete,allocator,1,allocation,0,,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,20,male,Abitur
+HT1_0045,complete,allocator,1,allocation,0,HT1_0043,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,21,female,Abitur
+HT1_0045,complete,allocator,1,result,,HT1_0043,,,,,partner_1_item_1=0.00; item_1=7.50,21,female,Abitur
+HT1_0046,complete,recipient,1,deduction,0,HT1_0047,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,female,Abitur
+HT1_0046,complete,recipient,1,result,,HT1_0047,,,,,item_1=0.00; item_2=5.00,19,female,Abitur
+HT1_0047,complete,allocator,1,allocation,0,HT1_0046,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,21,male,Abitur
+HT1_0047,complete,allocator,1,result,,HT1_0046,,,,,partner_1_item_1=0.00; item_1=5.00,21,male,Abitur
+HT1_0048,complete,recipient,1,deduction,0,HT1_0049,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",25,male,Abitur
+HT1_0048,complete,recipient,1,result,,HT1_0049,,,,,item_1=2.50; item_2=2.50,25,male,Abitur
+HT1_0049,complete,allocator,1,allocation,0,HT1_0048,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,36,male,University degree
+HT1_0049,complete,allocator,1,result,,HT1_0048,,,,,partner_1_item_1=2.50; item_1=5.00,36,male,University degree
+HT1_0050,complete,recipient,1,deduction,0,HT1_0051,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,female,Abitur
+HT1_0050,complete,recipient,1,result,,HT1_0051,,,,,item_1=0.00; item_2=5.00,20,female,Abitur
+HT1_0051,complete,allocator,1,allocation,0,HT1_0050,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,21,female,Abitur
+HT1_0051,complete,allocator,1,result,,HT1_0050,,,,,partner_1_item_1=0.00; item_1=5.00,21,female,Abitur
+HT1_0052,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",20,female,Abitur
+HT1_0052,complete,recipient,1,result,,,,,,,item_1=2.50; item_2=2.50,20,female,Abitur
+HT1_0053,complete,recipient,1,deduction,0,HT1_0054,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,22,female,Abitur
+HT1_0053,complete,recipient,1,result,,HT1_0054,,,,,item_1=0.00; item_2=5.00,22,female,Abitur
+HT1_0054,complete,allocator,1,allocation,0,HT1_0053,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,22,female,Abitur
+HT1_0054,complete,allocator,1,result,,HT1_0053,,,,,partner_1_item_1=0.00; item_1=5.00,22,female,Abitur
+HT1_0055,complete,allocator,1,allocation,0,,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,21,male,Abitur
+HT1_0056,complete,recipient,1,deduction,0,HT1_0057,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,24,female,University degree
+HT1_0056,complete,recipient,1,result,,HT1_0057,,,,,item_1=0.00; item_2=5.00,24,female,University degree
+HT1_0057,complete,allocator,1,allocation,0,HT1_0056,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,24,female,Abitur
+HT1_0057,complete,allocator,1,result,,HT1_0056,,,,,partner_1_item_1=0.00; item_1=5.00,24,female,Abitur
+HT1_0058,complete,allocator,1,allocation,0,,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,26,male,University degree
+HT1_0059,complete,allocator,1,allocation,0,HT1_0061,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,23,female,No degree
+HT1_0059,complete,allocator,1,result,,HT1_0061,,,,,partner_1_item_1=0.00; item_1=5.00,23,female,No degree
+HT1_0060,complete,recipient,1,deduction,0,HT1_0062,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,30,female,Abitur
+HT1_0060,complete,recipient,1,result,,HT1_0062,,,,,item_1=0.00; item_2=5.00,30,female,Abitur
+HT1_0061,complete,recipient,1,deduction,0,HT1_0059,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,female,Abitur
+HT1_0061,complete,recipient,1,result,,HT1_0059,,,,,item_1=0.00; item_2=5.00,20,female,Abitur
+HT1_0062,complete,allocator,1,allocation,0,HT1_0060,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,29,female,Abitur
+HT1_0062,complete,allocator,1,result,,HT1_0060,,,,,partner_1_item_1=0.00; item_1=5.00,29,female,Abitur
+HT1_0063,complete,recipient,1,deduction,0,HT1_0066,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",27,female,University degree
+HT1_0063,complete,recipient,1,result,,HT1_0066,,,,,item_1=0.00; item_2=2.50,27,female,University degree
+HT1_0064,complete,recipient,1,deduction,0,HT1_0069,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","7,50","partner_1_item_1=2,50",25,female,University degree
+HT1_0064,complete,recipient,1,result,,HT1_0069,,,,,item_1=7.50; item_2=2.50,25,female,University degree
+HT1_0065,complete,recipient,1,deduction,0,HT1_0067,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,29,male,Abitur
+HT1_0065,complete,recipient,1,result,,HT1_0067,,,,,item_1=0.00; item_2=5.00,29,male,Abitur
+HT1_0066,complete,allocator,1,allocation,0,HT1_0063,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,23,female,Abitur
+HT1_0066,complete,allocator,1,result,,HT1_0063,,,,,partner_1_item_1=0.00; item_1=7.50,23,female,Abitur
+HT1_0067,complete,allocator,1,allocation,0,HT1_0065,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,22,male,Abitur
+HT1_0067,complete,allocator,1,result,,HT1_0065,,,,,partner_1_item_1=0.00; item_1=5.00,22,male,Abitur
+HT1_0068,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50",partner_1_item_1=5,21,male,Abitur
+HT1_0068,complete,recipient,1,result,,,,,,,item_1=2.50; item_2=5.00,21,male,Abitur
+HT1_0069,complete,allocator,1,allocation,0,HT1_0064,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,26,female,University degree
+HT1_0069,complete,allocator,1,result,,HT1_0064,,,,,partner_1_item_1=7.50; item_1=0.00,26,female,University degree
+HT1_0070,complete,recipient,1,deduction,0,HT1_0074,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",28,male,University degree
+HT1_0070,complete,recipient,1,result,,HT1_0074,,,,,item_1=2.50; item_2=2.50,28,male,University degree
+HT1_0071,complete,recipient,1,deduction,0,HT1_0077,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",19,female,Abitur
+HT1_0071,complete,recipient,1,result,,HT1_0077,,,,,item_1=5.00; item_2=2.50,19,female,Abitur
+HT1_0072,complete,recipient,1,deduction,0,HT1_0076,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,31,male,University degree
+HT1_0072,complete,recipient,1,result,,HT1_0076,,,,,item_1=0.00; item_2=5.00,31,male,University degree
+HT1_0073,complete,recipient,1,deduction,0,HT1_0075,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,male,Abitur
+HT1_0073,complete,recipient,1,result,,HT1_0075,,,,,item_1=0.00; item_2=5.00,20,male,Abitur
+HT1_0074,complete,allocator,1,allocation,0,HT1_0070,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,23,male,Abitur
+HT1_0074,complete,allocator,1,result,,HT1_0070,,,,,partner_1_item_1=2.50; item_1=5.00,23,male,Abitur
+HT1_0075,complete,allocator,1,allocation,0,HT1_0073,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,21,female,Abitur
+HT1_0075,complete,allocator,1,result,,HT1_0073,,,,,partner_1_item_1=0.00; item_1=5.00,21,female,Abitur
+HT1_0076,complete,allocator,1,allocation,0,HT1_0072,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,23,female,Abitur
+HT1_0076,complete,allocator,1,result,,HT1_0072,,,,,partner_1_item_1=0.00; item_1=5.00,23,female,Abitur
+HT1_0077,complete,allocator,1,allocation,0,HT1_0071,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,35,male,University degree
+HT1_0077,complete,allocator,1,result,,HT1_0071,,,,,partner_1_item_1=5.00; item_1=2.50,35,male,University degree
+HT1_0078,complete,recipient,1,deduction,0,HT1_0081,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,female,Abitur
+HT1_0078,complete,recipient,1,result,,HT1_0081,,,,,item_1=0.00; item_2=5.00,19,female,Abitur
+HT1_0079,complete,recipient,1,deduction,0,HT1_0080,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,24,female,Abitur
+HT1_0079,complete,recipient,1,result,,HT1_0080,,,,,item_1=0.00; item_2=5.00,24,female,Abitur
+HT1_0080,complete,allocator,1,allocation,0,HT1_0079,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,19,female,University degree
+HT1_0080,complete,allocator,1,result,,HT1_0079,,,,,partner_1_item_1=0.00; item_1=5.00,19,female,University degree
+HT1_0081,complete,allocator,1,allocation,0,HT1_0078,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,24,female,Abitur
+HT1_0081,complete,allocator,1,result,,HT1_0078,,,,,partner_1_item_1=0.00; item_1=5.00,24,female,Abitur
+HT1_0082,complete,recipient,1,deduction,0,HT1_0085,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,27,male,Abitur
+HT1_0082,complete,recipient,1,result,,HT1_0085,,,,,item_1=0.00; item_2=5.00,27,male,Abitur
+HT1_0083,complete,recipient,1,deduction,0,HT1_0084,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",23,female,University degree
+HT1_0083,complete,recipient,1,result,,HT1_0084,,,,,item_1=2.50; item_2=2.50,23,female,University degree
+HT1_0084,complete,allocator,1,allocation,0,HT1_0083,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,male,Abitur
+HT1_0084,complete,allocator,1,result,,HT1_0083,,,,,partner_1_item_1=2.50; item_1=5.00,19,male,Abitur
+HT1_0085,complete,allocator,1,allocation,0,HT1_0082,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,21,male,Abitur
+HT1_0085,complete,allocator,1,result,,HT1_0082,,,,,partner_1_item_1=0.00; item_1=5.00,21,male,Abitur
+HT1_0086,complete,recipient,1,deduction,0,HT1_0094,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",20,male,Abitur
+HT1_0086,complete,recipient,1,result,,HT1_0094,,,,,item_1=0.00; item_2=2.50,20,male,Abitur
+HT1_0087,complete,recipient,1,deduction,0,HT1_0090,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",19,female,Abitur
+HT1_0087,complete,recipient,1,result,,HT1_0090,,,,,item_1=5.00; item_2=2.50,19,female,Abitur
+HT1_0088,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",20,female,Abitur
+HT1_0088,complete,recipient,1,result,,,,,,,item_1=2.50; item_2=2.50,20,female,Abitur
+HT1_0089,complete,recipient,1,deduction,0,HT1_0091,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,23,female,University degree
+HT1_0089,complete,recipient,1,result,,HT1_0091,,,,,item_1=0.00; item_2=5.00,23,female,University degree
+HT1_0090,complete,allocator,1,allocation,0,HT1_0087,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,24,male,Abitur
+HT1_0090,complete,allocator,1,result,,HT1_0087,,,,,partner_1_item_1=5.00; item_1=2.50,24,male,Abitur
+HT1_0091,complete,allocator,1,allocation,0,HT1_0089,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,24,female,University degree
+HT1_0091,complete,allocator,1,result,,HT1_0089,,,,,partner_1_item_1=0.00; item_1=5.00,24,female,University degree
+HT1_0092,complete,recipient,1,deduction,0,HT1_0093,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,18,female,Abitur
+HT1_0092,complete,recipient,1,result,,HT1_0093,,,,,item_1=0.00; item_2=5.00,18,female,Abitur
+HT1_0093,complete,allocator,1,allocation,0,HT1_0092,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,18,female,Abitur
+HT1_0093,complete,allocator,1,result,,HT1_0092,,,,,partner_1_item_1=0.00; item_1=5.00,18,female,Abitur
+HT1_0094,complete,allocator,1,allocation,0,HT1_0086,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,21,female,Abitur
+HT1_0094,complete,allocator,1,result,,HT1_0086,,,,,partner_1_item_1=0.00; item_1=7.50,21,female,Abitur
+HT1_0095,complete,recipient,1,deduction,0,HT1_0096,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,female,Abitur
+HT1_0095,complete,recipient,1,result,,HT1_0096,,,,,item_1=0.00; item_2=5.00,20,female,Abitur
+HT1_0096,complete,allocator,1,allocation,0,HT1_0095,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,18,female,Abitur
+HT1_0096,complete,allocator,1,result,,HT1_0095,,,,,partner_1_item_1=0.00; item_1=5.00,18,female,Abitur
+HT1_0097,complete,recipient,1,deduction,0,HT1_0099,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",18,female,Abitur
+HT1_0097,complete,recipient,1,result,,HT1_0099,,,,,item_1=0.00; item_2=2.50,18,female,Abitur
+HT1_0098,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",18,male,Abitur
+HT1_0098,complete,recipient,1,result,,,,,,,item_1=2.50; item_2=2.50,18,male,Abitur
+HT1_0099,complete,allocator,1,allocation,0,HT1_0097,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,18,male,Abitur
+HT1_0099,complete,allocator,1,result,,HT1_0097,,,,,partner_1_item_1=0.00; item_1=7.50,18,male,Abitur
+HT1_0100,complete,recipient,1,deduction,0,HT1_0101,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",20,male,Abitur
+HT1_0100,complete,recipient,1,result,,HT1_0101,,,,,item_1=5.00; item_2=2.50,20,male,Abitur
+HT1_0101,complete,allocator,1,allocation,0,HT1_0100,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,18,male,Abitur
+HT1_0101,complete,allocator,1,result,,HT1_0100,,,,,partner_1_item_1=5.00; item_1=2.50,18,male,Abitur
+HT1_0102,complete,recipient,1,deduction,0,HT1_0103,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",18,male,Abitur
+HT1_0102,complete,recipient,1,result,,HT1_0103,,,,,item_1=0.00; item_2=2.50,18,male,Abitur
+HT1_0103,complete,allocator,1,allocation,0,HT1_0102,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,female,University degree
+HT1_0103,complete,allocator,1,result,,HT1_0102,,,,,partner_1_item_1=0.00; item_1=7.50,19,female,University degree
+HT1_0104,complete,recipient,1,deduction,0,HT1_0112,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",19,male,Abitur
+HT1_0104,complete,recipient,1,result,,HT1_0112,,,,,item_1=0.00; item_2=2.50,19,male,Abitur
+HT1_0105,complete,recipient,1,deduction,0,HT1_0107,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,18,male,Abitur
+HT1_0105,complete,recipient,1,result,,HT1_0107,,,,,item_1=0.00; item_2=5.00,18,male,Abitur
+HT1_0106,complete,recipient,1,deduction,0,HT1_0109,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",20,female,Abitur
+HT1_0106,complete,recipient,1,result,,HT1_0109,,,,,item_1=0.00; item_2=2.50,20,female,Abitur
+HT1_0107,complete,allocator,1,allocation,0,HT1_0105,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,20,male,University degree
+HT1_0107,complete,allocator,1,result,,HT1_0105,,,,,partner_1_item_1=0.00; item_1=5.00,20,male,University degree
+HT1_0108,complete,recipient,1,deduction,0,HT1_0111,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",20,female,
+HT1_0108,complete,recipient,1,result,,HT1_0111,,,,,item_1=2.50; item_2=2.50,20,female,
+HT1_0109,complete,allocator,1,allocation,0,HT1_0106,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,20,female,Abitur
+HT1_0109,complete,allocator,1,result,,HT1_0106,,,,,partner_1_item_1=0.00; item_1=7.50,20,female,Abitur
+HT1_0110,complete,allocator,1,allocation,0,,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,20,female,Abitur
+HT1_0111,complete,allocator,1,allocation,0,HT1_0108,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,18,male,Abitur
+HT1_0111,complete,allocator,1,result,,HT1_0108,,,,,partner_1_item_1=2.50; item_1=5.00,18,male,Abitur
+HT1_0112,complete,allocator,1,allocation,0,HT1_0104,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,male,University degree
+HT1_0112,complete,allocator,1,result,,HT1_0104,,,,,partner_1_item_1=0.00; item_1=7.50,19,male,University degree
+HT1_0113,complete,recipient,1,deduction,0,HT1_0121,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",20,male,Abitur
+HT1_0113,complete,recipient,1,result,,HT1_0121,,,,,item_1=0.00; item_2=2.50,20,male,Abitur
+HT1_0114,complete,recipient,1,deduction,0,HT1_0115,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",18,female,
+HT1_0114,complete,recipient,1,result,,HT1_0115,,,,,item_1=5.00; item_2=2.50,18,female,
+HT1_0115,complete,allocator,1,allocation,0,HT1_0114,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,22,female,Abitur
+HT1_0115,complete,allocator,1,result,,HT1_0114,,,,,partner_1_item_1=5.00; item_1=2.50,22,female,Abitur
+HT1_0116,complete,recipient,1,deduction,0,HT1_0120,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",19,male,Abitur
+HT1_0116,complete,recipient,1,result,,HT1_0120,,,,,item_1=0.00; item_2=2.50,19,male,Abitur
+HT1_0117,complete,allocator,1,allocation,0,,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,19,male,Abitur
+HT1_0118,complete,recipient,1,deduction,0,HT1_0119,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",22,female,Abitur
+HT1_0118,complete,recipient,1,result,,HT1_0119,,,,,item_1=0.00; item_2=2.50,22,female,Abitur
+HT1_0119,complete,allocator,1,allocation,0,HT1_0118,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,female,Abitur
+HT1_0119,complete,allocator,1,result,,HT1_0118,,,,,partner_1_item_1=0.00; item_1=7.50,19,female,Abitur
+HT1_0120,complete,allocator,1,allocation,0,HT1_0116,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,18,male,Abitur
+HT1_0120,complete,allocator,1,result,,HT1_0116,,,,,partner_1_item_1=0.00; item_1=7.50,18,male,Abitur
+HT1_0121,complete,allocator,1,allocation,0,HT1_0113,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,18,female,Abitur
+HT1_0121,complete,allocator,1,result,,HT1_0113,,,,,partner_1_item_1=0.00; item_1=7.50,18,female,Abitur
+HT1_0122,complete,recipient,1,deduction,0,HT1_0123,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",18,female,Abitur
+HT1_0122,complete,recipient,1,result,,HT1_0123,,,,,item_1=2.50; item_2=2.50,18,female,Abitur
+HT1_0123,complete,allocator,1,allocation,0,HT1_0122,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,18,male,Abitur
+HT1_0123,complete,allocator,1,result,,HT1_0122,,,,,partner_1_item_1=2.50; item_1=5.00,18,male,Abitur
+HT1_0124,complete,recipient,1,deduction,0,HT1_0129,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,female,Abitur
+HT1_0124,complete,recipient,1,result,,HT1_0129,,,,,item_1=0.00; item_2=5.00,20,female,Abitur
+HT1_0125,complete,recipient,1,deduction,0,HT1_0126,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,male,Abitur
+HT1_0125,complete,recipient,1,result,,HT1_0126,,,,,item_1=0.00; item_2=5.00,20,male,Abitur
+HT1_0126,complete,allocator,1,allocation,0,HT1_0125,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,26,female,Abitur
+HT1_0126,complete,allocator,1,result,,HT1_0125,,,,,partner_1_item_1=0.00; item_1=5.00,26,female,Abitur
+HT1_0127,complete,recipient,1,deduction,0,HT1_0128,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,male,Abitur
+HT1_0127,complete,recipient,1,result,,HT1_0128,,,,,item_1=0.00; item_2=5.00,19,male,Abitur
+HT1_0128,complete,allocator,1,allocation,0,HT1_0127,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,19,female,
+HT1_0128,complete,allocator,1,result,,HT1_0127,,,,,partner_1_item_1=0.00; item_1=5.00,19,female,
+HT1_0129,complete,allocator,1,allocation,0,HT1_0124,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,20,female,Abitur
+HT1_0129,complete,allocator,1,result,,HT1_0124,,,,,partner_1_item_1=0.00; item_1=5.00,20,female,Abitur
+HT1_0130,complete,recipient,1,deduction,0,HT1_0133,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,male,Abitur
+HT1_0130,complete,recipient,1,result,,HT1_0133,,,,,item_1=0.00; item_2=5.00,19,male,Abitur
+HT1_0131,complete,recipient,1,deduction,0,HT1_0138,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,18,male,Abitur
+HT1_0131,complete,recipient,1,result,,HT1_0138,,,,,item_1=0.00; item_2=5.00,18,male,Abitur
+HT1_0132,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",18,female,Abitur
+HT1_0132,complete,recipient,1,result,,,,,,,item_1=2.50; item_2=2.50,18,female,Abitur
+HT1_0133,complete,allocator,1,allocation,0,HT1_0130,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,21,male,Abitur
+HT1_0133,complete,allocator,1,result,,HT1_0130,,,,,partner_1_item_1=0.00; item_1=5.00,21,male,Abitur
+HT1_0134,complete,recipient,1,deduction,0,HT1_0135,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,21,female,Abitur
+HT1_0134,complete,recipient,1,result,,HT1_0135,,,,,item_1=0.00; item_2=5.00,21,female,Abitur
+HT1_0135,complete,allocator,1,allocation,0,HT1_0134,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,18,male,Abitur
+HT1_0135,complete,allocator,1,result,,HT1_0134,,,,,partner_1_item_1=0.00; item_1=5.00,18,male,Abitur
+HT1_0136,complete,recipient,1,deduction,0,HT1_0137,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,20,female,Abitur
+HT1_0136,complete,recipient,1,result,,HT1_0137,,,,,item_1=0.00; item_2=5.00,20,female,Abitur
+HT1_0137,complete,allocator,1,allocation,0,HT1_0136,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,24,male,Abitur
+HT1_0137,complete,allocator,1,result,,HT1_0136,,,,,partner_1_item_1=0.00; item_1=5.00,24,male,Abitur
+HT1_0138,complete,allocator,1,allocation,0,HT1_0131,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,22,male,Abitur
+HT1_0138,complete,allocator,1,result,,HT1_0131,,,,,partner_1_item_1=0.00; item_1=5.00,22,male,Abitur
+HT1_0139,complete,recipient,1,deduction,0,HT1_0144,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,male,Abitur
+HT1_0139,complete,recipient,1,result,,HT1_0144,,,,,item_1=0.00; item_2=5.00,19,male,Abitur
+HT1_0140,complete,recipient,1,deduction,0,HT1_0141,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",18,female,Abitur
+HT1_0140,complete,recipient,1,result,,HT1_0141,,,,,item_1=2.50; item_2=2.50,18,female,Abitur
+HT1_0141,complete,allocator,1,allocation,0,HT1_0140,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,18,female,
+HT1_0141,complete,allocator,1,result,,HT1_0140,,,,,partner_1_item_1=2.50; item_1=5.00,18,female,
+HT1_0142,complete,recipient,1,deduction,0,HT1_0146,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,male,Abitur
+HT1_0142,complete,recipient,1,result,,HT1_0146,,,,,item_1=0.00; item_2=5.00,19,male,Abitur
+HT1_0143,complete,recipient,1,deduction,0,HT1_0145,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50","partner_1_item_1=2,50",22,female,University degree
+HT1_0143,complete,recipient,1,result,,HT1_0145,,,,,item_1=2.50; item_2=2.50,22,female,University degree
+HT1_0144,complete,allocator,1,allocation,0,HT1_0139,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,23,female,University degree
+HT1_0144,complete,allocator,1,result,,HT1_0139,,,,,partner_1_item_1=0.00; item_1=5.00,23,female,University degree
+HT1_0145,complete,allocator,1,allocation,0,HT1_0143,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,male,University degree
+HT1_0145,complete,allocator,1,result,,HT1_0143,,,,,partner_1_item_1=2.50; item_1=5.00,19,male,University degree
+HT1_0146,complete,allocator,1,allocation,0,HT1_0142,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,19,female,Abitur
+HT1_0146,complete,allocator,1,result,,HT1_0142,,,,,partner_1_item_1=0.00; item_1=5.00,19,female,Abitur
+HT1_0147,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",5,"partner_1_item_1=2,50",19,female,University degree
+HT1_0147,complete,recipient,1,result,,,,,,,item_1=5.00; item_2=2.50,19,female,University degree
+HT1_0148,complete,recipient,1,deduction,0,HT1_0151,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,27,female,
+HT1_0148,complete,recipient,1,result,,HT1_0151,,,,,item_1=0.00; item_2=5.00,27,female,
+HT1_0149,complete,recipient,1,deduction,0,HT1_0150,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,partner_1_item_1=5,19,female,Abitur
+HT1_0149,complete,recipient,1,result,,HT1_0150,,,,,item_1=0.00; item_2=5.00,19,female,Abitur
+HT1_0150,complete,allocator,1,allocation,0,HT1_0149,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,20,female,Abitur
+HT1_0150,complete,allocator,1,result,,HT1_0149,,,,,partner_1_item_1=0.00; item_1=5.00,20,female,Abitur
+HT1_0151,complete,allocator,1,allocation,0,HT1_0148,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,22,female,Abitur
+HT1_0151,complete,allocator,1,result,,HT1_0148,,,,,partner_1_item_1=0.00; item_1=5.00,22,female,Abitur
+HT1_0152,complete,recipient,1,deduction,0,HT1_0156,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag –2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","2,50",partner_1_item_1=5,19,male,Abitur
+HT1_0152,complete,recipient,1,result,,HT1_0156,,,,,item_1=2.50; item_2=5.00,19,male,Abitur
+HT1_0153,complete,recipient,1,deduction,0,HT1_0154,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0","7,50","partner_1_item_1=2,50",18,male,Abitur
+HT1_0153,complete,recipient,1,result,,HT1_0154,,,,,item_1=7.50; item_2=2.50,18,male,Abitur
+HT1_0154,complete,allocator,1,allocation,0,HT1_0153,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50","2,50",,19,male,Abitur
+HT1_0154,complete,allocator,1,result,,HT1_0153,,,,,partner_1_item_1=7.50; item_1=0.00,19,male,Abitur
+HT1_0155,complete,recipient,1,deduction,0,,choice_player2,"Sie können nun entscheiden, ob Sie Einfluss darauf nehmen wollen, welchen Auszahlungsbetrag die/der Andere endgültig erhalten soll.
+
+Wenn Sie sich dafür entscheiden, der/dem Anderen Geld abzuziehen, so wandert dies zurück in die Kasse. Entscheiden Sie sich dafür, der/dem Anderen kein Geld abzuziehen, bleibt es bei der jetzigen Auszahlung.
+
+Entscheiden Sie sich dazu, der/dem Anderen 7,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 0 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 5,00 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 2,50 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen 2,50 Euro abzuziehen, beträgt ihr/sein Auszahlungsbetrag 5,00 Euro.
+Entscheiden Sie sich dazu, der/dem Anderen nichts abzuziehen, beträgt ihr/sein Auszahlungsbetrag 7,50 Euro.
+
+Wie entscheiden Sie sich?
+* Der/dem Anderen sollen 7,50 Euro abgezogen werden
+* Der/dem Anderen sollen 5 Euro abgezogen werden
+* Der/dem Anderen sollen 2,50 Euro abgezogen werden
+* Der/dem Anderen soll kein Geld abgezogen werden","7,50 | 5 | 2,50 | 0",0,"partner_1_item_1=2,50",18,female,Abitur
+HT1_0155,complete,recipient,1,result,,,,,,,item_1=0.00; item_2=2.50,18,female,Abitur
+HT1_0156,complete,allocator,1,allocation,0,HT1_0152,choice_player1,"Wie entscheiden Sie sich?
+* Sie geben 5 Euro ab und behalten 5 Euro für sich.
+* Sie geben 2,50 Euro ab und behalten 7,50 Euro für sich.","5 | 2,50",5,,19,female,Abitur
+HT1_0156,complete,allocator,1,result,,HT1_0152,,,,,partner_1_item_1=2.50; item_1=2.50,19,female,Abitur

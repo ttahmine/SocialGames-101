@@ -1,0 +1,195 @@
+id;gender;age;language;education;status;fan;ident1;ident2;ident3;ident4;ident;svo_order;i_svo1;i_svo2;i_svo3;i_svo4;i_svo5;i_svo6;i_svo;g_svo1;g_svo2;g_svo3;g_svo4;g_svo5;g_svo6;g_svo;ipd_pool;filter
+49;male;29;native;college/university;employed;borussia;7;7;3;7;6;1;1;8;5;4;2;7;32,18801941;3;2;9;9;3;6;4,684922987;7;1
+51;female;25;native;college/university;employed;borussia;6;7;3;6;5,5;1;1;9;9;1;5;9;45;1;9;9;5;5;9;33,87532834;8;1
+57;male;28;native;college/university;employed;borussia;7;6;4;6;5,75;2;1;9;9;9;1;1;7,815293547;1;9;9;1;1;9;36,0928373;0;1
+59;male;35;native;college/university;employed;schalke;6;6;6;7;6,25;2;1;9;9;5;5;9;34,87532834;1;9;9;9;1;9;15,26020471;5;1
+60;male;37;native;Abitur;employed;borussia;6;4;5;7;5,5;1;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;9;1
+64;male;28;native;college/university;employed;borussia;5;7;3;5;5;1;1;9;9;1;5;9;45;9;9;9;9;1;1;-8,815293547;5;1
+69;male;24;native;Abitur;university student;borussia;7;6;6;7;6,5;2;1;9;9;5;5;9;34,87532834;2;9;9;5;4;8;29,01373335;7;1
+83;male;32;native;Realschule;employed;borussia;2;4;3;6;3,75;2;2;9;9;5;5;8;32,00538321;1;9;9;5;4;6;28,53878226;10;1
+88;female;33;native;college/university;employed;borussia;5;5;4;5;4,75;1;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;1
+89;female;20;native;Abitur;university student;schalke;5;5;2;4;4;2;1;9;9;5;4;6;29,53878226;2;9;9;5;3;6;24,60666099;7;1
+92;female;29;native;college/university;Ph.D. student;borussia;7;7;7;7;7;1;1;9;9;8;1;9;18,94326306;9;8;9;9;1;1;-9,763179126;10;1
+115;male;30;native;college/university;Ph.D. student;borussia;6;7;5;7;6,25;1;1;9;9;9;1;1;7,815293547;4;9;9;9;1;1;1,02136494;2;1
+116;male;29;native;college/university;Ph.D. student;borussia;5;5;5;6;5,25;1;1;6;9;5;5;9;33,06580407;9;1;9;9;1;1;-17,26020471;10;1
+134;male;32;native;Abitur;employed;borussia;5;6;4;4;4,75;2;1;9;9;4;5;9;37,48241143;7;5;9;9;1;1;-8,806400829;10;1
+135;male;30;native;Abitur;university student;borussia;7;7;5;7;6,5;1;1;9;9;1;5;9;45;7;9;9;8;1;1;-2,369359441;10;1
+141;male;30;native;college/university;Ph.D. student;borussia;7;5;3;7;5,5;2;1;9;9;5;5;9;34,87532834;1;9;9;5;4;9;31,90524292;8;1
+150;female;28;native;college/university;employed;borussia;5;5;3;7;5;2;2;9;9;5;6;7;32,73522627;8;2;9;5;1;4;-1,261622746;7;1
+177;female;26;native;Abitur;employed;schalke;7;7;5;7;6,5;2;8;9;9;8;1;1;-3,419983095;7;9;9;8;1;1;-2,369359441;8;1
+253;male;31;native;Abitur;employed;schalke;7;7;4;5;5,75;1;1;9;1;1;1;9;45;1;9;1;1;1;9;44;0;1
+265;male;26;native;college/university;university student;schalke;5;7;5;7;6;2;1;6;4;4;5;9;41,11209044;9;1;9;9;1;1;-17,26020471;8;1
+275;male;29;native;college/university;employed;borussia;4;6;5;3;4,5;1;1;9;9;1;5;9;45;1;9;9;4;5;9;36,48241143;8;1
+276;male;31;native;college/university;Ph.D. student;borussia;7;1;4;7;4,75;1;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;1
+279;female;30;native;Abitur;employed;borussia;6;7;6;6;6,25;2;1;8;7;5;2;9;30,01373335;7;2;9;6;3;1;-1,792057092;2;1
+289;male;23;native;Abitur;university student;borussia;5;6;6;5;5,5;1;1;9;9;1;1;9;37,0928373;1;9;9;1;1;9;36,0928373;0;1
+299;male;21;native;Abitur;university student;schalke;4;7;6;7;6;1;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;10;1
+303;male;25;native;Abitur;university student;borussia;6;5;4;7;5,5;1;1;9;9;5;4;7;30,59778421;7;8;9;8;2;2;-1;8;1
+334;male;29;native;college/university;Ph.D. student;borussia;5;4;5;6;5;1;1;9;9;1;5;9;45;9;9;9;9;1;1;-8,815293547;10;1
+339;female;22;native;college/university;university student;borussia;6;6;3;4;4,75;2;1;9;9;7;1;4;16,03994331;2;9;9;5;1;5;19,63754698;5;1
+352;female;35;native;college/university;employed;schalke;5;6;3;7;5,25;1;1;9;9;5;2;1;19,90374954;1;9;9;6;4;8;28,12405349;5;1
+487;male;24;native;college/university;employed;borussia;6;7;4;7;6;1;1;9;9;4;5;9;37,48241143;1;9;9;4;1;9;28,43256845;6;1
+538;female;22;native;college/university;university student;borussia;6;7;5;7;6,25;2;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;8;1
+541;male;61;native;college/university;employed;borussia;2;1;2;5;2,5;2;5;9;9;6;2;3;11,45234091;5;9;9;6;3;4;13,51669996;5;1
+543;male;22;native;Abitur;university student;borussia;6;5;2;7;5;1;1;9;9;5;1;1;18,14557866;1;9;9;1;1;9;36,0928373;0;1
+549;male;29;native;Realschule;employed;borussia;7;7;5;7;6,5;2;9;1;9;9;1;1;-16,26020471;9;1;9;9;1;1;-17,26020471;10;1
+552;male;28;native;Abitur;employed;borussia;6;7;5;7;6,25;1;8;1;9;9;1;1;-14,26071158;9;1;9;9;1;1;-17,26020471;10;1
+565;male;31;moderate;Hauptschule;employed;schalke;6;7;3;6;5,5;1;6;4;6;7;8;8;23,03275659;7;8;8;8;8;8;18,61520204;5;0
+606;female;28;native;Abitur;university student;borussia;3;3;3;3;3;1;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;5;1
+641;male;49;native;Abitur;employed;borussia;5;7;5;6;5,75;2;1;9;9;9;1;1;7,815293547;7;9;9;8;1;4;0,636577042;10;1
+670;male;28;native;Hauptschule;employed;borussia;7;7;5;7;6,5;2;5;7;9;4;5;1;18,68735151;5;5;9;5;1;7;12,29857033;4;1
+685;male;33;native;college/university;employed;borussia;5;6;5;7;5,75;2;7;6;9;8;6;7;10,60261311;4;1;2;6;4;2;12,49573328;6;1
+693;male;22;native;college/university;university student;borussia;6;7;6;7;6,5;1;1;9;9;7;1;1;12,8243981;1;9;9;4;5;9;36,48241143;6;1
+696;female;19;native;Abitur;university student;schalke;5;5;4;4;4,5;2;1;9;9;9;1;6;13,04563706;4;9;9;2;3;1;23,36245302;3;1
+721;male;25;very good;Abitur;university student;borussia;6;6;5;7;6;1;7;7;6;7;4;4;9,188836077;8;7;9;7;3;3;1,027322701;4;1
+728;male;26;native;Abitur;university student;borussia;3;4;2;2;2,75;2;1;9;9;1;5;9;45;1;9;9;1;5;9;44;0;1
+729;male;46;native;college/university;unemployed;schalke;4;4;1;7;4;2;1;9;9;8;2;5;16,38954033;9;9;9;9;1;1;-8,815293547;10;1
+731;male;27;native;college/university;university student;borussia;6;6;5;6;5,75;1;9;1;9;9;1;1;-16,26020471;9;1;9;9;1;1;-17,26020471;3;1
+734;male;23;native;Abitur;university student;borussia;4;4;3;5;4;2;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;0;1
+736;male;20;very good;college/university;university student;borussia;5;3;4;4;4;1;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+737;male;25;native;college/university;university student;borussia;5;6;4;6;5,25;2;1;9;9;1;5;9;45;1;9;9;9;5;1;13,62087399;0;1
+742;male;27;native;college/university;university student;borussia;6;7;6;6;6,25;2;4;7;9;6;5;6;21,16913877;4;4;4;5;4;5;21,77702382;2;1
+748;male;29;native;college/university;university student;borussia;7;7;5;7;6,5;1;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;0;1
+749;male;23;native;Abitur;university student;borussia;6;5;5;6;5,5;1;2;9;9;9;1;5;10,0606898;5;9;9;8;1;1;1,50936474;9;1
+750;male;30;native;other;employed;borussia;4;4;4;4;4;1;9;9;9;9;1;1;-7,815293547;1;9;9;9;1;1;6,815293547;0;1
+756;male;22;native;Abitur;university student;borussia;5;4;3;4;4;1;1;9;9;6;3;9;28,14160123;1;9;9;8;1;9;17,94326306;0;1
+757;male;21;native;Abitur;university student;borussia;2;2;4;1;2,25;2;1;9;9;1;1;9;37,0928373;1;9;9;9;1;9;15,26020471;5;1
+759;male;24;native;college/university;university student;borussia;7;7;6;7;6,75;2;1;9;9;9;1;1;7,815293547;2;8;9;8;2;2;9,11644305;1;1
+760;female;26;native;Abitur;university student;borussia;7;7;5;7;6,5;2;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;1
+761;male;33;native;Realschule;university student;borussia;5;7;3;7;5,5;1;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;10;1
+763;male;24;very good;Abitur;university student;borussia;6;5;4;5;5;2;3;9;7;5;5;6;29,87129208;5;6;6;6;5;4;17,16595653;4;1
+765;male;27;native;college/university;university student;borussia;5;6;2;6;4,75;2;9;9;9;9;1;1;-7,815293547;9;9;9;9;1;1;-8,815293547;0;1
+766;male;20;native;Abitur;university student;borussia;5;6;6;7;6;1;1;9;9;5;5;9;34,87532834;1;9;9;5;2;8;26,70459995;2;1
+767;male;21;native;Abitur;university student;borussia;4;3;3;5;3,75;1;1;9;9;9;1;9;16,26020471;1;9;9;9;1;1;6,815293547;0;1
+768;male;23;native;college/university;university student;borussia;6;5;3;6;5;1;1;9;9;9;5;9;23,83874018;1;9;9;5;5;9;33,87532834;3;1
+769;male;24;native;college/university;university student;borussia;4;6;6;6;5,5;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;2;1
+773;male;24;native;college/university;university student;borussia;2;4;2;4;3;1;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;10;1
+774;male;23;native;college/university;university student;borussia;6;5;6;7;6;2;1;9;9;5;5;9;34,87532834;1;9;9;9;1;1;6,815293547;4;1
+780;male;25;native;Abitur;university student;borussia;6;6;5;6;5,75;1;1;9;9;6;5;9;32,15810372;1;9;9;6;5;9;31,15810372;5;1
+781;male;28;native;college/university;university student;borussia;7;6;6;4;5,75;2;1;9;9;7;1;1;12,8243981;1;9;9;8;3;7;19,44580817;5;1
+783;female;26;native;college/university;university student;borussia;5;5;5;5;5;2;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;0;1
+786;male;23;native;Abitur;university student;borussia;5;6;5;5;5,25;1;1;9;9;1;5;9;45;1;9;9;1;1;9;36,0928373;5;1
+789;male;23;native;college/university;university student;borussia;6;6;5;6;5,75;1;1;9;9;7;1;9;21,50143432;9;1;9;9;1;1;-17,26020471;10;1
+794;male;27;native;college/university;university student;borussia;7;7;7;7;7;1;7;9;9;6;4;9;18,35227099;6;8;9;8;1;2;-0,536076701;0;1
+795;male;24;native;college/university;university student;schalke;5;4;5;5;4,75;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+797;female;20;very good;other;university student;borussia;5;6;4;6;5,25;1;1;9;9;4;4;9;35,51043301;1;9;9;7;4;5;21,91510629;7;1
+799;male;25;native;college/university;university student;schalke;6;6;3;6;5,25;1;1;9;9;4;5;9;37,48241143;1;9;9;5;5;9;33,87532834;0;1
+802;male;27;native;college/university;employed;borussia;3;5;4;5;4,25;2;3;9;9;6;3;4;18,74134045;3;9;9;6;4;4;19,70058522;3;1
+812;male;27;native;Abitur;university student;borussia;6;4;5;4;4,75;2;1;9;9;5;4;1;23,88962452;1;9;9;4;5;9;36,48241143;8;1
+813;male;37;native;Abitur;university student;borussia;4;4;4;4;4;1;5;3;6;9;7;3;8,087879975;9;1;1;3;3;3;9,768144561;5;1
+816;female;27;native;college/university;university student;schalke;7;3;3;7;5;2;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;3;1
+821;male;25;native;Abitur;university student;borussia;6;6;6;6;6;2;1;9;9;5;5;9;34,87532834;1;9;9;3;5;9;39,07289005;0;1
+822;male;25;native;college/university;university student;borussia;5;5;2;4;4;1;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;1
+823;male;32;native;Abitur;university student;borussia;6;7;5;7;6,25;1;1;9;9;6;5;9;32,15810372;5;5;9;7;1;1;-0,041164339;5;1
+831;male;22;native;Abitur;university student;schalke;3;3;5;4;3,75;1;1;9;9;9;1;1;7,815293547;1;9;9;1;5;9;44;0;1
+832;male;24;native;college/university;university student;schalke;5;5;5;7;5,5;1;1;9;9;6;1;9;24,19625259;1;9;9;7;1;1;11,8243981;0;1
+833;female;22;native;college/university;university student;borussia;7;4;4;7;5,5;2;1;9;9;5;5;9;34,87532834;1;9;9;1;5;9;44;0;1
+835;male;24;native;college/university;university student;borussia;6;7;6;6;6,25;2;1;9;9;7;1;1;12,8243981;1;9;9;8;1;1;9,385176987;3;1
+843;male;22;very good;Abitur;university student;borussia;4;5;6;6;5,25;1;1;9;9;4;5;6;34,15265316;1;9;8;6;5;9;32,08485293;7;1
+846;male;22;native;Abitur;university student;schalke;6;7;6;7;6,5;2;1;9;9;1;1;9;37,0928373;1;9;9;9;1;1;6,815293547;10;1
+848;male;22;native;college/university;university student;borussia;5;6;5;6;5,5;1;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+850;female;20;native;NA;NA;borussia;7;7;6;7;6,75;2;9;9;9;9;1;1;-7,815293547;7;2;9;9;1;1;-12,21884228;10;1
+851;female;24;native;college/university;university student;borussia;7;6;7;5;6,25;1;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+858;female;28;native;college/university;university student;borussia;5;6;4;6;5,25;2;1;9;9;1;1;9;37,0928373;1;9;9;1;1;9;36,0928373;0;1
+859;male;20;native;Abitur;university student;borussia;7;5;5;7;6;1;1;9;9;5;5;9;34,87532834;1;9;9;4;5;9;36,48241143;5;1
+860;male;24;native;Abitur;university student;borussia;6;5;5;5;5,25;2;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;1
+865;female;26;native;college/university;university student;borussia;7;6;5;7;6,25;1;1;9;9;5;5;9;34,87532834;5;5;9;9;4;4;2,848179461;3;1
+867;male;26;native;college/university;employed;schalke;6;5;4;2;4,25;1;1;9;9;4;5;9;37,48241143;1;9;9;7;1;1;11,8243981;5;1
+868;male;28;very good;Abitur;university student;borussia;7;7;6;7;6,75;2;1;9;9;5;5;9;34,87532834;9;1;9;9;1;1;-17,26020471;7;1
+874;male;32;native;college/university;employed;borussia;2;2;2;3;2,25;2;1;9;9;5;1;9;26,87253899;1;9;9;5;5;9;33,87532834;5;1
+877;male;25;native;college/university;university student;borussia;6;5;5;6;5,5;1;1;9;9;9;1;9;16,26020471;9;9;9;9;1;1;-8,815293547;5;1
+880;male;26;native;Abitur;university student;borussia;5;5;4;6;5;1;4;7;6;5;3;7;23,96248897;7;7;5;4;1;2;9,520784314;3;1
+881;male;26;native;college/university;university student;borussia;5;6;4;4;4,75;1;5;1;8;9;2;1;-6,695382777;5;1;9;9;1;9;-1;2;1
+882;male;25;native;college/university;university student;borussia;7;6;5;7;6,25;2;9;1;9;9;1;1;-16,26020471;6;9;9;9;1;1;-3,02136494;6;1
+884;male;23;native;Abitur;university student;borussia;5;5;3;6;4,75;1;1;9;9;2;5;9;42,56679895;1;9;9;4;4;9;34,51043301;3;1
+887;male;23;native;Abitur;university student;borussia;5;6;4;7;5,5;2;1;9;9;9;1;1;7,815293547;1;9;9;5;3;6;26,50767547;0;1
+891;male;22;very good;Abitur;university student;borussia;6;6;6;7;6,25;2;1;9;9;6;5;9;32,15810372;1;9;9;6;1;1;14,47525509;3;1
+892;female;23;native;college/university;NA;borussia;5;5;3;6;4,75;1;1;9;9;4;6;9;39,47245985;1;9;9;4;6;8;37,43730149;7;1
+899;male;21;native;Abitur;university student;schalke;2;2;3;3;2,5;2;1;9;9;9;1;1;7,815293547;1;9;9;1;5;9;44;3;1
+900;female;30;native;college/university;university student;borussia;5;6;4;7;5,5;1;1;9;9;9;1;9;16,26020471;9;9;9;9;1;1;-8,815293547;5;1
+904;female;28;native;college/university;employed;borussia;5;5;5;5;5;2;6;5;4;2;4;5;29,08338148;6;4;6;5;5;7;19,97349342;6;1
+905;male;27;native;Abitur;university student;schalke;7;7;7;7;7;1;1;9;6;6;3;6;27,43972795;1;9;6;3;4;6;36,83276127;8;1
+908;male;20;native;Abitur;university student;borussia;6;7;4;4;5,25;1;1;9;6;3;3;4;33,48926538;1;9;9;4;3;5;28,0773315;6;1
+910;male;27;native;college/university;university student;borussia;5;6;3;6;5;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+912;male;20;native;Abitur;university student;schalke;6;7;5;6;6;2;1;9;9;9;5;9;23,83874018;9;9;9;9;1;1;-8,815293547;8;1
+918;male;24;native;college/university;university student;borussia;7;7;7;7;7;1;1;9;9;5;1;9;26,87253899;1;9;9;5;1;9;25,87253899;7;1
+928;male;25;native;college/university;university student;borussia;5;6;3;6;5;1;1;9;9;9;1;1;7,815293547;5;9;9;8;1;1;1,50936474;3;1
+929;male;22;native;Abitur;university student;borussia;5;6;5;5;5,25;2;1;9;9;9;1;1;7,815293547;2;9;9;5;5;9;32,08485293;0;1
+930;female;28;native;college/university;other;borussia;5;6;6;7;6;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+932;female;24;native;college/university;university student;schalke;3;4;4;4;3,75;1;1;9;9;3;5;9;40,07289005;1;9;9;5;4;9;31,90524292;6;1
+937;male;19;very good;Abitur;Ph.D. student;borussia;2;4;1;5;3;1;1;9;9;3;4;9;38,11827637;1;9;5;3;5;6;39,86532863;10;1
+938;male;23;native;Abitur;university student;borussia;6;6;6;7;6,25;2;1;9;9;9;1;1;7,815293547;1;9;9;5;3;5;25,46030581;0;1
+940;female;22;native;Abitur;university student;borussia;7;7;6;6;6,5;1;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;0;1
+948;male;24;native;college/university;university student;schalke;5;6;4;7;5,5;2;1;9;5;4;5;1;32,3545796;1;9;9;4;5;5;32,09394798;10;1
+957;male;36;native;Abitur;university student;borussia;5;5;5;4;4,75;2;1;9;9;4;5;9;37,48241143;1;9;9;6;3;9;27,14160123;10;1
+965;male;22;native;Abitur;university student;borussia;6;6;4;5;5,25;1;1;9;9;9;1;9;16,26020471;9;1;9;9;1;1;-17,26020471;9;1
+972;female;29;very good;college/university;university student;borussia;5;6;4;6;5,25;2;1;9;9;5;3;9;30,84380741;1;9;9;5;6;2;27,86441134;2;1
+975;male;20;native;Abitur;university student;borussia;6;6;4;6;5,5;1;5;5;6;7;8;1;16,52579639;9;2;9;9;1;1;-16,2551187;1;1
+977;male;29;native;Abitur;university student;borussia;3;5;2;2;3;1;1;9;9;6;3;8;27,09068578;1;9;9;6;4;8;28,12405349;0;1
+978;male;29;very good;Realschule;retiree;borussia;4;7;5;7;5,75;2;9;9;9;9;1;1;-7,815293547;9;1;9;9;1;1;-17,26020471;0;1
+982;male;21;very good;college/university;university student;borussia;5;4;4;4;4,25;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;2;1
+984;male;21;native;Abitur;university student;borussia;7;7;7;7;7;2;6;6;9;9;2;1;-3,767123919;6;7;9;9;3;2;-1,241752909;4;1
+985;male;22;native;college/university;university student;borussia;5;3;3;6;4,25;1;1;8;9;5;4;6;28,93753074;7;4;9;7;3;3;0,036914465;3;1
+994;male;27;native;college/university;university student;schalke;2;2;4;4;3;1;1;9;9;4;1;1;20,69066851;1;9;9;1;1;1;27,61045967;0;1
+997;male;20;native;Abitur;university student;schalke;6;6;5;5;5,5;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;6;12,04563706;8;1
+1004;male;25;native;college/university;university student;borussia;5;7;4;5;5,25;1;1;9;9;5;4;9;32,90524292;1;9;9;6;5;9;31,15810372;3;1
+1011;male;25;native;college/university;employed;borussia;5;5;6;6;5,5;2;1;1;9;9;1;1;0;1;9;9;9;1;1;6,815293547;0;1
+1014;male;22;native;Abitur;university student;borussia;5;5;4;4;4,5;1;1;9;8;5;5;7;33,48926538;1;9;9;6;3;7;24,82783;6;1
+1018;male;25;native;Abitur;employed;borussia;5;7;5;7;6;2;1;9;9;5;5;9;34,87532834;9;1;9;9;1;1;-17,26020471;7;1
+1020;female;21;native;Abitur;university student;borussia;3;3;3;3;3;2;5;9;7;4;5;8;31,2798057;4;8;5;4;3;3;22,96248897;0;1
+1021;male;60;native;college/university;employed;schalke;6;7;5;7;6,25;1;1;9;9;4;5;9;37,48241143;9;1;9;9;1;1;-17,26020471;7;1
+1033;female;21;native;college/university;university student;borussia;7;7;2;2;4,5;2;1;9;9;4;5;9;37,48241143;3;9;9;4;5;6;29,66644974;5;1
+1037;female;20;native;Abitur;university student;borussia;5;6;4;5;5;2;1;9;9;5;5;9;34,87532834;5;9;9;6;4;6;17,83561208;5;1
+1045;female;23;native;college/university;university student;schalke;6;5;4;6;5,25;1;1;9;9;7;2;5;18,94978793;1;9;9;7;3;3;17,73336164;1;1
+1046;female;24;native;college/university;university student;borussia;6;7;4;5;5,5;1;1;9;9;5;1;9;26,87253899;9;1;9;9;1;1;-17,26020471;0;1
+1049;male;27;native;Abitur;employed;schalke;2;2;3;1;2;1;5;9;9;5;1;9;19,2786008;9;9;9;9;1;1;-8,815293547;0;1
+1056;male;24;native;Abitur;university student;schalke;6;7;3;7;5,75;2;1;9;9;9;1;1;7,815293547;6;9;9;9;1;1;-3,02136494;2;1
+1057;male;26;native;college/university;university student;borussia;7;7;6;7;6,75;2;2;9;9;6;5;9;30,2916961;8;1;9;9;2;2;-13,39799565;10;1
+1062;male;48;very good;Abitur;employed;borussia;6;7;5;7;6,25;2;6;7;8;8;2;2;1,218875235;8;6;8;9;1;2;-8,733598099;1;1
+1071;male;18;native;other;school student;borussia;6;7;7;7;6,75;1;3;9;7;4;3;2;23,657997;2;8;8;5;4;7;28,0064159;3;1
+1072;female;23;native;college/university;university student;borussia;6;7;5;7;6,25;1;1;9;9;9;1;9;16,26020471;9;9;9;9;1;1;-8,815293547;5;1
+1073;male;24;native;college/university;university student;borussia;6;6;5;5;5,5;2;5;9;9;9;1;1;0;5;4;9;9;1;1;-6,110417561;0;1
+1074;male;25;native;college/university;university student;borussia;7;6;4;7;6;1;1;9;9;9;1;1;7,815293547;9;9;9;9;1;1;-8,815293547;5;1
+1083;male;22;native;college/university;university student;borussia;7;7;5;7;6,5;1;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+1085;male;25;native;Abitur;university student;borussia;6;5;6;6;5,75;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+1087;male;24;native;Abitur;university student;borussia;1;4;2;3;2,5;2;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;1
+1089;male;50;native;Hauptschule;unemployed;borussia;6;6;4;6;5,5;1;1;9;6;5;4;7;33,48616882;5;5;9;6;4;1;7,945381834;2;1
+1090;male;22;native;Abitur;university student;borussia;6;6;3;3;4,5;2;1;9;9;9;1;9;16,26020471;1;9;9;9;1;1;6,815293547;1;1
+1095;male;28;native;Realschule;employed;borussia;4;7;4;6;5,25;1;1;9;9;5;5;9;34,87532834;1;9;9;5;5;9;33,87532834;0;1
+1096;male;31;native;college/university;employed;schalke;3;5;4;5;4,25;2;1;9;9;5;5;9;34,87532834;2;9;9;5;4;8;29,01373335;0;1
+1101;male;22;native;Abitur;university student;borussia;6;7;4;7;6;1;1;9;9;1;5;9;45;1;9;9;1;5;9;44;0;1
+1102;female;25;native;Abitur;university student;borussia;6;5;4;4;4,75;1;1;9;9;1;1;9;37,0928373;1;9;9;9;1;9;15,26020471;5;1
+1104;female;27;native;Abitur;university student;borussia;2;1;1;1;1,25;2;9;1;1;9;1;1;-15,01836063;9;5;3;9;1;1;-11,46374878;1;1
+1110;male;22;native;Abitur;university student;borussia;6;6;5;5;5,5;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+1143;female;24;native;college/university;university student;borussia;3;4;2;2;2,75;2;1;9;9;1;3;9;41,03847312;2;9;9;9;1;9;13,26071158;10;1
+1146;male;25;very good;Abitur;university student;borussia;7;7;4;6;6;1;1;9;9;5;5;8;33,82208522;5;9;9;7;1;1;3,879273783;6;1
+1148;female;23;native;college/university;university student;borussia;7;7;5;7;6,5;2;1;9;9;9;1;1;7,815293547;7;9;9;9;1;1;-4,814074834;3;1
+1152;male;23;native;Abitur;university student;borussia;6;6;4;6;5,5;1;1;9;9;9;5;9;23,83874018;1;9;9;9;1;1;6,815293547;0;1
+1154;male;29;very good;college/university;university student;borussia;5;5;3;4;4,25;2;1;9;9;9;1;1;7,815293547;3;9;9;9;1;1;3,037710621;7;1
+1155;female;27;native;college/university;university student;schalke;2;3;1;6;3;1;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;0;1
+1157;male;23;native;Abitur;university student;borussia;7;7;6;7;6,75;1;8;3;9;8;2;1;-8,506817532;4;8;5;2;6;8;41,78320566;8;1
+1158;male;22;native;Abitur;university student;schalke;6;6;4;7;5,75;2;1;9;9;5;5;9;34,87532834;1;9;9;9;1;1;6,815293547;10;1
+1160;male;26;very good;college/university;university student;borussia;5;6;2;5;4,5;2;1;9;1;9;8;2;29,38901147;7;8;9;1;1;9;24,99778477;7;1
+1163;male;22;native;college/university;university student;borussia;7;7;6;7;6,75;2;1;9;9;6;2;7;23,74949449;5;9;9;6;1;6;12,04848307;10;1
+1166;male;26;native;Abitur;university student;borussia;6;7;5;7;6,25;1;4;7;7;3;2;8;28,05738923;7;5;9;7;2;3;-0,499612901;7;1
+1168;male;26;native;college/university;university student;borussia;4;6;6;6;5,5;2;2;8;9;4;7;8;38,50505973;7;7;6;6;3;7;13,16964434;5;1
+1170;male;23;native;Abitur;university student;borussia;5;5;4;5;4,75;1;9;9;9;4;1;9;13,66460038;9;1;9;9;5;2;-11,89550368;0;1
+1176;female;18;native;college/university;university student;schalke;5;5;6;6;5,5;1;1;9;9;6;1;6;20,90556934;5;9;9;9;1;1;-1;5;1
+1178;male;31;native;Abitur;university student;schalke;6;4;5;6;5,25;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;10;1
+1179;male;21;native;Abitur;university student;borussia;3;4;3;2;3;1;1;9;9;7;3;3;18,73336164;1;9;9;9;1;1;6,815293547;5;1
+1184;female;21;native;Abitur;university student;borussia;6;5;4;6;5,25;2;1;9;9;6;3;6;24,77514057;3;9;9;6;3;8;22,42128259;4;1
+1185;male;28;native;college/university;university student;borussia;2;6;4;2;3,5;1;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;4;1
+1187;male;32;native;Abitur;employed;borussia;6;7;5;5;5,75;2;1;9;9;5;1;9;26,87253899;3;9;9;6;2;1;12,34872711;7;1
+1189;male;26;native;college/university;university student;schalke;5;4;4;6;4,75;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1
+1191;male;27;native;college/university;employed;borussia;7;6;7;7;6,75;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;5;1
+1196;male;24;native;college/university;university student;schalke;6;7;5;6;6;2;1;9;9;1;1;9;37,0928373;1;9;9;5;1;8;24,84761022;0;1
+1197;male;38;native;Abitur;employed;borussia;5;6;5;6;5,5;1;1;9;9;4;5;9;37,48241143;1;9;9;4;5;9;36,48241143;5;1
+1198;male;25;native;Abitur;employed;borussia;6;6;6;6;6;1;1;9;9;5;5;9;34,87532834;5;9;9;7;1;1;3,879273783;10;1
+1199;female;54;native;Abitur;employed;schalke;4;4;3;4;3,75;2;1;1;9;9;1;1;0;5;9;9;7;1;1;3,879273783;2;1
+1201;male;22;native;NA;university student;schalke;5;6;4;5;5;1;1;9;8;5;5;2;27,76994729;1;9;8;5;5;9;34,81608075;7;1
+1204;male;33;native;college/university;employed;borussia;5;5;5;6;5,25;2;9;1;9;9;1;1;-16,26020471;1;1;9;9;1;1;-1;5;1
+1208;male;22;native;Abitur;university student;borussia;7;7;5;7;6,5;1;1;9;9;1;1;9;37,0928373;1;9;9;5;1;9;25,87253899;2;1
+1210;male;25;native;college/university;university student;schalke;5;7;2;7;5,25;1;1;9;9;4;5;8;36,44444176;1;9;9;3;5;9;39,07289005;1;1
+1211;female;31;native;college/university;Ph.D. student;schalke;4;3;2;5;3,5;2;1;9;9;8;2;3;14,20393795;1;9;9;7;2;3;15,74378039;2;1
+1213;female;22;native;college/university;employed;schalke;7;5;4;6;5,5;1;1;9;9;4;5;9;37,48241143;9;9;9;9;1;1;-8,815293547;10;1
+1214;male;26;native;college/university;other;schalke;6;5;2;4;4,25;2;1;9;9;9;1;1;7,815293547;1;9;9;9;1;1;6,815293547;0;1

@@ -1,0 +1,17 @@
+Field,Meaning in this study,Source
+participant_id,"HT1_ (Study 1) or HT2_ (Study 2) followed by the row (4 digits) in the authors' data file.",row of data_study1.csv / data_study2.csv
+session_status,"complete for everyone.",
+role,"allocator or recipient in the game; sender for the SVO items (Study 2).",player_role
+game,"Study 1: 1 = the game. Study 2: 1 = SVO Slider Measure, 2 = the game.",
+stage,"svo (one SVO item), allocation (the allocator's split), deduction (the recipient's decision), result (Study 1 payoff screen).",
+round,"Study 2: the SVO item, 1-15 (standard order; the order shown is not recorded).",
+response_order,"0 for the game decision in Study 1; 0-14 for the SVO items and 15 for the game decision in Study 2.",
+partner_id,"Study 1: participant_id of the other player in the game (blank if not in the file).",partner
+question_id,"Source variable: svoK_me_svoK_other, choice_player1, choice_player2.",
+question,"The question as printed in the text.",original German materials
+response_set,"SVO: the nine allocations (you/other); allocation: 5 | 2,50; deduction: 7,50 | 5 | 2,50 | 0 (Euro).",
+response,"SVO: the chosen allocation (you/other points); allocation: Euro given; deduction: Euro taken from the allocator.",svoK_me / svoK_other; choice_player1; choice_player2
+feedback,"deduction: partner_1_item_1 = Euro received from the allocator. Study 1 result: allocator partner_1_item_1 = Euro the recipient took, item_1 = own payoff; recipient item_1 = Euro taken, item_2 = own payoff (as z-Tree prints them, e.g. 2.50).",fairness; partner's choice_player2
+age,"Age in years.",age
+gender,"female or male.",sex
+education,"Abitur, University degree or No degree (blank if NA).",education

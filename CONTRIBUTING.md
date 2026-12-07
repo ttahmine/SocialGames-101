@@ -2,10 +2,12 @@
 
 | Task | Link | Contributor |
 |------|------|-------------|
-| Altruism and parochialism in intergroup conflict (Studies 3 and 5) | [Link](https://osf.io/rg6vy/) | Isabel Thielmann |
+| Altruism and parochialism in intergroup conflict (Studies 1, 2, 3 and 5) | [Link](https://osf.io/rg6vy/) | Isabel Thielmann |
 | Dictator games with partners from different nations and moral positions (Study 2) | [Link](https://osf.io/c4xhy/) | Angela Dorrough |
 | Situational affordances and cooperation (Study 2) | [Link](https://osf.io/br8kf/) | Isabel Thielmann |
 | Parochial reciprocity | [Link](https://osf.io/f74be/) | Isabel Thielmann |
+| Forgiveness and retaliation in the uncostly retaliation game (Studies 1 and 2) | [Link](https://osf.io/ntmhv/) | Isabel Thielmann |
+| Negotiating public good cooperation (lab part) | [Link](https://osf.io/sx5b2/) | Dorothee Mischkowski |
 | Personality and out-group harm (Study 2) | [Link](https://osf.io/5d642/) | Isabel Thielmann |
 | Repeated prisoner's dilemma with ingroup and outgroup partners | [Link](https://doi.org/10.3389/fpsyg.2015.00476) | Angela Dorrough |
 | Race for power in public goods games with punishment | [Link](https://doi.org/10.1002/bdm.1976) | Angela Dorrough |

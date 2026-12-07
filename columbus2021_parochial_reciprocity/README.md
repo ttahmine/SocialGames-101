@@ -30,9 +30,10 @@ reminder, and the two allocations ("Green pool: <<50>>, Orange pool: <<10>>, Pur
 
 ## Limitations
 
-- **ORDER ASSUMED:** Qualtrics randomized the order of the two SVO blocks, the six items in each, the two belief
-  questions and the two allocations, and did not record it. The text uses the file order (Democrat first, items
-  1-6, other group first, "implemented" first).
+- **Order of events:** Qualtrics randomized the order of the two SVO blocks, the six items in each, the two belief
+  questions and the two allocations. The OSF data do not include it, so Simon Columbus sent the clean data with
+  Qualtrics' display-order columns (4 December 2026). The text follows each person's recorded order
+  (`original_data/display_order.csv`, made by `make_display_order.py`).
 - The SVO allocations were shown in a grid; the line "For you/For other: ..." and the response sentences are ours.
 - Comprehension questions (up to three tries) are not in the text.
 - A few people restarted part 2 (same Prolific id); the first complete attempt in the file is kept. Republicans recruited as

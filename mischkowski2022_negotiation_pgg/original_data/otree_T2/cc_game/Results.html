@@ -1,0 +1,33 @@
+{{ block title }}{{ endblock }}
+{{ block content }}
+
+    <p>
+        Sie haben mit einem Betrag von 8€ begonnen,
+        von welchem sie {{ player.contribution }} beigesteuert haben. <br>
+        Ihre gesamte Gruppe hat {{ group.total_contribution }} beigetragen. Durch Verdopplung der Beiträge entsteht
+        ein gemeinsames Gut von {{ player.group.public_good_total }}, von welchem
+        jede*r von Ihnen {{ group.individual_share }} erhält.<br>
+        <b>Sie erhalten somit insgesamt {{ player.T2_payoff }}, also {{ T2_payoff_euro }}.</b><br>
+    </p>
+    <p>
+        Im folgenden sehen Sie die Erträge der anderen Spieler:
+    </p>
+    <table>
+        <tr>
+            <th>Person</th>
+            <th>Ertrag</th>
+        </tr>
+        {{ for other in others }}
+        <tr>
+        <td style="width:105px"> {{ other.role }} </td>
+        <td>{{ other.T2_payoff }}</td>
+        </tr>
+        {{ endfor }}
+    </table>
+    <br>
+    <i><b>Damit beträgt Ihre Auszahlung für diesen Teil der Studie {{ T2_payoff_euro }}.
+        Für den ersten Teil, den Online-Teil, erhalten Sie {{ T1_payoff_euro }}.
+        In Summe erhalten Sie somit {{ participant.payoff_plus_participation_fee() }} für Ihre Studienteilnahme.</b></i>
+    {{ next_button }}
+
+{{ endblock }}

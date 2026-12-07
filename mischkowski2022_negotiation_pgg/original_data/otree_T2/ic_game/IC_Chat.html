@@ -1,0 +1,111 @@
+{{ block styles }}
+    <style>
+        tr:nth-child(even) {background-color: #f2f2f2;}
+    </style>
+
+{{ endblock }}
+{{ block content }}
+<body>
+<p>
+    Sie sind <span style="color:steelblue"> {{ player.role }}</span>.<br>
+    Weitere teilnehmende Personen sind:<br>
+    {{ if player.id_in_group != 1 and p1_participated }} Person A<br>{{ endif }}
+    {{ if player.id_in_group != 2 and p2_participated }} Person B<br>{{ endif }}
+    {{ if player.id_in_group != 3 and p3_participated }} Person C<br>{{ endif }}
+    {{ if player.id_in_group != 4 and p4_participated }} Person D<br>{{ endif }}<br>
+    Jede Person verfügt über einen Betrag von {{ C.ENDOWMENT }}.<br>
+    Bitte schlagen Sie nur Cent-Beträge vor, die durch 10 teilbar sind.<br><br>
+</p>
+<table class="table" style="width:650px">
+    <tr>
+      <th>Person</th>
+      <th>Vorschlag</th>
+    </tr>
+    {{ if p1_participated }}
+        <tr>
+            <td>{{ if player.id_in_group == 1 }} <span style="color:steelblue">Person A (Sie)</span> {{ else }} Person A {{ endif }}</td>
+            <td id="Player1" ></td>
+        </tr>
+    {{ endif }}
+    {{ if p2_participated }}
+        <tr>
+            <td>{{ if player.id_in_group == 2 }} <span style="color:steelblue">Person B (Sie)</span> {{ else }} Person B {{ endif }}</td>
+            <td id="Player2" ></td>
+        </tr>
+    {{ endif }}
+    {{ if p3_participated }}
+        <tr>
+            <td>{{ if player.id_in_group == 3 }} <span style="color:steelblue">Person C (Sie)</span> {{ else }} Person C {{ endif }}</td>
+            <td id="Player3" ></td>
+        </tr>
+    {{ endif }}
+    {{ if p4_participated }}
+        <tr>
+            <td>{{ if player.id_in_group == 4 }} <span style="color:steelblue">Person D (Sie)</span> {{ else }} Person D {{ endif }}</td>
+            <td id="Player4" ></td>
+        </tr>
+    {{ endif }}
+</table>
+<p> Mein persönlicher Mindestbeitrag sollte bei
+<input id="inputbox" type="number" min="0" max="800" style="width: 42px" >
+    Cent liegen.
+<button type="button" onclick="sendValue();">Senden</button>
+</p>
+<script>
+
+  let Player1 = document.getElementById('Player1');
+  let Player2 = document.getElementById('Player2');
+  let Player3 = document.getElementById('Player3');
+  let Player4 = document.getElementById('Player4');
+  let inputbox = document.getElementById('inputbox');
+
+  window.onload = initFunction;
+
+  function initFunction() {
+      if(js_vars.player_id==1) {
+          Player1.style.color = "steelblue";
+      }
+      if(js_vars.player_id==2) {
+          Player2.style.color="steelblue";
+      }
+      if(js_vars.player_id==3) {
+          Player3.style.color="steelblue";
+      }
+      if(js_vars.player_id==4) {
+          Player4.style.color="steelblue";
+      }
+  }
+
+  function liveRecv(data) {
+      if(data.id_in_group==1) {
+          Player1.innerHTML = data.bid;
+      }
+      if(data.id_in_group==2) {
+          Player2.innerHTML = data.bid;
+      }
+      if(data.id_in_group==3) {
+          Player3.innerHTML = data.bid;
+      }
+      if(data.id_in_group==4) {
+          Player4.innerHTML = data.bid;
+      }
+  }
+
+  function sendValue() {
+    if(inputbox.value<0 || inputbox.value>800){
+        alert("Bitte geben Sie eine Zahl zwischen 0 und 800 ein");
+    }
+    else if(inputbox.value%10!=0){
+        alert("Bitte geben Sie eine durch 10 teilbare Zahl ein");
+    }
+    else{
+        liveSend(parseInt(inputbox.value));
+    }
+  }
+
+</script>
+<br><br>
+
+</body>
+
+{{ endblock }}
