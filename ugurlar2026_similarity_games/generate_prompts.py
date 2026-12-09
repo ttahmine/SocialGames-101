@@ -61,12 +61,17 @@ LISTING = {'similarity': 'sim_list', 'dissimilarity': 'dis_list'}
 RATINGS = ('rating_similar', 'rating_dissimilar')
 
 
+# Grammar error in the consent page's first paragraph, corrected in the text (rule 5) and listed in metadata.
+OVERVIEW_FIX = ('how they give resource allocation decisions', 'how they make resource allocation decisions')
+
+
 def overview(spec):
     """The first paragraph of the consent page's general information: what the session holds, and that the task
     is hypothetical. The rest of the consent page (eligibility, withdrawal, data storage, contacts) is left out."""
     info = spec['screens']['consent_info']['paragraphs']
     assert info[0] == 'General information:' and info[1].startswith('This study explores'), info[:2]
-    return info[:2]
+    assert info[1].count(OVERVIEW_FIX[0]) == 1
+    return [info[0], info[1].replace(*OVERVIEW_FIX)]
 
 
 def instructions(spec):
@@ -144,7 +149,7 @@ def metadata_for(spec):
             'worded_by_us': ['"(left blank)" for an empty listing line',
                              f'the response sentence "{spec["sentence"].format("...")}" and its response time '
                              '(the decision page\'s Page Submit timer)'],
-            **({'corrected_in_text': [f'"{old}" -> "{new}"' for old, new in spec['fixes']]} if spec['fixes'] else {}),
+            'corrected_in_text': [f'"{old}" -> "{new}"' for old, new in [OVERVIEW_FIX] + spec['fixes']],
             'data_redistribution_permission': 'unpublished study shared by the author (Pınar Uğurlar, 8 December '
                                               '2026); the consent form allows sharing anonymized data openly'}
     return metadata

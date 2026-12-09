@@ -157,8 +157,18 @@ def in_prompt_text(row):
     return row['stage'] in TEXT_STAGES
 
 
+ANSWER_LABEL = {'de': 'Ihre Antwort', 'sr': 'Vaš odgovor'}   # worded by us
+S1_ROUND = {'de': 'Runde {}', 'sr': 'Krug {}'}   # round headings, worded by us from the instructions
+
+
+def shown_with_options(row, label):
+    """A shown (unmarked) answer: the question, its options one per line in the order shown, then the answer."""
+    options = '\n'.join(f'- {o}' for o in row['response_set'].split(' | '))
+    return f"{row['question']}\n{options}\n{label}: {row['response']}"
+
+
 def preamble(rows):
-    shown = [f"{r['question']} {r['response']}" for r in rows if r['stage'] in SHOWN_STAGES]
+    shown = [shown_with_options(r, ANSWER_LABEL[language(rows)]) for r in rows if r['stage'] in SHOWN_STAGES]
     return shown + INSTRUCTIONS[language(rows)]
 
 
@@ -202,7 +212,9 @@ def metadata(rows):
                               'are printed weapon deliveries first, as in the German print.',
             'source_text': 'transcribed from screenshots ('
                            + ('German survey print' if lang == 'de' else 'Serbian live-run print') + ')',
-            'worded_by_us': [f'the colon after the slider label "{SLIDER_LABEL[lang]}" before each transfer'],
+            'worded_by_us': [f'the colon after the slider label "{SLIDER_LABEL[lang]}" before each transfer',
+                             f'the label "{ANSWER_LABEL[lang]}:" before the answer to the nationality and opinion '
+                             'questions, whose options are listed one per line'],
             'omissions': list(OMISSIONS),
             'data_redistribution_permission': 'not yet confirmed by the data owner; OSF project has no license'}
 
@@ -327,7 +339,7 @@ def s1_study(rows):
     lang = s1_lang(rows)
 
     def preamble(rows):
-        shown = [f"{r['question']} {r['response']}" for r in rows if r['stage'] in SHOWN_STAGES]
+        shown = [shown_with_options(r, ANSWER_LABEL[lang]) for r in rows if r['stage'] in SHOWN_STAGES]
         return shown + S1_INSTRUCTIONS[lang]
 
     def before(event, previous, rows):
@@ -355,7 +367,9 @@ def s1_study(rows):
                 'source_text': 'transcribed from screenshots ('
                                + ('German survey print, checked against the raw export\'s question labels'
                                   if lang == 'de' else 'Serbian live-run print') + ')',
-                'worded_by_us': [f'the colon after the slider label "{SLIDER_LABEL[lang]}" before each transfer'],
+                'worded_by_us': [f'the colon after the slider label "{SLIDER_LABEL[lang]}" before each transfer',
+                                 f'the label "{ANSWER_LABEL[lang]}:" before the answer to the country and '
+                                 'position questions, whose options are listed one per line'],
                 'omissions': ['consent and data protection information']
                 + (['the section heading "Dictator Game" above the instructions'] if lang == 'de' else [])
                 + ['gender, age and the question whether the participant knows about Russia\'s '
@@ -368,7 +382,9 @@ def s1_study(rows):
                 'data_redistribution_permission': 'not yet confirmed by the data owner; OSF project has no '
                                                   'license'}
 
-    return shared.Study(experiment=STUDY1, preamble=preamble, before=before,
+    # The instructions call the six decisions rounds ("Entscheidungsrunden", "od kruga do kruga"): rule 5.
+    rounds = shared.with_rounds(before, S1_ROUND[lang], ('dictator',))
+    return shared.Study(experiment=STUDY1, preamble=preamble, before=rounds,
                         sentences={'dictator': lambda r: f"{SLIDER_LABEL[lang]}: {mark(r['response'])}"},
                         question_sep={'dictator': '\n\n'}, validate=validate, fields=fields, metadata=metadata,
                         shown_stages=SHOWN_STAGES)
@@ -410,8 +426,19 @@ def s3_questions():
 S3_QSF = s3_questions()
 
 
+# Grammar and second-person fixes to the survey's own wording (PROMPT_RULES.md rule 5), listed in metadata.
+S3_FIXES = [('indicate to which group memberships you have been assigned to:',
+             'indicate to which group memberships you have been assigned:'),
+            ('I am member of the...', 'You are a member of the...'),
+            ('I am a member of the group that considers', 'You are a member of the group that considers'),
+            ('Imagine, you are a member', 'Imagine you are a member'),
+            ('between 0 and 100 Taler to this individual', 'between 0 and 100 Talers to this individual')]
+
+
 def s3_screen(tag, fields):
     text = s3_plain(S3_QSF[tag]['QuestionText'])
+    for old, new in S3_FIXES:
+        text = text.replace(old, new)
     text = re.sub(r'\$\{e://Field/([a-z_]+)\}', lambda m: fields[m.group(1)], text)
     if '${' in text:
         raise ValueError(f'Unpiped field in {tag}')
@@ -444,7 +471,7 @@ def s3_study(rows):
         nation = 'text_brown' if fields['own_nation'] == 'Brown' else 'text_purple'
         position = 'cond_justified' if fields['own_opinion'] == 'justified' else 'cond_unjustified'
         feedback = 'feedback_correct' if s3_correct(rows) else 'feedback_incorrect'
-        checks = [f"{r['question']} {r['response']}" for r in rows if r['stage'] == 'check']
+        checks = [shown_with_options(r, 'Your answer') for r in rows if r['stage'] == 'check']
         tags = ['Instructions', 'Example', 'Intro_Erion_1', 'Intro_Erion_2', nation, 'nation_condition_2',
                 'Intro_Erion_3', position]
         return ([s3_screen(t, fields) for t in tags] + [s3_screen('intro_group_rep', fields)] + checks
@@ -472,7 +499,10 @@ def s3_study(rows):
                                   'from the authors\' raw export); the two check questions\' options in the order '
                                   'shown (group_rep_nation_DO, group_rep_opinion_DO)',
                 'source_text': 'the authors\' Qualtrics file (alien_Study3.qsf), condition fields piped in',
-                'worded_by_us': [f'the colon after the slider label "{S3_SLIDER}" before each transfer'],
+                'worded_by_us': [f'the colon after the slider label "{S3_SLIDER}" before each transfer',
+                                 'the label "Your answer:" before the answer to the two group check questions, '
+                                 'whose options are listed one per line in the order shown'],
+                'corrected_in_text': [f'"{old}" -> "{new}"' for old, new in S3_FIXES],
                 'omissions': ['consent and data protection information',
                               'the pictures: the two example sliders (set to 20 and to 80), the map of Erion, the '
                               'alien of the participant\'s nation, and the partner on each game screen',
