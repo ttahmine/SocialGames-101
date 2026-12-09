@@ -7,7 +7,8 @@ Multinational investigation of cross-societal cooperation, *PNAS* ([OSF phgbs](h
 
 > **ORDER ASSUMED.** The six decisions with partners from different countries were shown in random order, and the
 > shared data do not record it. The records use the order of each print version. Each record says so in
-> `metadata.decision_order`. The study waits for the authors' raw exports to replace this guess.
+> `metadata.decision_order`. The authors told us in December 2026 that the order can no longer be recovered, so
+> this guess is final.
 
 **Question:** do people cooperate less with partners from other countries, and which countries?
 

@@ -8,6 +8,8 @@ What is removed (every row is kept):
 - clock times: StartDate, EndDate, RecordedDate (old exports: V8, V9). Old exports get duration_in_seconds = V9 - V8;
 - free text: every string column whose answers are not all numbers, single characters or the Qualtrics click states
   On/Off (comments, descriptions of imagined people, name initials), and any column a study lists in `extra_drop`.
+  A study can keep free-text columns that are part of its design (`keep_text`, e.g. a listing task shown before the
+  decision); it must check those answers itself.
 
 Kept answers are written as their SPSS value labels; unlabelled numbers as written (integers without a decimal
 point). source_row is the row number in the SPSS file, counting from 1.
@@ -34,7 +36,7 @@ def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def reduce(sav_path, extra_drop=()):
+def reduce(sav_path, extra_drop=(), keep_text=()):
     """Return (fields, rows, labels, removed) for the de-identified extract of one .sav file."""
     import pyreadstat
     frame, meta = pyreadstat.read_sav(str(sav_path))
@@ -44,7 +46,7 @@ def reduce(sav_path, extra_drop=()):
         label = (meta.column_names_to_labels.get(c) or '').strip()
         if c in IDENTIFIERS or c in extra_drop:
             removed[c] = label
-        elif meta.readstat_variable_types.get(c) == 'string' and c not in KEEP_STRINGS:
+        elif meta.readstat_variable_types.get(c) == 'string' and c not in KEEP_STRINGS and c not in keep_text:
             answers = [v for v in frame[c] if not _blank(v)]
             if not all(NUMBER.match(v) or v.strip() in CLICK or len(v.strip()) == 1 for v in answers):
                 removed[c] = label
@@ -77,8 +79,8 @@ def reduce(sav_path, extra_drop=()):
     return fields, rows, labels, removed
 
 
-def write(sav_path, out_dir, name, extra_drop=()):
-    fields, rows, labels, removed = reduce(sav_path, extra_drop)
+def write(sav_path, out_dir, name, extra_drop=(), keep_text=()):
+    fields, rows, labels, removed = reduce(sav_path, extra_drop, keep_text)
     with (out_dir / f'{name}_source.csv').open('w', encoding='utf-8', newline='') as stream:
         w = csv.DictWriter(stream, fieldnames=fields, lineterminator='\n')
         w.writeheader()

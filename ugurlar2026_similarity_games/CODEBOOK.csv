@@ -1,0 +1,17 @@
+Field,Meaning in this study,Source
+participant_id,"ST_ (exp1, trust game) or TS_ (exp2, take game) followed by the participant's row (3 digits) in the source file. The Prolific id is not used.",source_row of *_source.csv
+session_status,"complete for everyone: every kept participant finished the survey.",Finished
+duration,"Time in the survey, in seconds.",Duration__in_seconds_
+treatment,"similarity (listed five ways in which they and Player B might be similar) or dissimilarity (five ways in which they might differ); assigned at random by Qualtrics.",condition
+role,"trustor (exp1: Player A, who sends) or player A (exp2: both players take at once).",Word export of the survey
+game,"1: the one game, on the decision row; blank otherwise.",
+stage,"listing (the five listing answers, before the decision); transfer (exp1) or take (exp2): the decision; rating (how similar and how dissimilar the participant feels to Player B, after the decision, in random order); nationality; attention (attention check and self-reported attention).",Word export of the survey
+response_order,"0 for the decision, the only game response; blank for every other answer.",
+question_id,"Source variable: sim_list_1..5 or dis_list_1..5, tg_send or take_decision, rating_similar, rating_dissimilar, nationality, attention_check, attention_self.",*_source.csv
+question,"The screen text as shown, from the Word export (checked against the data's question labels). For the decision: the page without its $0-$10 options.",Word export; *_question_labels.json
+response_set,"The answers that could be given, in the order shown.",Word export; *_question_labels.json
+response,"The listing answer as typed (spaces collapsed; empty if left blank); the dollars sent (exp1) or taken (exp2), 0 to 10; the rating 1 to 7; the label of the chosen option otherwise.",*_source.csv
+rt,"Response time of the decision, in milliseconds: the decision page's Page Submit timer.",tg_send_timing_Page_Submit / take_decision_timing_Page_Submit
+age,"Age in years, as typed.",age
+gender,"female, male, non-binary or prefer not to say (survey options Woman, Man, Non-binary, Prefer not to say).",gender
+country_of_residence,"United States, or other (not specified) for the one participant who chose Other without naming a country.",residence; residence_2_TEXT

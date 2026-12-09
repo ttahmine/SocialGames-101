@@ -6,7 +6,8 @@ https://doi.org/10.1525/collabra.31036. Data and materials: [OSF zagkd](https://
 
 > **ORDER ASSUMED.** The ten trust decisions were shown in random order, and the shared data do not record it.
 > The records use the trustees' numbering (Person B1, B2, …, B10) as the order. Each record says so in
-> `metadata.decision_order`. The study waits for the authors' raw export to replace this guess.
+> `metadata.decision_order`. In December 2026 a co-author sent the files she still has; they are the same
+> cleaned data and do not record the order either, so the guess stays.
 
 **Question:** do people trust someone more who cares strongly about a social issue?
 

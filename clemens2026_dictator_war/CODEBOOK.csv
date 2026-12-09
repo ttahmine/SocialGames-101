@@ -1,15 +1,16 @@
 Field,Meaning in this study,Source
-participant_id,"Participant code PW2_ followed by the participant number of the source file (1-422).",participant
-participant_type,"type_1 is the participant's country (Germany or Serbia), as answered in the survey; it also sets the survey language (German or Serbian).",German (1 German; 0 Serbian)
-session_status,"complete for everyone: the shared file holds only completed sessions.",Prosociality_Study_2.csv
-role,"A: every participant decides as role A (the dictator) in all eight games.",Print versions
-game,"1-8: the dictator game with a partner from group 1-8 (codebook ""group""). ORDER ASSUMED: the games were shown in random order, which is not recorded; the number is the partner group, not the position shown. Blank for other rows.",group
-stage,"nationality (country question), opinion (the two questions on which group the participant identifies with; shown unmarked before the games), dictator (the game response).",Print versions
-response_order,"0-7 for the eight transfers, in the assumed order (groups 1-8). Blank for other rows.",assumed (see game)
-partner_type,"type_1 is the partner's country (Germany or Serbia); type_2 the partner's position: weapons_pro, weapons_contra (Europe's weapon deliveries to Ukraine) or sanctions_pro, sanctions_contra (Europe's economic sanctions against Russia).",group
-question_id,"nationality, opinion_weap, opinion_sanc; dictator rows group_<k>.",Prosociality_Study_2.csv column names
-question,"Wording the participant saw, in German or Serbian, transcribed from the print versions.",original_data/print/
-response_set,"Country: the options shown for Germany and Serbia (a third option, another country, is not in the data). Opinions: the two options shown. Dictator: 0-100 Taler in steps of 10 on a slider.",Print versions
-response,"Country and opinions: the chosen option as worded on screen. Dictator: Taler transferred of 100 (1 Taler = 0.5 cent).","German, opinion_weap, opinion_sanc (1 support, 2 oppose), transfer"
+participant_id,"Participant code: PW2_ (Study 2, exp1.csv), PW1_ (Study 1, exp2.csv) or PW3_ (Study 3, exp3.csv), followed by the participant number of the source file.",participant
+participant_type,"Study 1 and 2: type_1 is the participant's country (Germany or Serbia), as answered in the survey. Study 3: type_1 is the assigned alien nation (Brown or Purple), type_2 the assigned position on the attacking nation's military actions (justified or unjustified).","German (1 German; 0 Serbian); Study 3: nation, justified"
+session_status,complete for everyone: the shared files hold only completed sessions.,Prosociality_Study_1/2/3.csv
+treatment,"Study 1: identity_before_games or identity_after_games, the random block order of the identity questionnaire and the games (recorded in FL_13_DO). Study 3: the conflict condition, green_attacks_blue or blue_attacks_green. Not in Study 2.","display_order_study1.csv (FL_13_DO); display_order_study3.csv (attacking_nation, attacked_nation)"
+role,A: every participant decides as role A (the dictator) in all games.,Print versions
+game,"The partner group of the dictator game (codebook ""group""): 1-8 in Study 2, 1-6 in Study 1, 1-4 in Study 3. Study 2: ORDER ASSUMED, the games were shown in random order, which is not recorded; the number is the partner group, not the position shown. Blank for other rows.",group
+stage,"nationality (country question) and opinion (own position; Study 2: the two questions on which group the participant identifies with), both shown unmarked before the games; check (Study 3: the two group-membership check questions, shown unmarked); rating (Study 3: the two ratings of the attacker's military actions, not in the text); dictator (the game response).",Print versions
+response_order,"The position of the transfer among the participant's games, from 0. Study 2: assumed order (groups 1-8). Studies 1 and 3: the recorded display order (DictatorGame_DO, FL_90_DO). Blank for other rows.","Study 2: assumed; Studies 1 and 3: display_order_study1.csv, display_order_study3.csv"
+partner_type,"type_1 is the partner's country or alien nation, type_2 the partner's position. Study 2: Germany or Serbia; weapons_pro, weapons_contra (Europe's weapon deliveries to Ukraine) or sanctions_pro, sanctions_contra (Europe's sanctions against Russia). Study 1: Russia, Germany or Serbia; pro or contra (holds Russia's military actions in Ukraine justified or unjustified). Study 3: Brown or Purple; justified or unjustified (the Greens' military actions).",group
+question_id,"Study 2: nationality, opinion_weap, opinion_sanc; Study 1: nationality, ownposition; Study 3: mc_justified, care, group_rep_nation, group_rep_opinion; dictator rows group_<k>.",Source column names
+question,"Wording the participant saw (German, Serbian or English): Studies 1 and 2 transcribed from the print versions, Study 3 read from the Qualtrics file with the condition piped in.",original_data/print/; original_data/alien_Study3.qsf
+response_set,"Country: the options shown (Study 2 lists Germany and Serbia only; Study 1 also the third option, another country). Opinions and checks: the options shown, for the checks in the order shown (group_rep_nation_DO, group_rep_opinion_DO). Ratings: the 7-point scale. Dictator: 0-100 Taler in steps of 10 on a slider.",Print versions; display_order_study3.csv
+response,"Country, opinions and checks: the chosen option as worded on screen. Ratings: 1-7. Dictator: Taler transferred of 100 (Study 2: 1 Taler = 0.5 cent; Study 1: hypothetical, 10 Taler = 1 euro; Study 3: 1 Taler = 0.5 pence).","German, opinion_weap, opinion_sanc, ownposition, mc_justified, care, group_rep_*, transfer"
 age,Age in years.,age
 gender,"male, female or non-binary.",gender

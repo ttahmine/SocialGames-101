@@ -1,0 +1,235 @@
+{
+ "Status": {
+  "label": "Response Type",
+  "values": {
+   "0": "IP Address",
+   "1": "Survey Preview",
+   "2": "Survey Test",
+   "4": "Imported",
+   "8": "Spam",
+   "9": "Survey Preview Spam",
+   "12": "Imported Spam",
+   "16": "Offline",
+   "17": "Offline Survey Preview",
+   "32": "EX",
+   "40": "EX Spam",
+   "48": "EX Offline",
+   "132": "Reimported Imported",
+   "256": "Synthetic"
+  }
+ },
+ "Progress": {
+  "label": "Progress"
+ },
+ "Duration__in_seconds_": {
+  "label": "Duration (in seconds)"
+ },
+ "Finished": {
+  "label": "Finished",
+  "values": {
+   "0": "False",
+   "1": "True"
+  }
+ },
+ "DistributionChannel": {
+  "label": "Distribution Channel"
+ },
+ "UserLanguage": {
+  "label": "User Language"
+ },
+ "Last_Seen_Question_IDs": {
+  "label": "Last Seen Question IDs"
+ },
+ "consent": {
+  "label": "Declaration of consent\n\nI am 18 years of age or older. I have read and understood the statements above, and I freely consent to participate in the study. I agree to the above-described processing of my personal data.",
+  "values": {
+   "1": "Yes, I consent and would like to take part in this study",
+   "2": "No, I do not wish to participate"
+  }
+ },
+ "take_instr_timing_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "take_instr_timing_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "take_instr_timing_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "take_instr_timing_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "sim_list_1": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might be similar.\n\nWrite one answer per line. - 1."
+ },
+ "sim_list_2": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might be similar.\n\nWrite one answer per line. - 2."
+ },
+ "sim_list_3": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might be similar.\n\nWrite one answer per line. - 3."
+ },
+ "sim_list_4": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might be similar.\n\nWrite one answer per line. - 4."
+ },
+ "sim_list_5": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might be similar.\n\nWrite one answer per line. - 5."
+ },
+ "sim_list_timing_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "sim_list_timing_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "sim_list_timing_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "sim_list_timing_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "dis_list_1": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might differ.\n\nWrite one answer per line. - 1."
+ },
+ "dis_list_2": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might differ.\n\nWrite one answer per line. - 2."
+ },
+ "dis_list_3": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might differ.\n\nWrite one answer per line. - 3."
+ },
+ "dis_list_4": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might differ.\n\nWrite one answer per line. - 4."
+ },
+ "dis_list_5": {
+  "label": "Before you make your decision, please take a moment to think about Player B, the person you have been paired with.\n\nPlease list five ways in which you and Player B might differ.\n\nWrite one answer per line. - 5."
+ },
+ "dis_list_timing_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "dis_list_timing_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "dis_list_timing_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "dis_list_timing_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "take_decision": {
+  "label": "Your decision\n\nPlayer B has $10. Any amount of Player B's $10 that you do not take will be doubled for Player B. Player B is making the same decision about your $10 at the same time.\n\nHow many dollars do you take from Player B?",
+  "values": {
+   "0": "$0",
+   "1": "$1",
+   "2": "$2",
+   "3": "$3",
+   "4": "$4",
+   "5": "$5",
+   "6": "$6",
+   "7": "$7",
+   "8": "$8",
+   "9": "$9",
+   "10": "$10"
+  }
+ },
+ "take_decision_timing_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "take_decision_timing_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "take_decision_timing_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "take_decision_timing_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "rating_similar": {
+  "label": "How similar do you feel to Player B?",
+  "values": {
+   "1": "1Not at all",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7Extremely"
+  }
+ },
+ "rating_dissimilar": {
+  "label": "How dissimilar do you feel to Player B?",
+  "values": {
+   "1": "1Not at all",
+   "2": "2",
+   "3": "3",
+   "4": "4",
+   "5": "5",
+   "6": "6",
+   "7": "7Extremely"
+  }
+ },
+ "age": {
+  "label": "How old are you? (in years)"
+ },
+ "gender": {
+  "label": "What is your gender? - Selected Choice",
+  "values": {
+   "1": "Woman",
+   "2": "Man",
+   "3": "Non-binary",
+   "4": "Prefer to self-describe:",
+   "5": "Prefer not to say"
+  }
+ },
+ "gender_4_TEXT": {
+  "label": "What is your gender? - Prefer to self-describe: - Text"
+ },
+ "nationality": {
+  "label": "What is your nationality? - Selected Choice",
+  "values": {
+   "1": "American (U.S.)",
+   "2": "Other (please specify):"
+  }
+ },
+ "residence": {
+  "label": "What is your current country of residence? - Selected Choice",
+  "values": {
+   "1": "United States",
+   "2": "Other (please specify):"
+  }
+ },
+ "residence_2_TEXT": {
+  "label": "What is your current country of residence? - Other (please specify): - Text"
+ },
+ "attention_check": {
+  "label": "People differ in how carefully they read instructions. To show that you are reading this question, please select \"Somewhat disagree\" below.",
+  "values": {
+   "1": "Strongly disagree",
+   "2": "Disagree",
+   "3": "Somewhat disagree",
+   "4": "Neither agree nor disagree",
+   "5": "Somewhat agree",
+   "6": "Agree",
+   "7": "Strongly agree"
+  }
+ },
+ "attention_self": {
+  "label": "Did you pay attention during this study, and should we use your data in our analyses? (Your answer will not affect your payment.)",
+  "values": {
+   "1": "Yes, I paid attention; please use my data",
+   "2": "No, please do not use my data"
+  }
+ },
+ "end_timing_First_Click": {
+  "label": "Timing - First Click"
+ },
+ "end_timing_Last_Click": {
+  "label": "Timing - Last Click"
+ },
+ "end_timing_Page_Submit": {
+  "label": "Timing - Page Submit"
+ },
+ "end_timing_Click_Count": {
+  "label": "Timing - Click Count"
+ },
+ "condition": {
+  "label": "condition"
+ }
+}
