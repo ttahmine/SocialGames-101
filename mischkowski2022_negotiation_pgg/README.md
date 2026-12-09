@@ -60,7 +60,7 @@ the seriousness check. `metadata.in_authors_analysis_sample` marks the 217 peopl
   game second. For people who saw the public goods game first, two words are filled in by us: "die zweite der
   beiden Entscheidungssituationen" on the SVO page (screenshot: "erste") and the public goods page without
   "erneut" ("bitten wir Sie erneut, einige Entscheidungen zu treffen"). Each such record lists them in
-  `metadata.inferred_text`; to be confirmed by the authors.
+  `metadata.inferred_text`. This keeps the order of the two tasks clear and is kept as is (decided 9 December 2026).
 - The screenshots show only the first four SVO sliders; the other eleven are the standard items (Murphy et al.,
   2011) times 7, as in the session's slider file (`SVO_Fullx7.csv`), and the recorded sums match.
 - The oTree project of the online part sent on 4 December is a later copy for another study (2 € instead of 4 €,
