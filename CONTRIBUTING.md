@@ -3,7 +3,7 @@
 | Task | Link | Contributor |
 |------|------|-------------|
 | Altruism and parochialism in intergroup conflict (Studies 1, 2, 3 and 5) | [Link](https://osf.io/rg6vy/) | Isabel Thielmann |
-| Dictator games with partners from different nations and moral positions (Study 2) | [Link](https://osf.io/c4xhy/) | Angela Dorrough |
+| Dictator games with partners from different nations and moral positions (Studies 1 and 3) | [Link](https://osf.io/c4xhy/) | Angela Dorrough |
 | Situational affordances and cooperation (Study 2) | [Link](https://osf.io/br8kf/) | Isabel Thielmann |
 | Parochial reciprocity | [Link](https://osf.io/f74be/) | Isabel Thielmann |
 | Forgiveness and retaliation in the uncostly retaliation game (Studies 1 and 2) | [Link](https://osf.io/ntmhv/) | Isabel Thielmann |
@@ -11,7 +11,6 @@
 | Personality and out-group harm (Study 2) | [Link](https://osf.io/5d642/) | Isabel Thielmann |
 | Repeated prisoner's dilemma with ingroup and outgroup partners | [Link](https://doi.org/10.3389/fpsyg.2015.00476) | Angela Dorrough |
 | Race for power in public goods games with punishment | [Link](https://doi.org/10.1002/bdm.1976) | Angela Dorrough |
-| Prisoner's dilemma with partners from different countries (USA, Australia, Austria) | [Link](https://doi.org/10.1111/bjso.12287) | Angela Dorrough |
 | Gender and cooperation in ten countries (prisoner's dilemma, SVO, third-party game) | [Link](https://doi.org/10.1027/1864-9335/a000434) | Angela Dorrough |
 | Trust game with trustees who differ in caring about an issue (Study 4) | [Link](https://doi.org/10.1525/collabra.31036) | Angela Dorrough |
 | Prisoner's dilemma with three crossed group categories | — | Angela Dorrough |

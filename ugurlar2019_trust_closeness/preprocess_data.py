@@ -1,7 +1,8 @@
-"""Write processed_data/exp*.csv (one row per recorded answer) from the de-identified extracts, generate the records
-and check them against the source. Standard library only; reads only original_data/ in this study folder.
+"""Write processed_data/exp6.csv (ACP_DFG_16, one row per recorded answer) from the de-identified extract, generate
+the records and check them against the source. Standard library only; reads only original_data/ in this study folder.
 
-ORDER ASSUMED for the randomized return pages: see generate_prompts.py.
+ACP_DFG_16 has a fixed decision order. The project's other five studies were left out because their random order was
+not recorded: see generate_prompts.py.
 """
 import csv
 import hashlib
@@ -31,28 +32,12 @@ def source_roles(study):
 
 
 def treatment(study, src):
-    if study == 'acp_dfg_7':
-        return src['closeness']
-    if study == 'acp_dfg_12':
-        return f"{src['close']}, {src['game']}"
-    if study == 'acp_dfg_5':
-        return (f"{ {'1': 'close', '2': 'distant'}[src['close.0']] }, "
-                f"{ {'1': 'accepts', '2': 'refuses', '3': 'no answer shown'}[src['trust']] }")
-    if study in ('acp_dfg_1', 'acp_dfg_2'):
-        return ''   # within subjects: every participant has all six partners
     return {'1': 'close', '2': 'distant'}[src['close']]
 
 
 def response(src, column, stage):
-    """The recorded answer; an SVO item's clicked region (exactly one is On) as 'you-other'."""
-    if stage != 'svo':
-        return src[column].strip()
-    on = [k for k in range(1, 10) if src[f'{column}_{k}'] == 'On']
-    if not on:
-        return ''
-    assert len(on) == 1, (column, on)
-    you, other = S.SVO_ITEMS[column][on[0] - 1]
-    return f'{you}-{other}'
+    """The recorded answer."""
+    return src[column].strip()
 
 
 def person_rows(study, src, labels, roles):
@@ -60,22 +45,13 @@ def person_rows(study, src, labels, roles):
     t = treatment(study, src)
     person = {'participant_id': f"{spec['prefix']}_{int(src['source_row']):03d}",
               'session_status': 'complete' if src['Finished'] == 'True' else 'incomplete',
-              'duration': src['Duration__in_seconds_'], 'treatment': t, 'role': '' if study == 'acp_dfg_5' else 'B',
+              'duration': src['Duration__in_seconds_'], 'treatment': t, 'role': 'B',
               'age': src['Age'], 'gender': src['Gender'].lower(), 'education': src['Edu']}
     assert person['education'] in EDUCATION_OK | {''}, person['education']
-    events, order, partners = [], 0, []
+    events, order = [], 0
     for _, column, stage, question in S.slots(study, t):
-        value = response(src, column, stage)
-        partner = S.partner_of_column(study, column) if stage == 'return' else None
-        if partner and partner not in partners:
-            partners.append(partner)
-        if stage == 'svo':
-            game = str(list(S.SVO_ITEMS).index(column) + 1)
-        else:
-            game = '' if stage.startswith('practice') else str(partners.index(partner) + 1) if partner else '1'
-        events.append(dict(game=game, stage=stage, response_order=str(order), question_id=column,
-                           partner_type=partner or '', question=question, response_set='typed amount',
-                           response=value))
+        events.append(dict(game='1', stage=stage, response_order=str(order), question_id=column,
+                           question=question, response_set='typed amount', response=response(src, column, stage)))
         order += 1
     for r in roles:
         column = r['column']
@@ -103,9 +79,9 @@ def build(study):
     roles = source_roles(study)
     rows, left_out = [], []
     for src in source:
-        t = treatment(study, src) if study != 'acp_dfg_12' or all(src.get(c) for c in ('close', 'game')) else None
+        t = treatment(study, src) if src.get('close') else None
         decided = t is not None and any(response(src, s[1], s[2]) for s in S.slots(study, t)
-                                        if s[2] in ('return', 'svo'))
+                                        if s[2] == 'return')
         if not decided:
             left_out.append(int(src['source_row']))
             continue
@@ -133,7 +109,7 @@ def preprocess():
         write(out / spec['exp'], rows)
         summary[study] = {'source_rows': len(source), 'participants': len({r['participant_id'] for r in rows}),
                           'left_out_without_return_decision': len(left_out),
-                          'game_decisions': sum(1 for r in rows if r['stage'] in ('return', 'svo') and r['response'])}
+                          'game_decisions': sum(1 for r in rows if r['stage'] == 'return' and r['response'])}
     S.generate()
     print(json.dumps(validate(summary), indent=2))
 

@@ -6,8 +6,9 @@ materials (original_data/Items & Materials.xlsx, column "Instructions (German)",
 instructions of the participant's game and its decision screen(s). Only the response sentences are worded by us;
 each replaces the first-person answer label of the screen ("Ich sende:") with its second-person form ("Sie senden:").
 
-ORDER ASSUMED for the trustee: the six return decisions (strategy method) are taken in the order the materials list
-them, from 0.50€ sent to 3.00€ sent; the materials do not say whether they shared one page.
+Trustee: the six return decisions (strategy method) are in the order the materials list them, from 0.50€ sent to
+3.00€ sent. The materials give this fixed order and nothing says it was randomized, so it is the order shown; they
+do not say whether the six decisions shared one page.
 """
 from pathlib import Path
 import sys
@@ -129,8 +130,9 @@ def metadata(rows):
            'data_redistribution_permission': 'shared by the data owner for this project; terms not yet confirmed. '
                                              'Materials: OSF project m2abp, CC BY 4.0'}
     if rows[0]['treatment'] == 'trust_trustee':
-        out['decision_order'] = ('ORDER ASSUMED: the six return decisions in the order the materials list them '
-                                 '(0.50€ to 3.00€ sent); the screen layout and order are not recorded')
+        out['decision_order'] = ('fixed order from the materials: the six return decisions as the materials list '
+                                 'them (0.50€ to 3.00€ sent), with nothing saying they were randomized; whether '
+                                 'they shared one page is not stated')
     return out
 
 

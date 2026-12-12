@@ -1,11 +1,10 @@
-"""Verify the source files, write one row per recorded response to processed_data/exp1.csv (Study 2: 422
-participants from Germany and Serbia), exp2.csv (Study 1: 335 participants from Germany and Serbia) and exp3.csv
-(Study 3: 421 participants, UK), generate the records and check them against
-the sources. Standard library only; reads only original_data/ in this study folder.
+"""Verify the source files, write one row per recorded response to processed_data/exp2.csv (Study 1: 335
+participants from Germany and Serbia) and exp3.csv (Study 3: 421 participants, UK), generate the records and check
+them against the sources. Standard library only; reads only original_data/ in this study folder.
 
-Study 2, ORDER ASSUMED: the eight dictator games are numbered in the order of the partner groups 1-8.
-Studies 1 and 3, order RECORDED: original_data/display_order_study1.csv and display_order_study3.csv (made by
-make_display_order.py from the authors' raw exports).
+The game order of both studies is RECORDED: original_data/display_order_study1.csv and display_order_study3.csv (made
+by make_display_order.py from the authors' raw exports). Study 2 (formerly exp1.csv) is left out because its random
+game order was not recorded and cannot be recovered.
 """
 import csv
 import hashlib
@@ -17,55 +16,11 @@ import generate_prompts as S
 HERE = Path(__file__).resolve().parent
 ORIGINAL = HERE / 'original_data'
 SHA256 = {'alien_Study3.qsf': '3a76e28f2a522822f538126f0a858e8616c3d64bf74e1987a15785a708478920',
-          'Prosociality_Study_2.csv': '1087a34b35536809b71bc2aa32ef89937b1e4574eefa88b1c495b8f6a9894284',
           'Prosociality_Study_1.csv': '0172d042d937fa6fb21a63a19250304e13a0829c293d9cd0cc42661f7b744ca5',
           'Prosociality_Study_3.csv': 'a8e3c66494429e8be1cd8b4e2b1c7cd5dda66a194b0bba98e75252ba07afe60c'}
 COUNTRY = {'1': 'Germany', '0': 'Serbia'}           # codebook: German 1 = German, 0 = Serbian
 GENDER = {'1': 'male', '2': 'female', '3': 'non-binary'}
-OPINION = {'1': 'pro', '2': 'contra'}               # opinion_weap / opinion_sanc: 1 support, 2 oppose
-
-
-def build_rows(source):
-    by_participant = {}
-    for record in source:
-        by_participant.setdefault(int(record['participant']), []).append(record)
-    rows = []
-    for number, records in sorted(by_participant.items()):
-        assert [r['group'] for r in records] == [str(g) for g in S.GROUPS], number
-        first = records[0]
-        country = COUNTRY[first['German']]
-        lang = S.LANGUAGE[country]
-        assert all(r[k] == first[k] for r in records for k in ('German', 'opinion_weap', 'opinion_sanc', 'age'))
-        person = {'participant_id': f'PW2_{number:03d}', 'participant_type': f'type_1={country}',
-                  'session_status': 'complete', 'role': 'A', 'age': first['age'], 'gender': GENDER[first['gender']]}
-        question, options = S.NATIONALITY[lang]
-        events = [dict(stage='nationality', question_id='nationality', question=question,
-                       response_set=' | '.join(options.values()), response=options[country])]
-        question, issues = S.OPINION[lang]
-        for issue, column in (('weapons', 'opinion_weap'), ('sanctions', 'opinion_sanc')):
-            events.append(dict(stage='opinion', question_id=column, question=question,
-                               response_set=' | '.join(issues[issue].values()),
-                               response=issues[issue][OPINION[first[column]]]))
-        for order, r in enumerate(records):
-            group = int(r['group'])
-            nation, issue, position = S.GROUPS[group]
-            transfer = int(r['transfer'])
-            assert 0 <= transfer <= 100 and transfer % 10 == 0, (number, group)
-            # The share_* columns must agree with the participant's own answers.
-            assert r['share_nation'] == str(int(nation == country))
-            own = OPINION[first['opinion_weap' if issue == 'weapons' else 'opinion_sanc']]
-            assert r['share_position'] == str(int(position == own)), (number, group)
-            events.append(dict(game=str(group), stage='dictator', response_order=str(order),
-                               partner_type=f'type_1={nation}; type_2={issue}_{position}',
-                               question_id=f'group_{group}', question=S.TRANSFER_QUESTION[lang],
-                               response_set='0-100 Taler in steps of 10 (slider)', response=str(transfer)))
-        for event in events:
-            row = {f: '' for f in S.FIELDS}
-            row.update(person)
-            row.update(event)
-            assert list(row) == S.FIELDS
-            rows.append(row)
-    return rows
+OPINION = {'1': 'pro', '2': 'contra'}               # ownposition: 1 justified, 2 unjustified
 
 
 def read(name):
@@ -77,7 +32,7 @@ def write(name, rows):
     out = HERE / 'processed_data'
     out.mkdir(exist_ok=True)
     with (out / name).open('w', encoding='utf-8', newline='') as stream:
-        # A field no row of this file uses (treatment in Study 2) is left out.
+        # A field no row of this file uses is left out.
         fields = [f for f in S.FIELDS if any(r[f] != '' for r in rows)]
         writer = csv.DictWriter(stream, fieldnames=fields, extrasaction='ignore')
         writer.writeheader()
@@ -196,10 +151,8 @@ def preprocess():
         raise RuntimeError('Verification assertions must remain enabled')
     for name, digest in SHA256.items():
         assert hashlib.sha256((ORIGINAL / name).read_bytes()).hexdigest() == digest, name
-    sources = {'exp1.csv': read('Prosociality_Study_2.csv'), 'exp2.csv': read('Prosociality_Study_1.csv'),
-               'exp3.csv': read('Prosociality_Study_3.csv')}
-    built = {'exp1.csv': build_rows(sources['exp1.csv']),
-             'exp2.csv': build_study1(sources['exp2.csv'], read('display_order_study1.csv')),
+    sources = {'exp2.csv': read('Prosociality_Study_1.csv'), 'exp3.csv': read('Prosociality_Study_3.csv')}
+    built = {'exp2.csv': build_study1(sources['exp2.csv'], read('display_order_study1.csv')),
              'exp3.csv': build_study3(sources['exp3.csv'], read('display_order_study3.csv'))}
     for name, rows in built.items():
         write(name, rows)
@@ -217,16 +170,15 @@ def validate(sources, built):
     counts = {}
     for rec in records:
         counts[rec['experiment']] = counts.get(rec['experiment'], 0) + 1
-    assert counts == {S.EXPERIMENT: 422, S.STUDY1: 335, S.STUDY3: 421}, counts
-    # Every record's markers are its transfers, in the order the rows give (Study 2: groups 1-8; Studies 1 and
-    # 3: the recorded display order).
+    assert counts == {S.STUDY1: 335, S.STUDY3: 421}, counts
+    # Every record's markers are its transfers, in the order the rows give (the recorded display order).
     expected = {}
     for rows in built.values():
         for r in rows:
             if r['response_order'] != '':
                 expected.setdefault(r['participant_id'], []).append(r['response'])
     transfers = {}
-    for name, prefix in (('exp1.csv', 'PW2'), ('exp2.csv', 'PW1'), ('exp3.csv', 'PW3')):
+    for name, prefix in (('exp2.csv', 'PW1'), ('exp3.csv', 'PW3')):
         for r in sources[name]:
             transfers[(f"{prefix}_{int(r['participant']):03d}", int(r['group']))] = r['transfer']
     languages = {}

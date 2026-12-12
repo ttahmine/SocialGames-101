@@ -49,8 +49,9 @@ Beside the text: `comprehension` (question, options, correct option and the numb
 
 ## Limitations
 
-- **ORDER ASSUMED (trustee):** the six return decisions are in the order the materials list them (0.50€ to 3.00€
-  sent). Whether they shared one page is not stated.
+- **Trustee order:** the six return decisions are in the order the materials list them (0.50€ to 3.00€ sent). The
+  materials give this fixed order and nothing says it was randomized, so it is the order shown. Whether the six
+  decisions shared one page is not stated.
 - The materials give each screen's text but not the start of the survey, the page that announced the
   comprehension check ("Wie zuvor angekündigt ...") or the dropdown labels. Amounts are written with two decimals
   and a point (1.50), as the instructions write the steps ("in 0.50€ Schritten").

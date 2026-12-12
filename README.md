@@ -6,8 +6,14 @@ in the same format. Each participant's session is also written out in plain
 language, so the data can be used to train and test language models of human
 decisions.
 
-**Current coverage:** 69 experiments from 26 studies, 35,502 participants and
-207,112 allocation decisions and 22,544 recorded punishment responses.
+**Current coverage:** 55 experiments from 24 studies, 31,392 participants and
+163,628 allocation decisions and 22,544 recorded punishment responses.
+
+When decisions were shown in random order and that order was not recorded and
+cannot be recovered, those decisions are left out. Three studies
+(`dorrough2022_trust_game`, `hilbig2016_forgiveness_retaliation` Study 2 and
+`ugurlar2024_turkish_multcat_pd`) still use an assumed order (marked ORDER
+ASSUMED) while we ask the authors for the recorded one.
 
 ## Datasets
 
@@ -26,14 +32,12 @@ decisions.
 | [dorrough2021_gender_games](dorrough2021_gender_games/) | Two-part online survey in 10 countries and languages: SVO Slider Measure (6 items); a week later a continuous prisoner's dilemma with a female and a male partner (with expectations), then a third-party game (keep, compensate the victim or punish the taker) | Partner's gender; role in the third-party game; order of part-1 blocks | 3,122 | 30,150 |
 | [dorrough2017_race_for_power](dorrough2017_race_for_power/) | Public goods game with peer punishment, 10 rounds in a fixed group of four with results after every stage; German lab study (Experiments 1–3) | Equal vs. unequal punishment power; the strong punisher fixed or the current leader; ranking shown or not; ranking by earnings or by a social score | 376 | 7,520 |
 | [dorrough2022_trust_game](dorrough2022_trust_game/) | Trust game, the trustor's transfer (0–3 Taler) to each of 10 trustees, with the expected return; German online study (Study 4, part 2). ORDER ASSUMED: the trustee order was random and not recorded | Trustee's stance (legal or illegal) and how caring the trustee is | 198 | 1,980 |
-| [clemens2026_dictator_war](clemens2026_dictator_war/) | Dictator games with partners from different countries and positions on a war: Study 1, 6 hypothetical games, and Study 2, 8 games, online in Germany and Serbia (German and Serbian); Study 3, 4 games on a fictional planet, UK. Study 2 ORDER ASSUMED: the game order was random and not recorded; Studies 1 and 3 recorded | Partner's country or alien nation and position (Russia's war, weapons deliveries, sanctions, or the fictional war) | 1,178 | 7,070 |
-| [dorrough2019_multinational_pd](dorrough2019_multinational_pd/) | Prisoner's dilemma (give-some game) with a randomly chosen person, then one person from each of 6 countries, with expectations; USA, Australia and Austria (English and German). ORDER ASSUMED: the country order was random and not recorded | Partner's country | 600 | 4,200 |
-| [ugurlar2016_trust_memory](ugurlar2016_trust_memory/) | Trust game as the sender, 8 of 15 rounds (one good each) per partner, then recall of the amounts sent; in two studies also the SVO Slider Measure (6 items); online, USA (5 studies). ORDER ASSUMED: the rounds were drawn and ordered at random and the order was not recorded | Partner close (#1 on an imagined list) or distant (#100), between or within subjects; in one study a person from daily life | 1,575 | 20,297 |
-| [ugurlar2019_trust_closeness](ugurlar2019_trust_closeness/) | Trust game as the returner (strategy method) in five studies, SVO Slider Measure (6 items) in one; online, USA (6 studies). ORDER ASSUMED: the randomized return pages were not recorded (one study has a fixed order) | Partner's closeness (kin, friend, acquaintance, in-group, out-group; or close vs. distant); currency (money vs. time) | 1,793 | 17,234 |
+| [clemens2026_dictator_war](clemens2026_dictator_war/) | Dictator games with partners from different countries and positions on a war: Study 1, 6 hypothetical games, online in Germany and Serbia (German and Serbian); Study 3, 4 games on a fictional planet, UK. Game order recorded (Study 2 is left out: its random order was not recorded) | Partner's country or alien nation and position (Russia's war, or the fictional war) | 756 | 3,694 |
+| [ugurlar2019_trust_closeness](ugurlar2019_trust_closeness/) | Trust game as the returner (strategy method), six amounts on one form in a fixed order; online, USA (ACP_DFG_16; the project's five other studies are left out because their random order was not recorded) | Partner close (#1 on an imagined list) or distant (#100) | 280 | 1,623 |
 | [ugurlar2024_turkish_multcat_pd](ugurlar2024_turkish_multcat_pd/) | Prisoner's dilemma (give-some game) with four minimal-group partners, in Turkish. ORDER ASSUMED: the partner order was random and not recorded in the export | Partner shares 0–2 of 2 minimal-group categories | 204 | 812 |
 | [ugurlar2026_similarity_games](ugurlar2026_similarity_games/) | Trust game as the sender (Similarity Trust), one hypothetical decision; Prolific, USA (English) | Before the decision: list five ways you and Player B might be similar, or might differ | 199 | 199 |
 | [ugurlar2026_similarity_games](ugurlar2026_similarity_games/) | Take game (both players take from each other's $10 at once; what is not taken is doubled), one hypothetical decision (Take Similarity); Prolific, USA (English) | Before the decision: list five ways you and Player B might be similar, or might differ | 200 | 200 |
-| [thielmann2020_prosocial_personality](thielmann2020_prosocial_personality/) | One of six one-shot games per person, assigned at random: public goods, trust game as trustor or as trustee (strategy method, 6 decisions), spite game as proposer or responder, volunteer's dilemma; wave 6 of a six-wave online panel, Germany (German). ORDER ASSUMED for the trustee's six decisions: as listed in the materials | Which game (between subjects) | 2,651 | 4,936 |
+| [thielmann2020_prosocial_personality](thielmann2020_prosocial_personality/) | One of six one-shot games per person, assigned at random: public goods, trust game as trustor or as trustee (strategy method, 6 decisions), spite game as proposer or responder, volunteer's dilemma; wave 6 of a six-wave online panel, Germany (German). The trustee's six decisions in the fixed order of the materials | Which game (between subjects) | 2,651 | 4,936 |
 | [thielmann2020_prosocial_personality](thielmann2020_prosocial_personality/) | SVO Slider Measure (6 items), wave 5 of the same panel | None | 2,709 | 16,252 |
 | [thielmann2016_trust_norms](thielmann2016_trust_norms/) | Trust game as the trustor, with how much one should and wants to send stated first; Study 2 adds a dictator game; online, Germany (German, 2 studies) | Study 2: trust game or dictator game first | 225 | 342 |
 | [thielmann2016_trust_anonymity](thielmann2016_trust_anonymity/) | Binary trust game (keep or pass on 3€); online panel, Germany (German) | Hypothetical vs. incentivized (the randomized-response group is left out) | 641 | 641 |
@@ -125,8 +129,6 @@ python dorrough2021_gender_games/preprocess_data.py
 python dorrough2017_race_for_power/preprocess_data.py   # needs xlrd
 python dorrough2022_trust_game/preprocess_data.py
 python clemens2026_dictator_war/preprocess_data.py
-python dorrough2019_multinational_pd/preprocess_data.py
-python ugurlar2016_trust_memory/preprocess_data.py
 python ugurlar2019_trust_closeness/preprocess_data.py
 python ugurlar2024_turkish_multcat_pd/preprocess_data.py
 python ugurlar2026_similarity_games/preprocess_data.py
@@ -165,6 +167,9 @@ research questions and what is out of scope. If you are unsure, open an issue.
    data do not record it, explain how you inferred it, and leave out anyone you
    cannot place.
 4. **The order of events:** which decisions came first, and in which round.
+   If decisions were shown in random order and that order is not recorded and
+   cannot be recovered, those decisions are left out. A fixed order given in
+   the materials, with nothing saying it was randomized, counts as known.
 5. **Permission to share** the data and instructions. Remove participant
    identifiers (e.g. Prolific IDs, IP addresses) before adding the data.
 
@@ -379,8 +384,7 @@ materials also keep the terms below:
 | `dorrough2017_race_for_power`: data, program logs, instructions (OSF project [3qp7t](https://osf.io/3qp7t/)), processed files | Shared with the data owners' permission; no license specified. The Experiment 2 raw file was reduced to the game columns; the online questionnaires were not copied |
 | `dorrough2022_trust_game`: data, survey exports, analysis files (OSF project [zagkd](https://osf.io/zagkd/)), processed files | CC BY 4.0 (the OSF project's license). The panel ID column was removed from the data |
 | `clemens2026_dictator_war`: data, codebook, survey prints (OSF project [c4xhy](https://osf.io/c4xhy/)), processed files | Shared with the data owners' permission; no license specified |
-| `dorrough2019_multinational_pd`: data, survey prints, analysis file (OSF project [ruj39](https://osf.io/ruj39/)), processed files | Shared with the data owners' permission; no license specified |
-| `ugurlar2016_trust_memory`, `ugurlar2019_trust_closeness`, `ugurlar2024_turkish_multcat_pd`, `ugurlar2026_similarity_games`: de-identified data, Qualtrics survey exports | Shared by the data owner (Pınar Uğurlar) for this project, with permission to share. IP address, location, Prolific and response IDs, clock times and free-text answers were removed from the raw exports (in `ugurlar2026_similarity_games` the listing answers, the manipulation, are kept) |
+| `ugurlar2019_trust_closeness`, `ugurlar2024_turkish_multcat_pd`, `ugurlar2026_similarity_games`: de-identified data, Qualtrics survey exports | Shared by the data owner (Pınar Uğurlar) for this project, with permission to share. IP address, location, Prolific and response IDs, clock times and free-text answers were removed from the raw exports (in `ugurlar2026_similarity_games` the listing answers, the manipulation, are kept) |
 | `thielmann2020_prosocial_personality`: de-identified wave-6 extract of the PPP data; Items & Materials and data-cleaning overview (OSF project [m2abp](https://osf.io/m2abp/), CC BY 4.0) | Data shared by the data owner (Isabel Thielmann) for this project, with permission to share. The panel pseudonym and all other waves' columns were removed |
 | `thielmann2016_trust_norms` (OSF [7zp4v](https://osf.io/7zp4v/)), `thielmann2016_trust_anonymity` (OSF [h7p5t](https://osf.io/h7p5t/)), `nielsen2020_humans_computers` (OSF [hav5c](https://osf.io/hav5c/)), `thielmann2017_seeing_is_knowing` (OSF [m35b8](https://osf.io/m35b8/)), `hilbig2024_dark_games` (OSF [5vjws](https://osf.io/5vjws/)): data, materials, processed files | CC BY 4.0 (the OSF projects' license). In `nielsen2020_humans_computers`, time stamps, response ids and free-text answers were removed from the data |
 | `columbus2021_parochial_reciprocity` (OSF [f74be](https://osf.io/f74be/)), `columbus2023_outgroup_harm` (OSF [5d642](https://osf.io/5d642/)), `columbus2019_situational_affordances` (OSF [br8kf](https://osf.io/br8kf/)), `boehm2024_altruism_parochialism` (OSF [rg6vy](https://osf.io/rg6vy/)), `hilbig2016_forgiveness_retaliation` (OSF [ntmhv](https://osf.io/ntmhv/)): data, Qualtrics files, survey files, processed files | Shared with the data owners' permission; public, no license specified. Time stamps, response ids and empty identity columns were removed from the data |
